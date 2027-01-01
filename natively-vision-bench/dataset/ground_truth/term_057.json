@@ -1,0 +1,119 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_057",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_term_057",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_057.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "e3179f19a6cef4227ca422aa048978d2997e1334df87c9874584e7e989daf91a",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": "andale",
+  "code_px": 12,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    25,
+    55,
+    1255,
+    695
+   ],
+   "text": "ci@runner-7:/workspace$ tail -f logs/app.log\n2026-11-21T18:52:51.105Z INFO  [http] GET /v1/items?page=136 200 1434ms\n2026-11-18T18:52:51.788Z ERROR [http] POST /v1/orders 500 210ms err=\"deadline exceeded\"\n2026-11-14T18:52:57.366Z DEBUG [cache] hit ratio=0.777 keys=877\n2026-11-21T18:52:58.842Z INFO  [auth] user_id=45667 login ok ip=10.0.133.148\n2026-11-21T18:53:04.346Z ERROR [worker] job j-3430 failed: timeout after 60s\n2026-11-20T18:53:04.936Z DEBUG [cache] hit ratio=0.493 keys=208\n2026-11-19T18:53:06.810Z INFO  [auth] user_id=67606 login ok ip=10.0.193.47\n2026-11-18T18:53:11.700Z ERROR [worker] job j-7843 failed: timeout after 30s\n2026-11-10T18:53:11.192Z INFO  [http] GET /v1/items?page=542 200 1867ms\n2026-11-19T18:53:17.990Z INFO  [http] GET /v1/items?page=827 200 1794ms\n2026-11-20T18:53:19.033Z ERROR [worker] job j-2290 failed: timeout after 120s\n2026-11-18T18:53:26.371Z INFO  [http] GET /v1/items?page=224 200 1984ms\n2026-11-16T18:53:26.460Z ERROR [http] POST /v1/orders 500 1145ms err=\"deadline exceeded\"\n2026-11-17T18:53:28.119Z DEBUG [cache] hit ratio=0.438 keys=290\n2026-11-16T18:53:28.773Z DEBUG [cache] hit ratio=0.649 keys=427\n2026-11-13T18:53:29.690Z WARN  [db] slow query took 787ms (threshold 250ms)\n2026-11-13T18:53:36.822Z WARN  [db] slow query took 828ms (threshold 250ms)\n2026-11-12T18:53:36.178Z ERROR [worker] job j-9252 failed: timeout after 30s\n2026-11-12T18:53:36.130Z ERROR [worker] job j-6594 failed: timeout after 120s\n2026-11-21T18:53:41.102Z INFO  [auth] user_id=98285 login ok ip=10.0.178.51\n2026-11-19T18:53:45.680Z WARN  [db] slow query took 735ms (threshold 250ms)\n2026-11-21T18:53:45.390Z INFO  [auth] user_id=53877 login ok ip=10.0.98.70\n2026-11-18T18:53:50.584Z ERROR [http] POST /v1/orders 500 1418ms err=\"deadline exceeded\"\n2026-11-10T18:53:57.714Z ERROR [http] POST /v1/orders 500 2109ms err=\"deadline exceeded\"\n2026-11-21T18:54:03.794Z WARN  [db] slow query took 1295ms (threshold 250ms)\n2026-11-17T18:54:03.404Z ERROR [http] POST /v1/orders 500 1937ms err=\"deadline exceeded\"\n2026-11-14T18:54:06.828Z INFO  [auth] user_id=89987 login ok ip=10.0.248.169\n2026-11-16T18:54:10.629Z INFO  [http] GET /v1/items?page=199 200 1655ms",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 142×40",
+  "ci@runner-7:/workspace$ tail -f logs/app.log",
+  "2026-11-21T18:52:51.105Z INFO  [http] GET /v1/items?page=136 200 1434ms",
+  "2026-11-18T18:52:51.788Z ERROR [http] POST /v1/orders 500 210ms err=\"deadline exceeded\"",
+  "2026-11-14T18:52:57.366Z DEBUG [cache] hit ratio=0.777 keys=877",
+  "2026-11-21T18:52:58.842Z INFO  [auth] user_id=45667 login ok ip=10.0.133.148",
+  "2026-11-21T18:53:04.346Z ERROR [worker] job j-3430 failed: timeout after 60s",
+  "2026-11-20T18:53:04.936Z DEBUG [cache] hit ratio=0.493 keys=208",
+  "2026-11-19T18:53:06.810Z INFO  [auth] user_id=67606 login ok ip=10.0.193.47",
+  "2026-11-18T18:53:11.700Z ERROR [worker] job j-7843 failed: timeout after 30s",
+  "2026-11-10T18:53:11.192Z INFO  [http] GET /v1/items?page=542 200 1867ms",
+  "2026-11-19T18:53:17.990Z INFO  [http] GET /v1/items?page=827 200 1794ms",
+  "2026-11-20T18:53:19.033Z ERROR [worker] job j-2290 failed: timeout after 120s",
+  "2026-11-18T18:53:26.371Z INFO  [http] GET /v1/items?page=224 200 1984ms",
+  "2026-11-16T18:53:26.460Z ERROR [http] POST /v1/orders 500 1145ms err=\"deadline exceeded\"",
+  "2026-11-17T18:53:28.119Z DEBUG [cache] hit ratio=0.438 keys=290",
+  "2026-11-16T18:53:28.773Z DEBUG [cache] hit ratio=0.649 keys=427",
+  "2026-11-13T18:53:29.690Z WARN  [db] slow query took 787ms (threshold 250ms)",
+  "2026-11-13T18:53:36.822Z WARN  [db] slow query took 828ms (threshold 250ms)",
+  "2026-11-12T18:53:36.178Z ERROR [worker] job j-9252 failed: timeout after 30s",
+  "2026-11-12T18:53:36.130Z ERROR [worker] job j-6594 failed: timeout after 120s",
+  "2026-11-21T18:53:41.102Z INFO  [auth] user_id=98285 login ok ip=10.0.178.51",
+  "2026-11-19T18:53:45.680Z WARN  [db] slow query took 735ms (threshold 250ms)",
+  "2026-11-21T18:53:45.390Z INFO  [auth] user_id=53877 login ok ip=10.0.98.70",
+  "2026-11-18T18:53:50.584Z ERROR [http] POST /v1/orders 500 1418ms err=\"deadline exceeded\"",
+  "2026-11-10T18:53:57.714Z ERROR [http] POST /v1/orders 500 2109ms err=\"deadline exceeded\"",
+  "2026-11-21T18:54:03.794Z WARN  [db] slow query took 1295ms (threshold 250ms)",
+  "2026-11-17T18:54:03.404Z ERROR [http] POST /v1/orders 500 1937ms err=\"deadline exceeded\"",
+  "2026-11-14T18:54:06.828Z INFO  [auth] user_id=89987 login ok ip=10.0.248.169",
+  "2026-11-16T18:54:10.629Z INFO  [http] GET /v1/items?page=199 200 1655ms"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "logs"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "log_errors",
+   "type": "count",
+   "question": "How many ERROR lines are visible in the log?",
+   "answer": "10",
+   "answer_type": "number",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

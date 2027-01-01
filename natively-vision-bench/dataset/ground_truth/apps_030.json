@@ -1,0 +1,148 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "apps_030",
+ "scenario": "apps",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_apps_030",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "apps_030.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "e8f1a28bac6d98c381f3d7b95f1f1adf8ebf70730b300284aeebd4d56d49b377",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "settings",
+ "screen_subtypes": [
+  "settings"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Settings",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "navigation",
+   "bbox": [
+    0,
+    0,
+    230,
+    720
+   ],
+   "text": "General\nAppearance\nShortcuts\nPrivacy\nUpdates\nAbout",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "settings_panel",
+   "bbox": [
+    230,
+    0,
+    1280,
+    720
+   ],
+   "text": "General\nLaunch at login\nSend crash reports\nShow in menu bar\nAuto-update channel\nStable\nFont size\n14 px\nTheme\nSystem",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "General",
+  "Appearance",
+  "Shortcuts",
+  "Privacy",
+  "Updates",
+  "About",
+  "General",
+  "Launch at login",
+  "Send crash reports",
+  "Show in menu bar",
+  "Auto-update channel",
+  "Stable",
+  "Font size",
+  "14 px",
+  "Theme",
+  "System"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "app_extra": {
+   "settings": [
+    {
+     "name": "Launch at login",
+     "type": "toggle",
+     "value": true
+    },
+    {
+     "name": "Send crash reports",
+     "type": "toggle",
+     "value": false
+    },
+    {
+     "name": "Show in menu bar",
+     "type": "toggle",
+     "value": true
+    },
+    {
+     "name": "Auto-update channel",
+     "type": "select",
+     "value": "Stable"
+    },
+    {
+     "name": "Font size",
+     "type": "select",
+     "value": "14 px"
+    },
+    {
+     "name": "Theme",
+     "type": "select",
+     "value": "System"
+    }
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "toggles_on",
+   "type": "field",
+   "question": "Which toggle settings are switched on? List their names.",
+   "answer": "Launch at login, Show in menu bar",
+   "answer_type": "set",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

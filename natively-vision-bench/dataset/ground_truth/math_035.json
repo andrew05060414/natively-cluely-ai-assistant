@@ -1,0 +1,114 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_035",
+ "scenario": "math",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_math_035",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_035.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "3f4acf12fae0fd99c04d989589e2948d3f7a30deec4cd47415bba752d254eb7c",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "math",
+ "screen_subtypes": [
+  "equations"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "equations",
+   "bbox": [
+    0,
+    60,
+    2880,
+    553
+   ],
+   "text": "Formula sheet\n(1)  O(n log n) < O(n2) < O(2n)\n(2)  a2 + b2 = c2\n(3)  λmax ≥ 0.75 · Δ\n(4)  σ = √( 1N ∑ (xi − μ)2 )\n(5)  eiπ + 1 = 0",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Formula sheet",
+  "(1)  O(n log n) < O(n2) < O(2n)",
+  "(2)  a2 + b2 = c2",
+  "(3)  λmax ≥ 0.75 · Δ",
+  "(4)  σ = √( 1N ∑ (xi − μ)2 )",
+  "(5)  eiπ + 1 = 0"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [
+  {
+   "index": 1,
+   "linear": "O(n log n) < O(n^2) < O(2^n)"
+  },
+  {
+   "index": 2,
+   "linear": "a^2 + b^2 = c^2"
+  },
+  {
+   "index": 3,
+   "linear": "λ_max ≥ 0.75 · Δ"
+  },
+  {
+   "index": 4,
+   "linear": "σ = sqrt((1/N) sum (x_i - μ)^2)"
+  },
+  {
+   "index": 5,
+   "linear": "e^{iπ} + 1 = 0"
+  }
+ ],
+ "extra": {
+  "math_extra": {}
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "eq",
+   "type": "exact_reading",
+   "question": "Write equation (4) in plain text.",
+   "answer": "σ = sqrt((1/N) sum (x_i - μ)^2)",
+   "answer_type": "math",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

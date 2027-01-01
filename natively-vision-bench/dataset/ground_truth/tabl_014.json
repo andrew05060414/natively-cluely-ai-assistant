@@ -1,0 +1,215 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "tabl_014",
+ "scenario": "tables",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_tabl_014",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "tabl_014.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "a907975d953a7dbab78cf87f2997de5631a12bd8e1f1b4c4b8b9d0569427530b",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "dashboard",
+ "screen_subtypes": [
+  "kpi_cards",
+  "bar_chart",
+  "table"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Analytics",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "kpi_cards",
+   "bbox": [
+    100,
+    166,
+    2780,
+    350
+   ],
+   "text": "Active users\n32,550\nError rate\n2.58%\np95 latency\n687 ms\nMRR\n$233.5k",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "chart",
+   "bbox": [
+    0,
+    390,
+    2880,
+    1142
+   ],
+   "text": "■ signups (thousands)\n93\nMon\n75\nTue\n68\nWed\n16\nThu\n44\nFri\n11\nSat\n20\nSun",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r3",
+   "type": "table",
+   "bbox": [
+    0,
+    1174,
+    2880,
+    1442
+   ],
+   "text": "Endpoint\np50\np90\np99\nErrors\nΔ vs last wk\n/v1/items\n57\n171\n627\n201\n+6%\n/v1/orders\n111\n333\n1332\n233\n+17%\n/v1/session\n105\n420\n735\n163\n-38%",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Growth dashboard · last 7 days",
+  "Active users",
+  "32,550",
+  "Error rate",
+  "2.58%",
+  "p95 latency",
+  "687 ms",
+  "MRR",
+  "$233.5k",
+  "■ signups (thousands)",
+  "93",
+  "Mon",
+  "75",
+  "Tue",
+  "68",
+  "Wed",
+  "16",
+  "Thu",
+  "44",
+  "Fri",
+  "11",
+  "Sat",
+  "20",
+  "Sun",
+  "Endpoint",
+  "p50",
+  "p90",
+  "p99",
+  "Errors",
+  "Δ vs last wk",
+  "/v1/items",
+  "57",
+  "171",
+  "627",
+  "201",
+  "+6%",
+  "/v1/orders",
+  "111",
+  "333",
+  "1332",
+  "233",
+  "+17%",
+  "/v1/session",
+  "105",
+  "420",
+  "735",
+  "163",
+  "-38%"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "title": "Service latency (ms)",
+   "cells": [
+    [
+     "Endpoint",
+     "p50",
+     "p90",
+     "p99",
+     "Errors",
+     "Δ vs last wk"
+    ],
+    [
+     "/v1/items",
+     "57",
+     "171",
+     "627",
+     "201",
+     "+6%"
+    ],
+    [
+     "/v1/orders",
+     "111",
+     "333",
+     "1332",
+     "233",
+     "+17%"
+    ],
+    [
+     "/v1/session",
+     "105",
+     "420",
+     "735",
+     "163",
+     "-38%"
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "bar",
+   "type": "chart",
+   "question": "What value is labelled on the Fri bar?",
+   "answer": "44",
+   "answer_type": "number",
+   "dropped_reason": null
+  },
+  {
+   "qid": "kpi",
+   "type": "field",
+   "question": "What is the Error rate KPI value?",
+   "answer": "2.58%",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "cell",
+   "type": "table",
+   "question": "In the table, what is the value in row '/v1/session' under column 'Δ vs last wk'? Answer 'blank' if the cell is empty.",
+   "answer": "-38%",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

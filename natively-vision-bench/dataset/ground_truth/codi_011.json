@@ -1,0 +1,563 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_011",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_011",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_011.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "5b27f7263a37101c81d68c865042aabe896252545aa4f8003c73442dd39ef024",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "monokai",
+  "mono_font": "ptmono",
+  "code_px": 14,
+  "ui_font": "system",
+  "skin": "casetabs",
+  "application": "AlgoLab",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    729,
+    1080
+   ],
+   "text": "2937. Warehouse Robot Route\nHard\nA robot starts at the top-left cell of an m x n grid and must reach the bottom-right cell. Cells with 1 are shelves and cannot be entered. The robot may remove at most r shelves on its route. Return the minimum number of moves, or -1 if the target is unreachable.\nExample 1:\nInput: grid = [[0,0,0],[1,1,0],[0,0,0],[0,1,1],[0,0,0]], r = 1\nOutput: 6\nExample 2:\nInput: grid = [[0,1,1],[1,1,1],[1,0,0]], r = 1\nOutput: -1\nConstraints:\n1 <= m, n <= 40\ngrid[i][j] is 0 or 1\n0 <= r <= m * n\ngrid[0][0] == grid[m - 1][n - 1] == 0",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    729,
+    82,
+    1920,
+    687
+   ],
+   "text": "int robotRoute(vector<vector<int>>& grid, int r) {\n    int m = grid.size(), n = grid[0].size();\n    vector<vector<vector<bool>>> seen(m, vector<vector<bool>>(n, vector<bool>(r + 1)));\n    queue<array<int, 4>> q;\n    q.push({0, 0, r, 0});\n    seen[0][0][r] = true;\n    const int dx[4] = {1, -1, 0, 0}, dy[4] = {0, 0, 1, -1};\n    while (!q.empty()) {\n        auto [x, y, left, d] = q.front(); q.pop();\n        if (x == m - 1 && y == n - 1) return d;\n        for (int k = 0; k < 4; ++k) {\n            int nx = x + dx[k], ny = y + dy[k];\n            if (nx < 0 || ny < 0 || nx >= m || ny >= n) continue;\n            int nl = left - grid[nx][ny];\n            if (nl >= 0 && !seen[nx][ny][nl]) {\n                seen[nx][ny][nl] = true;\n                q.push({nx, ny, nl, d + 1});\n            }\n        }\n    }\n    return -1;\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "cpp"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    729,
+    687,
+    1920,
+    1080
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\nCase 5\nCase 6\ngrid =\n[[0,0,0],[1,1,0],[0,0,0],[0,1,1],[0,0,0]]\nr =\n1\nExpected Output\n6\nWrong Answer\nOutput\n8",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "AlgoLab",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "C++",
+  "Auto",
+  "2937. Warehouse Robot Route",
+  "Hard",
+  "A robot starts at the top-left cell of an m x n grid and must reach the bottom-right cell. Cells with 1 are shelves and cannot be entered. The robot may remove at most r shelves on its route. Return the minimum number of moves, or -1 if the target is unreachable.",
+  "Example 1:",
+  "Input: grid = [[0,0,0],[1,1,0],[0,0,0],[0,1,1],[0,0,0]], r = 1",
+  "Output: 6",
+  "Example 2:",
+  "Input: grid = [[0,1,1],[1,1,1],[1,0,0]], r = 1",
+  "Output: -1",
+  "Constraints:",
+  "1 <= m, n <= 40",
+  "grid[i][j] is 0 or 1",
+  "0 <= r <= m * n",
+  "grid[0][0] == grid[m - 1][n - 1] == 0",
+  "int robotRoute(vector<vector<int>>& grid, int r) {",
+  "    int m = grid.size(), n = grid[0].size();",
+  "    vector<vector<vector<bool>>> seen(m, vector<vector<bool>>(n, vector<bool>(r + 1)));",
+  "    queue<array<int, 4>> q;",
+  "    q.push({0, 0, r, 0});",
+  "    seen[0][0][r] = true;",
+  "    const int dx[4] = {1, -1, 0, 0}, dy[4] = {0, 0, 1, -1};",
+  "    while (!q.empty()) {",
+  "        auto [x, y, left, d] = q.front(); q.pop();",
+  "        if (x == m - 1 && y == n - 1) return d;",
+  "        for (int k = 0; k < 4; ++k) {",
+  "            int nx = x + dx[k], ny = y + dy[k];",
+  "            if (nx < 0 || ny < 0 || nx >= m || ny >= n) continue;",
+  "            int nl = left - grid[nx][ny];",
+  "            if (nl >= 0 && !seen[nx][ny][nl]) {",
+  "                seen[nx][ny][nl] = true;",
+  "                q.push({nx, ny, nl, d + 1});",
+  "            }",
+  "        }",
+  "    }",
+  "    return -1;",
+  "}",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "Case 5",
+  "Case 6",
+  "grid =",
+  "[[0,0,0],[1,1,0],[0,0,0],[0,1,1],[0,0,0]]",
+  "r =",
+  "1",
+  "Expected Output",
+  "6",
+  "Wrong Answer",
+  "Output",
+  "8"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "cpp",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "int robotRoute(vector<vector<int>>& grid, int r) {",
+     "visible_text": "int robotRoute(vector<vector<int>>& grid, int r) {",
+     "state": "full",
+     "bbox": [
+      773.8,
+      91,
+      1193.9,
+      106
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    int m = grid.size(), n = grid[0].size();",
+     "visible_text": "    int m = grid.size(), n = grid[0].size();",
+     "state": "full",
+     "bbox": [
+      807.4,
+      112,
+      1143.5,
+      127
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    vector<vector<vector<bool>>> seen(m, vector<vector<bool>>(n, vector<bool>(r + 1)));",
+     "visible_text": "    vector<vector<vector<bool>>> seen(m, vector<vector<bool>>(n, vector<bool>(r + 1)));",
+     "state": "full",
+     "bbox": [
+      807.4,
+      133,
+      1504.8,
+      148
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    queue<array<int, 4>> q;",
+     "visible_text": "    queue<array<int, 4>> q;",
+     "state": "full",
+     "bbox": [
+      807.4,
+      154,
+      1000.7,
+      169
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    q.push({0, 0, r, 0});",
+     "visible_text": "    q.push({0, 0, r, 0});",
+     "state": "full",
+     "bbox": [
+      807.4,
+      175,
+      983.9,
+      190
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "    seen[0][0][r] = true;",
+     "visible_text": "    seen[0][0][r] = true;",
+     "state": "full",
+     "bbox": [
+      807.4,
+      196,
+      983.9,
+      211
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "    const int dx[4] = {1, -1, 0, 0}, dy[4] = {0, 0, 1, -1};",
+     "visible_text": "    const int dx[4] = {1, -1, 0, 0}, dy[4] = {0, 0, 1, -1};",
+     "state": "full",
+     "bbox": [
+      807.4,
+      217,
+      1269.7,
+      232
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "    while (!q.empty()) {",
+     "visible_text": "    while (!q.empty()) {",
+     "state": "full",
+     "bbox": [
+      807.4,
+      238,
+      975.5,
+      253
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "        auto [x, y, left, d] = q.front(); q.pop();",
+     "visible_text": "        auto [x, y, left, d] = q.front(); q.pop();",
+     "state": "full",
+     "bbox": [
+      841,
+      259,
+      1194,
+      274
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "        if (x == m - 1 && y == n - 1) return d;",
+     "visible_text": "        if (x == m - 1 && y == n - 1) return d;",
+     "state": "full",
+     "bbox": [
+      841,
+      280,
+      1168.8,
+      295
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "        for (int k = 0; k < 4; ++k) {",
+     "visible_text": "        for (int k = 0; k < 4; ++k) {",
+     "state": "full",
+     "bbox": [
+      841,
+      301,
+      1084.7,
+      316
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "            int nx = x + dx[k], ny = y + dy[k];",
+     "visible_text": "            int nx = x + dx[k], ny = y + dy[k];",
+     "state": "full",
+     "bbox": [
+      874.6,
+      322,
+      1168.7,
+      337
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "            if (nx < 0 || ny < 0 || nx >= m || ny >= n) continue;",
+     "visible_text": "            if (nx < 0 || ny < 0 || nx >= m || ny >= n) continue;",
+     "state": "full",
+     "bbox": [
+      874.6,
+      343,
+      1320,
+      358
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "            int nl = left - grid[nx][ny];",
+     "visible_text": "            int nl = left - grid[nx][ny];",
+     "state": "full",
+     "bbox": [
+      874.6,
+      364,
+      1118.3,
+      379
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "            if (nl >= 0 && !seen[nx][ny][nl]) {",
+     "visible_text": "            if (nl >= 0 && !seen[nx][ny][nl]) {",
+     "state": "full",
+     "bbox": [
+      874.6,
+      385,
+      1168.8,
+      400
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "                seen[nx][ny][nl] = true;",
+     "visible_text": "                seen[nx][ny][nl] = true;",
+     "state": "full",
+     "bbox": [
+      908.2,
+      406,
+      1109.9,
+      421
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "                q.push({nx, ny, nl, d + 1});",
+     "visible_text": "                q.push({nx, ny, nl, d + 1});",
+     "state": "full",
+     "bbox": [
+      908.2,
+      427,
+      1143.5,
+      442
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "            }",
+     "visible_text": "            }",
+     "state": "full",
+     "bbox": [
+      874.6,
+      448,
+      883,
+      463
+     ]
+    },
+    {
+     "ln": 19,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      841,
+      469,
+      849.4,
+      484
+     ]
+    },
+    {
+     "ln": 20,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      807.4,
+      490,
+      815.8,
+      505
+     ]
+    },
+    {
+     "ln": 21,
+     "text": "    return -1;",
+     "visible_text": "    return -1;",
+     "state": "full",
+     "bbox": [
+      807.4,
+      511,
+      891.4,
+      526
+     ]
+    },
+    {
+     "ln": 22,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      773.8,
+      532,
+      782.2,
+      547
+     ]
+    }
+   ],
+   "text": "int robotRoute(vector<vector<int>>& grid, int r) {\n    int m = grid.size(), n = grid[0].size();\n    vector<vector<vector<bool>>> seen(m, vector<vector<bool>>(n, vector<bool>(r + 1)));\n    queue<array<int, 4>> q;\n    q.push({0, 0, r, 0});\n    seen[0][0][r] = true;\n    const int dx[4] = {1, -1, 0, 0}, dy[4] = {0, 0, 1, -1};\n    while (!q.empty()) {\n        auto [x, y, left, d] = q.front(); q.pop();\n        if (x == m - 1 && y == n - 1) return d;\n        for (int k = 0; k < 4; ++k) {\n            int nx = x + dx[k], ny = y + dy[k];\n            if (nx < 0 || ny < 0 || nx >= m || ny >= n) continue;\n            int nl = left - grid[nx][ny];\n            if (nl >= 0 && !seen[nx][ny][nl]) {\n                seen[nx][ny][nl] = true;\n                q.push({nx, ny, nl, d + 1});\n            }\n        }\n    }\n    return -1;\n}",
+   "strict_text": "int robotRoute(vector<vector<int>>& grid, int r) {\n    int m = grid.size(), n = grid[0].size();\n    vector<vector<vector<bool>>> seen(m, vector<vector<bool>>(n, vector<bool>(r + 1)));\n    queue<array<int, 4>> q;\n    q.push({0, 0, r, 0});\n    seen[0][0][r] = true;\n    const int dx[4] = {1, -1, 0, 0}, dy[4] = {0, 0, 1, -1};\n    while (!q.empty()) {\n        auto [x, y, left, d] = q.front(); q.pop();\n        if (x == m - 1 && y == n - 1) return d;\n        for (int k = 0; k < 4; ++k) {\n            int nx = x + dx[k], ny = y + dy[k];\n            if (nx < 0 || ny < 0 || nx >= m || ny >= n) continue;\n            int nl = left - grid[nx][ny];\n            if (nl >= 0 && !seen[nx][ny][nl]) {\n                seen[nx][ny][nl] = true;\n                q.push({nx, ny, nl, d + 1});\n            }\n        }\n    }\n    return -1;\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "2937. Warehouse Robot Route",
+  "difficulty": "Hard",
+  "statement": "A robot starts at the top-left cell of an m x n grid and must reach the bottom-right cell. Cells with 1 are shelves and cannot be entered. The robot may remove at most r shelves on its route. Return the minimum number of moves, or -1 if the target is unreachable.",
+  "constraints": [
+   "1 <= m, n <= 40",
+   "grid[i][j] is 0 or 1",
+   "0 <= r <= m * n",
+   "grid[0][0] == grid[m - 1][n - 1] == 0"
+  ],
+  "examples": [
+   {
+    "input": "grid = [[0,0,0],[1,1,0],[0,0,0],[0,1,1],[0,0,0]], r = 1",
+    "output": "6"
+   },
+   {
+    "input": "grid = [[0,1,1],[1,1,1],[1,0,0]], r = 1",
+    "output": "-1"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "grid = [[0,0,0],[1,1,0],[0,0,0],[0,1,1],[0,0,0]], r = 1",
+   "expected_output": "6",
+   "actual_output": "8",
+   "status": "wrong_answer",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4",
+   "Case 5",
+   "Case 6"
+  ],
+  "active_tabs": [
+   "Case 1"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "wrong_answer",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 6 of the code exactly (without the line number).",
+   "answer": "seen[0][0][r] = true;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 7 of the code exactly (without the line number).",
+   "answer": "const int dx[4] = {1, -1, 0, 0}, dy[4] = {0, 0, 1, -1};",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "6",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Wrong Answer",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "actual",
+   "type": "expected_vs_actual",
+   "question": "What actual output did the code produce for the selected case?",
+   "answer": "8",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "C++",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

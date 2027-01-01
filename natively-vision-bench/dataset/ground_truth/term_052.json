@@ -1,0 +1,102 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_052",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_052",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_052.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "32406a67c6aa9b359624349a0a46d868f5e02de28650c4e1aaa4722adf66848d",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal",
+  "stack_trace"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": "andale",
+  "code_px": 14,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    1,
+    31,
+    1279,
+    719
+   ],
+   "text": "2026-11-10T05:50:07.942Z INFO  [http] GET /v1/items?page=758 200 1426ms\n2026-11-12T05:50:09.385Z WARN  [db] slow query took 420ms (threshold 250ms)\n2026-11-19T05:50:15.942Z WARN  [db] slow query took 433ms (threshold 250ms)\n2026-11-15T05:50:15.053Z ERROR [http] POST /v1/orders 500 1764ms err=\"deadline exceeded\"\nci@runner-7:/workspace$ cargo run\nthread 'main' panicked at src/main.rs:12:22:\nattempt to subtract with overflow\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\nerror: process didn't exit successfully: `target/debug/ring` (exit status: 101)\nci@runner-7:/workspace$ ",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 142×40",
+  "2026-11-10T05:50:07.942Z INFO  [http] GET /v1/items?page=758 200 1426ms",
+  "2026-11-12T05:50:09.385Z WARN  [db] slow query took 420ms (threshold 250ms)",
+  "2026-11-19T05:50:15.942Z WARN  [db] slow query took 433ms (threshold 250ms)",
+  "2026-11-15T05:50:15.053Z ERROR [http] POST /v1/orders 500 1764ms err=\"deadline exceeded\"",
+  "ci@runner-7:/workspace$ cargo run",
+  "thread 'main' panicked at src/main.rs:12:22:",
+  "attempt to subtract with overflow",
+  "note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+  "error: process didn't exit successfully: `target/debug/ring` (exit status: 101)",
+  "ci@runner-7:/workspace$ "
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "rust_panic"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_rust_panic",
+   "type": "diagnosis",
+   "question": "At which source location did the thread panic (file:line:col)?",
+   "answer": "src/main.rs:12:22",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "src/main.rs:12:22"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

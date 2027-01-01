@@ -1,0 +1,149 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "apps_010",
+ "scenario": "apps",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_apps_010",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "apps_010.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "614f01cc1b5102f2ea84e82a49f9f39d957d62a240647438b6c8e99ca7d77999",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "settings",
+ "screen_subtypes": [
+  "settings"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Settings",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "navigation",
+   "bbox": [
+    0,
+    0,
+    230,
+    1080
+   ],
+   "text": "General\nAppearance\nShortcuts\nPrivacy\nUpdates\nAbout",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "settings_panel",
+   "bbox": [
+    230,
+    0,
+    1920,
+    1080
+   ],
+   "text": "General\nLanguage\nEnglish (US)\nSend crash reports\nFont size\n14 px\nTheme\nSystem\nShow in menu bar\nHotkey\n⌥ Space",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "General",
+  "Appearance",
+  "Shortcuts",
+  "Privacy",
+  "Updates",
+  "About",
+  "General",
+  "Language",
+  "English (US)",
+  "Send crash reports",
+  "Font size",
+  "14 px",
+  "Theme",
+  "System",
+  "Show in menu bar",
+  "Hotkey",
+  "⌥ Space"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "app_extra": {
+   "settings": [
+    {
+     "name": "Language",
+     "type": "select",
+     "value": "English (US)"
+    },
+    {
+     "name": "Send crash reports",
+     "type": "toggle",
+     "value": false
+    },
+    {
+     "name": "Font size",
+     "type": "select",
+     "value": "14 px"
+    },
+    {
+     "name": "Theme",
+     "type": "select",
+     "value": "System"
+    },
+    {
+     "name": "Show in menu bar",
+     "type": "toggle",
+     "value": true
+    },
+    {
+     "name": "Hotkey",
+     "type": "text",
+     "value": "⌥ Space"
+    }
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "toggles_on",
+   "type": "field",
+   "question": "Which toggle settings are switched on? List their names.",
+   "answer": "Show in menu bar",
+   "answer_type": "set",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

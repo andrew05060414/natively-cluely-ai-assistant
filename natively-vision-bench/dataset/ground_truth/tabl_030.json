@@ -1,0 +1,214 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "tabl_030",
+ "scenario": "tables",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_tabl_030",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "tabl_030.png",
+  "width": 2940,
+  "height": 1912,
+  "sha256": "31d7b90615a975b8ded0d6207ebf30a22458b8d04553be7f6eb103f613d0f65c",
+  "viewport": "air13-1470x956@2",
+  "dpr": 2
+ },
+ "screen_type": "dashboard",
+ "screen_subtypes": [
+  "kpi_cards",
+  "bar_chart",
+  "table"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Analytics",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "kpi_cards",
+   "bbox": [
+    100,
+    166,
+    2840,
+    350
+   ],
+   "text": "Active users\n58,257\nError rate\n1.28%\np95 latency\n505 ms\nMRR\n$254.1k",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "chart",
+   "bbox": [
+    0,
+    390,
+    2940,
+    1178
+   ],
+   "text": "■ signups (thousands)\n8\nMon\n5\nTue\n43\nWed\n74\nThu\n67\nFri\n26\nSat\n22\nSun",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r3",
+   "type": "table",
+   "bbox": [
+    0,
+    1210,
+    2940,
+    1478
+   ],
+   "text": "Region\nQ1\nQ2\nQ3\nQ4\nYoY %\nNorth America\n$614,000\n$535,000\n$333,000\n-4.2%\nEMEA\n$671,000\n$224,000\n$505,000\n$854,000\n+9.0%\nLATAM\n$459,000\n$241,000\n$233,000\n$692,000\n+7.0%",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Growth dashboard · last 7 days",
+  "Active users",
+  "58,257",
+  "Error rate",
+  "1.28%",
+  "p95 latency",
+  "505 ms",
+  "MRR",
+  "$254.1k",
+  "■ signups (thousands)",
+  "8",
+  "Mon",
+  "5",
+  "Tue",
+  "43",
+  "Wed",
+  "74",
+  "Thu",
+  "67",
+  "Fri",
+  "26",
+  "Sat",
+  "22",
+  "Sun",
+  "Region",
+  "Q1",
+  "Q2",
+  "Q3",
+  "Q4",
+  "YoY %",
+  "North America",
+  "$614,000",
+  "$535,000",
+  "$333,000",
+  "-4.2%",
+  "EMEA",
+  "$671,000",
+  "$224,000",
+  "$505,000",
+  "$854,000",
+  "+9.0%",
+  "LATAM",
+  "$459,000",
+  "$241,000",
+  "$233,000",
+  "$692,000",
+  "+7.0%"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "title": "Quarterly revenue by region",
+   "cells": [
+    [
+     "Region",
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "YoY %"
+    ],
+    [
+     "North America",
+     "",
+     "$614,000",
+     "$535,000",
+     "$333,000",
+     "-4.2%"
+    ],
+    [
+     "EMEA",
+     "$671,000",
+     "$224,000",
+     "$505,000",
+     "$854,000",
+     "+9.0%"
+    ],
+    [
+     "LATAM",
+     "$459,000",
+     "$241,000",
+     "$233,000",
+     "$692,000",
+     "+7.0%"
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "bar",
+   "type": "chart",
+   "question": "What value is labelled on the Mon bar?",
+   "answer": "8",
+   "answer_type": "number",
+   "dropped_reason": null
+  },
+  {
+   "qid": "kpi",
+   "type": "field",
+   "question": "What is the Error rate KPI value?",
+   "answer": "1.28%",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "cell",
+   "type": "table",
+   "question": "In the table, what is the value in row 'EMEA' under column 'Q2'? Answer 'blank' if the cell is empty.",
+   "answer": "$224,000",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

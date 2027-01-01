@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; }
+.code .crow { display: flex; white-space: pre; align-items: baseline; min-height: 1.5em; }
+.code .gt-gutter { display: inline-block; min-width: 3.2em; padding-right: 1.2em; text-align: right; flex: none; user-select: none; }
+.code .gt-code { white-space: pre; flex: none; }
+.code .squiggle { text-decoration: underline wavy #f14c4c; text-decoration-skip-ink: none; text-underline-offset: 3px; }
+.code .diag-msg { margin-left: 2.5em; font-style: italic; opacity: .85; color: #f14c4c; white-space: pre; flex: none; }
+.cursor::after { content: ''; display: inline-block; width: 2px; height: 1.1em; background: currentColor; vertical-align: text-bottom; }
+
+body { background:#0d1117; color:#e6edf3; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; }
+
+.top { height: 44px; display:flex; align-items:center; gap:18px; padding:0 16px; background:#161b22; border-bottom:1px solid #30363d; font-size:14px; }
+.brand { font-weight:700; color:#58a6ff; }
+.pane { background:#0d1117; overflow:hidden; position:relative; }
+.ptitle { font-size:22px; font-weight:650; margin:18px 20px 8px; }
+.badge { display:inline-block; font-size:12px; padding:3px 9px; border-radius:10px; margin:0 20px 12px; font-weight:600; }
+.para { margin:0 20px 12px; font-size:15px; line-height:1.55; }
+.exh { margin:16px 20px 6px; font-weight:650; font-size:15px; }
+.exbox { margin:0 20px 10px; padding:10px 12px; border-left:3px solid #30363d; background:#161b22; font-family:Menlo, monospace; font-size:13.5px; line-height:1.7; }
+.cons li { margin:4px 0 4px 40px; font-family:Menlo, monospace; font-size:13px; }
+.edhead { height:38px; display:flex; align-items:center; gap:12px; padding:0 12px; background:#161b22; border-bottom:1px solid #30363d; font-size:13px; }
+.dd { padding:4px 10px; border:1px solid #30363d; border-radius:6px; }
+.btn { padding:6px 14px; border-radius:6px; font-size:13px; font-weight:600; }
+.btn.run { background:#21262d; } .btn.sub { background:#3fb950; color:#fff; }
+.tabs { display:flex; gap:6px; padding:8px 12px; border-bottom:1px solid #30363d; font-size:13px; flex-wrap:nowrap; }
+.tab { padding:4px 10px; border-radius:6px; background:#161b22; white-space:nowrap; }
+.tab.sel { background:#21262d; font-weight:650; outline:1px solid #58a6ff; }
+.tclabel { font-size:12px; color:#8b949e; margin:10px 14px 4px; }
+.tcval { margin:0 14px 6px; padding:8px 10px; background:#161b22; border-radius:6px; font-family:Menlo, monospace; font-size:13px; white-space:pre; }
+.status { margin:10px 14px; font-size:16px; font-weight:700; }
+.code .sx-kw { color: #ff79c6; }
+.code .sx-str { color: #f1fa8c; }
+.code .sx-num { color: #bd93f9; }
+.code .sx-com { color: #6272a4; }
+.code .sx-fn { color: #50fa7b; }
+.code .sx-op { color: #f8f8f2; }
+.code .sx-type { color: #8be9fd; }
+.code { color: #f8f8f2; }
+.code { background:#0d1117; padding-top:6px; }
+</style></head><body><div class="top"><span class="gt brand" data-kind="ui_label" style="">CodeTrail</span><span class="gt " data-kind="ui_label" style="">Problems</span><span class="gt " data-kind="ui_label" style="">Contest</span><span class="gt " data-kind="ui_label" style="">Discuss</span><span style="flex:1"></span><span class="gt " data-kind="ui_label" style="">Practice mode</span></div><div style="display:flex;height:856px"><div class="gt-region pane" data-rid="r1" data-rtype="problem_statement" data-order="0" style="width:604px;height:856px;overflow:hidden;border-right:1px solid #30363d"><div class="gt ptitle" data-kind="title" data-field="title" style="">2582. Bitmask Toggles</div><span class="gt badge" data-kind="difficulty" data-field="difficulty" style="color:#ffc01e;background:#ffc01e22">Medium</span><div class="gt para" data-kind="statement" data-field="statement" style="">Start with mask = 0. For each operation x in ops, toggle bit x of mask (0-indexed). After all operations, return the number of set bits in mask XOR seed.</div><div class="gt exh" data-kind="example_heading" style="">Example 1:</div><div class="exbox"><div class="gt " data-kind="example_input" style="">Input: ops = [0,1,1,3], seed = 5</div><div class="gt " data-kind="example_output" style="">Output: 2</div></div><div class="gt exh" data-kind="example_heading" style="">Example 2:</div><div class="exbox"><div class="gt " data-kind="example_input" style="">Input: ops = [2,2], seed = 0</div><div class="gt " data-kind="example_output" style="">Output: 0</div></div><div class="gt exh" data-kind="constraints_heading" style="">Constraints:</div><ul class="cons"><li class="gt " data-kind="constraint" style="">1 &lt;= ops.length &lt;= 10^5</li><li class="gt " data-kind="constraint" style="">0 &lt;= ops[i] &lt; 31</li><li class="gt " data-kind="constraint" style="">0 &lt;= seed &lt; 2^31</li></ul></div><div style="flex:1;display:flex;flex-direction:column"><div class="edhead"><span class="gt " data-kind="ui_label" style="font-weight:650">Code</span><span class="gt dd" data-kind="language" data-field="language">Python3</span><span class="gt " data-kind="ui_label" style="">Auto</span><span style="flex:1"></span><span class="gt btn run" data-kind="button">Run</span><span class="gt btn sub" data-kind="button">Submit</span></div><div class="gt-region code" data-rid="r2" data-rtype="code_editor" data-order="1" data-lang="python" style="font-family:'Andale Mono', Menlo, monospace;font-size:13px;line-height:1.5;height:493px;width:100%;overflow:hidden;position:relative;"><div class="crow" style=""><span class="gt gt-gutter" data-kind="gutter" style="color:#8b949e">1</span><div class="gt gt-code" data-kind="code" data-ln="1"><span class="sx-kw">def</span> <span class="sx-fn">toggles</span><span class="sx-op">(</span>ops<span class="sx-op">,</span> seed<span class="sx-op">)</span><span class="sx-op">:</span></div></div><div class="crow" style=""><span class="gt gt-gutter" data-kind="gutter" style="color:#8b949e">2</span><div class="gt gt-code" data-kind="code" data-ln="2">    mask <span class="sx-op">=</span> <span class="sx-num">0</span></div></div><div class="crow" style=""><span class="gt gt-gutter" data-kind="gutter" style="color:#8b949e">3</span><div class="gt gt-code" data-kind="code" data-ln="3">    <span class="sx-kw">for</span> x <span class="sx-op">in</span> ops<span class="sx-op">:</span></div></div><div class="crow" style=""><span class="gt gt-gutter" data-kind="gutter" style="color:#8b949e">4</span><div class="gt gt-code" data-kind="code" data-ln="4">        mask <span class="sx-op">^</span><span class="sx-op">=</span> <span class="sx-num">1</span> <span class="sx-op">&lt;&lt;</span> x</div></div><div class="crow" style="background:rgba(120,160,255,.18);"><span class="gt gt-gutter" data-kind="gutter" style="color:#8b949e">5</span><div class="gt gt-code" data-kind="code" data-ln="5">    <span class="sx-kw">return</span> <span class="sx-type">bin</span><span class="sx-op">(</span>mask <span class="sx-op">^</span> seed<span class="sx-op">)</span><span class="sx-op">.</span>count<span class="sx-op">(</span><span class="sx-str">&quot;</span><span class="sx-str">1</span><span class="sx-str">&quot;</span><span class="sx-op">)</span></div></div></div><div class="gt-region pane" data-rid="r3" data-rtype="test_cases" data-order="2" style="height:325px;overflow:hidden;border-top:1px solid #30363d"><div class="gt " data-kind="ui_label" style="font-weight:650;padding:8px 14px">Testcase</div><div class="tabs"><span class="gt tab sel" data-kind="case_tab">Case 1</span><span class="gt tab" data-kind="case_tab">Case 2</span><span class="gt tab" data-kind="case_tab">Case 3</span><span class="gt tab" data-kind="case_tab">Case 4</span></div><div class="gt tclabel" data-kind="tc_label" style="">ops =</div><div class="gt tcval" data-kind="tc_input" style="">[0,1,1,3]</div><div class="gt tclabel" data-kind="tc_label" style="">seed =</div><div class="gt tcval" data-kind="tc_input" style="">5</div><div class="gt tclabel" data-kind="tc_label" style="">Expected Output</div><div class="gt tcval" data-kind="tc_expected" style="">2</div></div></div></div></body></html>

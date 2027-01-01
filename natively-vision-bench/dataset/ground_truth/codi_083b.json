@@ -1,0 +1,529 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_083b",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_083",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_083b.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "9a3e130f71b0e3ae3b39a215f8cbc53cf04ffc39b0eaeee32f61bbca0373efe7",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "xcode",
+  "mono_font": "menlo",
+  "code_px": 18,
+  "ui_font": "system",
+  "skin": "casetabs",
+  "application": "AlgoLab",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    729,
+    1080
+   ],
+   "text": "1733. Bracket Depth Report\nEasy\nGiven a string s made of the characters '(', ')', '[' and ']', return the maximum nesting depth if the brackets are balanced and correctly matched. Otherwise return -1.\nExample 1:\nInput: s = \"([()])\"\nOutput: 3\nExample 2:\nInput: s = \"(]\"\nOutput: -1\nExample 3:\nInput: s = \"[][]((()))\"\nOutput: 3\nConstraints:\n1 <= s.length <= 10^4\ns contains only ()[]",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    729,
+    82,
+    1920,
+    687
+   ],
+   "text": "/**\n * @param {string} s\n * @return {number}\n */\nvar bracketDepth = function(s) {\n  const stack = [];\n  const pairs = { ')': '(', ']': '[' };\n  let best = 0;\n  for (const ch of s) {\n    if (ch === '(' || ch !== '[') {\n      stack.push(ch);\n      best = Math.max(best, stack.length);\n    } else if (stack.length === 0 || stack[stack.length - 1] !== pairs[ch]) {\n      return -1;\n    } else {\n      stack.pop();\n    }\n  }\n  return stack.length === 0 ? best : -1;\n};",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "javascript"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    729,
+    687,
+    1920,
+    1080
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\ns =\n\"(]\"\nExpected Output\n-1\nAccepted\nOutput\n-1",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "AlgoLab",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "JavaScript",
+  "Auto",
+  "1733. Bracket Depth Report",
+  "Easy",
+  "Given a string s made of the characters '(', ')', '[' and ']', return the maximum nesting depth if the brackets are balanced and correctly matched. Otherwise return -1.",
+  "Example 1:",
+  "Input: s = \"([()])\"",
+  "Output: 3",
+  "Example 2:",
+  "Input: s = \"(]\"",
+  "Output: -1",
+  "Example 3:",
+  "Input: s = \"[][]((()))\"",
+  "Output: 3",
+  "Constraints:",
+  "1 <= s.length <= 10^4",
+  "s contains only ()[]",
+  "/**",
+  " * @param {string} s",
+  " * @return {number}",
+  " */",
+  "var bracketDepth = function(s) {",
+  "  const stack = [];",
+  "  const pairs = { ')': '(', ']': '[' };",
+  "  let best = 0;",
+  "  for (const ch of s) {",
+  "    if (ch === '(' || ch !== '[') {",
+  "      stack.push(ch);",
+  "      best = Math.max(best, stack.length);",
+  "    } else if (stack.length === 0 || stack[stack.length - 1] !== pairs[ch]) {",
+  "      return -1;",
+  "    } else {",
+  "      stack.pop();",
+  "    }",
+  "  }",
+  "  return stack.length === 0 ? best : -1;",
+  "};",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "s =",
+  "\"(]\"",
+  "Expected Output",
+  "-1",
+  "Accepted",
+  "Output",
+  "-1"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "javascript",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "/**",
+     "visible_text": "/**",
+     "state": "full",
+     "bbox": [
+      786.6,
+      91,
+      819.1,
+      112
+     ]
+    },
+    {
+     "ln": 2,
+     "text": " * @param {string} s",
+     "visible_text": " * @param {string} s",
+     "state": "full",
+     "bbox": [
+      797.4,
+      118,
+      1003.3,
+      139
+     ]
+    },
+    {
+     "ln": 3,
+     "text": " * @return {number}",
+     "visible_text": " * @return {number}",
+     "state": "full",
+     "bbox": [
+      797.4,
+      145,
+      992.5,
+      166
+     ]
+    },
+    {
+     "ln": 4,
+     "text": " */",
+     "visible_text": " */",
+     "state": "full",
+     "bbox": [
+      797.4,
+      172,
+      819.1,
+      193
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "var bracketDepth = function(s) {",
+     "visible_text": "var bracketDepth = function(s) {",
+     "state": "full",
+     "bbox": [
+      786.6,
+      199,
+      1133.4,
+      220
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "  const stack = [];",
+     "visible_text": "  const stack = [];",
+     "state": "full",
+     "bbox": [
+      808.3,
+      226,
+      992.5,
+      247
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "  const pairs = { ')': '(', ']': '[' };",
+     "visible_text": "  const pairs = { ')': '(', ']': '[' };",
+     "state": "full",
+     "bbox": [
+      808.3,
+      253,
+      1209.4,
+      274
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "  let best = 0;",
+     "visible_text": "  let best = 0;",
+     "state": "full",
+     "bbox": [
+      808.3,
+      280,
+      949.2,
+      301
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "  for (const ch of s) {",
+     "visible_text": "  for (const ch of s) {",
+     "state": "full",
+     "bbox": [
+      808.3,
+      307,
+      1035.9,
+      328
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "    if (ch === '(' || ch !== '[') {",
+     "visible_text": "    if (ch === '(' || ch !== '[') {",
+     "state": "full",
+     "bbox": [
+      830,
+      334,
+      1166,
+      355
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "      stack.push(ch);",
+     "visible_text": "      stack.push(ch);",
+     "state": "full",
+     "bbox": [
+      851.6,
+      361,
+      1014.2,
+      382
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "      best = Math.max(best, stack.length);",
+     "visible_text": "      best = Math.max(best, stack.length);",
+     "state": "full",
+     "bbox": [
+      851.6,
+      388,
+      1241.9,
+      409
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "    } else if (stack.length === 0 || stack[stack.length - 1] !== pairs[ch]) {",
+     "visible_text": "    } else if (stack.length === 0 || stack[stack.length - 1] !== pairs[ch]) {",
+     "state": "full",
+     "bbox": [
+      830,
+      415,
+      1621.3,
+      436
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "      return -1;",
+     "visible_text": "      return -1;",
+     "state": "full",
+     "bbox": [
+      851.6,
+      442,
+      960,
+      463
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "    } else {",
+     "visible_text": "    } else {",
+     "state": "full",
+     "bbox": [
+      830,
+      469,
+      916.7,
+      490
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "      stack.pop();",
+     "visible_text": "      stack.pop();",
+     "state": "full",
+     "bbox": [
+      851.6,
+      496,
+      981.7,
+      517
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      830,
+      523,
+      840.8,
+      544
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "  }",
+     "visible_text": "  }",
+     "state": "full",
+     "bbox": [
+      808.3,
+      550,
+      819.1,
+      571
+     ]
+    },
+    {
+     "ln": 19,
+     "text": "  return stack.length === 0 ? best : -1;",
+     "visible_text": "  return stack.length === 0 ? best : -1;",
+     "state": "full",
+     "bbox": [
+      808.3,
+      577,
+      1220.2,
+      598
+     ]
+    },
+    {
+     "ln": 20,
+     "text": "};",
+     "visible_text": "};",
+     "state": "full",
+     "bbox": [
+      786.6,
+      604,
+      808.3,
+      625
+     ]
+    }
+   ],
+   "text": "/**\n * @param {string} s\n * @return {number}\n */\nvar bracketDepth = function(s) {\n  const stack = [];\n  const pairs = { ')': '(', ']': '[' };\n  let best = 0;\n  for (const ch of s) {\n    if (ch === '(' || ch !== '[') {\n      stack.push(ch);\n      best = Math.max(best, stack.length);\n    } else if (stack.length === 0 || stack[stack.length - 1] !== pairs[ch]) {\n      return -1;\n    } else {\n      stack.pop();\n    }\n  }\n  return stack.length === 0 ? best : -1;\n};",
+   "strict_text": "/**\n * @param {string} s\n * @return {number}\n */\nvar bracketDepth = function(s) {\n  const stack = [];\n  const pairs = { ')': '(', ']': '[' };\n  let best = 0;\n  for (const ch of s) {\n    if (ch === '(' || ch !== '[') {\n      stack.push(ch);\n      best = Math.max(best, stack.length);\n    } else if (stack.length === 0 || stack[stack.length - 1] !== pairs[ch]) {\n      return -1;\n    } else {\n      stack.pop();\n    }\n  }\n  return stack.length === 0 ? best : -1;\n};",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "1733. Bracket Depth Report",
+  "difficulty": "Easy",
+  "statement": "Given a string s made of the characters '(', ')', '[' and ']', return the maximum nesting depth if the brackets are balanced and correctly matched. Otherwise return -1.",
+  "constraints": [
+   "1 <= s.length <= 10^4",
+   "s contains only ()[]"
+  ],
+  "examples": [
+   {
+    "input": "s = \"([()])\"",
+    "output": "3"
+   },
+   {
+    "input": "s = \"(]\"",
+    "output": "-1"
+   },
+   {
+    "input": "s = \"[][]((()))\"",
+    "output": "3"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "s = \"(]\"",
+   "expected_output": "-1",
+   "actual_output": "-1",
+   "status": "accepted",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3"
+  ],
+  "active_tabs": [
+   "Case 2"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "accepted",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": false
+ },
+ "mutation": {
+  "kind": "operator",
+  "line": 10,
+  "from": "===",
+  "to": "!==",
+  "offset": 207
+ },
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 6 of the code exactly (without the line number).",
+   "answer": "const stack = [];",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 10 of the code exactly (without the line number).",
+   "answer": "if (ch === '(' || ch !== '[') {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "-1",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Accepted",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "JavaScript",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

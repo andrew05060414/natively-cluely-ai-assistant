@@ -1,0 +1,543 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "cc_fmp_mut2",
+ "scenario": "coding_challenge",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_fmp",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "cc_fmp_mut2.png",
+  "width": 2047,
+  "height": 1115,
+  "sha256": "328e0807b35454ce262c1fa147b645aec501937d3db3a1561e1d1d55666f62c6",
+  "viewport": "user-2047x1115",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "github",
+  "mono_font": "ptmono",
+  "code_px": 14,
+  "ui_font": "avenir",
+  "skin": "casetabs",
+  "application": "AlgoLab",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    777,
+    1115
+   ],
+   "text": "Description\nEditorial\nSolutions\nSubmissions\nFirst Missing Positive\nHard\nGiven an unsorted integer array nums, return the smallest positive integer that is not present in nums.\nYou must implement an algorithm that runs in O(n) time and uses O(1) auxiliary space.\nConstraints:\n1 <= nums.length <= 10^5\n-2^31 <= nums[i] <= 2^31 - 1\nExample 1:\nInput: nums = [1,2,0]\nOutput: 3\nExplanation: The numbers in the range [1,2] are all in the array.\nExample 2:",
+   "reading_order": 0,
+   "clipped": true,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    777,
+    82,
+    2047,
+    538
+   ],
+   "text": "class Solution {\n    public int firstMissingPositive(int[] nums) {\n        int n = nums.length;\n        for (int i = 0; i < n; i++) {\n            while (nums[i] > 0 && nums[i] < n && nums[nums[i] - 1] != nums[i]) {\n                int targetIdx = nums[i] - 1;\n                int temp = nums[targetIdx];\n                nums[targetIdx] = nums[i];\n                nums[i] = temp;\n            }\n        }\n        for (int i = 0; i < n; i++) {\n            if (nums[i] != i + 1) {\n                return i + 1;\n            }\n        }\n        return n + 1;\n    }\n",
+   "reading_order": 1,
+   "clipped": true,
+   "lang": "java"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    777,
+    538,
+    2047,
+    1115
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\nCase 5\nCase 6\nCase 7\nCase 8\nCase 9\nnums =\n[1,2,0]\nExpected Output\n3",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "AlgoLab",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Java",
+  "Auto",
+  "Run",
+  "Submit",
+  "Description",
+  "Editorial",
+  "Solutions",
+  "Submissions",
+  "First Missing Positive",
+  "Hard",
+  "Given an unsorted integer array nums, return the smallest positive integer that is not present in nums.",
+  "You must implement an algorithm that runs in O(n) time and uses O(1) auxiliary space.",
+  "Constraints:",
+  "1 <= nums.length <= 10^5",
+  "-2^31 <= nums[i] <= 2^31 - 1",
+  "Example 1:",
+  "Input: nums = [1,2,0]",
+  "Output: 3",
+  "Explanation: The numbers in the range [1,2] are all in the array.",
+  "Example 2:",
+  "class Solution {",
+  "    public int firstMissingPositive(int[] nums) {",
+  "        int n = nums.length;",
+  "        for (int i = 0; i < n; i++) {",
+  "            while (nums[i] > 0 && nums[i] < n && nums[nums[i] - 1] != nums[i]) {",
+  "                int targetIdx = nums[i] - 1;",
+  "                int temp = nums[targetIdx];",
+  "                nums[targetIdx] = nums[i];",
+  "                nums[i] = temp;",
+  "            }",
+  "        }",
+  "        for (int i = 0; i < n; i++) {",
+  "            if (nums[i] != i + 1) {",
+  "                return i + 1;",
+  "            }",
+  "        }",
+  "        return n + 1;",
+  "    }",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "Case 5",
+  "Case 6",
+  "Case 7",
+  "Case 8",
+  "Case 9",
+  "nums =",
+  "[1,2,0]",
+  "Expected Output",
+  "3"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "java",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "class Solution {",
+     "visible_text": "class Solution {",
+     "state": "full",
+     "bbox": [
+      821.8,
+      91,
+      956.2,
+      106
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    public int firstMissingPositive(int[] nums) {",
+     "visible_text": "    public int firstMissingPositive(int[] nums) {",
+     "state": "full",
+     "bbox": [
+      855.4,
+      112,
+      1233.5,
+      127
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "        int n = nums.length;",
+     "visible_text": "        int n = nums.length;",
+     "state": "full",
+     "bbox": [
+      889,
+      133,
+      1057,
+      148
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 5,
+     "text": "        for (int i = 0; i < n; i++) {",
+     "visible_text": "        for (int i = 0; i < n; i++) {",
+     "state": "full",
+     "bbox": [
+      889,
+      175,
+      1132.7,
+      190
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "            while (nums[i] > 0 && nums[i] < n && nums[nums[i] - 1] != nums[i]) {",
+     "visible_text": "            while (nums[i] > 0 && nums[i] < n && nums[nums[i] - 1] != nums[i]) {",
+     "state": "full",
+     "bbox": [
+      922.6,
+      196,
+      1494.1,
+      211
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "                int targetIdx = nums[i] - 1;",
+     "visible_text": "                int targetIdx = nums[i] - 1;",
+     "state": "full",
+     "bbox": [
+      956.2,
+      217,
+      1191.5,
+      232
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "                int temp = nums[targetIdx];",
+     "visible_text": "                int temp = nums[targetIdx];",
+     "state": "full",
+     "bbox": [
+      956.2,
+      238,
+      1183,
+      253
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "                nums[targetIdx] = nums[i];",
+     "visible_text": "                nums[targetIdx] = nums[i];",
+     "state": "full",
+     "bbox": [
+      956.2,
+      259,
+      1174.7,
+      274
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "                nums[i] = temp;",
+     "visible_text": "                nums[i] = temp;",
+     "state": "full",
+     "bbox": [
+      956.2,
+      280,
+      1082.2,
+      295
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "            }",
+     "visible_text": "            }",
+     "state": "full",
+     "bbox": [
+      922.6,
+      301,
+      931,
+      316
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      889,
+      322,
+      897.4,
+      337
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 14,
+     "text": "        for (int i = 0; i < n; i++) {",
+     "visible_text": "        for (int i = 0; i < n; i++) {",
+     "state": "full",
+     "bbox": [
+      889,
+      364,
+      1132.7,
+      379
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "            if (nums[i] != i + 1) {",
+     "visible_text": "            if (nums[i] != i + 1) {",
+     "state": "full",
+     "bbox": [
+      922.6,
+      385,
+      1115.9,
+      400
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "                return i + 1;",
+     "visible_text": "                return i + 1;",
+     "state": "full",
+     "bbox": [
+      956.2,
+      406,
+      1065.4,
+      421
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "            }",
+     "visible_text": "            }",
+     "state": "full",
+     "bbox": [
+      922.6,
+      427,
+      931,
+      442
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      889,
+      448,
+      897.4,
+      463
+     ]
+    },
+    {
+     "ln": 19,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 20,
+     "text": "        return n + 1;",
+     "visible_text": "        return n + 1;",
+     "state": "full",
+     "bbox": [
+      889,
+      490,
+      998.2,
+      505
+     ]
+    },
+    {
+     "ln": 21,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      855.4,
+      511,
+      863.8,
+      526
+     ]
+    },
+    {
+     "ln": 22,
+     "text": "}",
+     "visible_text": "",
+     "state": "partial",
+     "bbox": [
+      821.8,
+      532,
+      830.2,
+      547
+     ]
+    }
+   ],
+   "text": "class Solution {\n    public int firstMissingPositive(int[] nums) {\n        int n = nums.length;\n\n        for (int i = 0; i < n; i++) {\n            while (nums[i] > 0 && nums[i] < n && nums[nums[i] - 1] != nums[i]) {\n                int targetIdx = nums[i] - 1;\n                int temp = nums[targetIdx];\n                nums[targetIdx] = nums[i];\n                nums[i] = temp;\n            }\n        }\n\n        for (int i = 0; i < n; i++) {\n            if (nums[i] != i + 1) {\n                return i + 1;\n            }\n        }\n\n        return n + 1;\n    }\n}",
+   "strict_text": "class Solution {\n    public int firstMissingPositive(int[] nums) {\n        int n = nums.length;\n\n        for (int i = 0; i < n; i++) {\n            while (nums[i] > 0 && nums[i] < n && nums[nums[i] - 1] != nums[i]) {\n                int targetIdx = nums[i] - 1;\n                int temp = nums[targetIdx];\n                nums[targetIdx] = nums[i];\n                nums[i] = temp;\n            }\n        }\n\n        for (int i = 0; i < n; i++) {\n            if (nums[i] != i + 1) {\n                return i + 1;\n            }\n        }\n\n        return n + 1;\n    }",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "incomplete": true,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [
+    22
+   ],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "First Missing Positive",
+  "difficulty": "Hard",
+  "statement": "Given an unsorted integer array nums, return the smallest positive integer that is not present in nums. You must implement an algorithm that runs in O(n) time and uses O(1) auxiliary space.",
+  "constraints": [
+   "1 <= nums.length <= 10^5",
+   "-2^31 <= nums[i] <= 2^31 - 1"
+  ],
+  "examples": [
+   {
+    "input": "nums = [1,2,0]",
+    "output": "3"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "nums = [1,2,0]",
+   "expected_output": "3",
+   "actual_output": null,
+   "status": "unknown",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4",
+   "Case 5",
+   "Case 6",
+   "Case 7",
+   "Case 8",
+   "Case 9"
+  ],
+  "active_tabs": [
+   "Case 1"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "unknown",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true,
+  "examples_visible": 1,
+  "fixture_note": "Synthetic replica of user's AlgoMaster 'First Missing Positive' screenshot (original not found in project files)."
+ },
+ "mutation": {
+  "kind": "operator",
+  "line": 6,
+  "from": "<=",
+  "to": "<"
+ },
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 8 of the code exactly (without the line number).",
+   "answer": "int temp = nums[targetIdx];",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 1 of the code exactly (without the line number).",
+   "answer": "class Solution {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "3",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "not run",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Java",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

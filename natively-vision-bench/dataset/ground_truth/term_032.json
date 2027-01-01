@@ -1,0 +1,100 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_032",
+ "scenario": "terminal",
+ "split": "dev",
+ "sets": [
+  "smoke",
+  "screening"
+ ],
+ "group": "g_term_032",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_032.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "8d049ed594fd886d083073289dd6c924a3600e91f71c045b174d03c8c826fc6a",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": "monaco",
+  "code_px": 13,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    2,
+    62,
+    2558,
+    1598
+   ],
+   "text": "dev@buildbox ~/ledger % docker ps\nCONTAINER ID   IMAGE              COMMAND                  STATUS                   PORTS                    NAMES\n3f2a9c1d7e8b   postgres:16.4      \"docker-entrypoint.s…\"   Up 2 hours (healthy)     0.0.0.0:5432->5432/tcp   db\na91b0c3e5d2f   redis:7.2-alpine   \"redis-server --appe…\"   Up 2 hours               6379/tcp                 cache\nc7d81e2f4a90   ledger-api:0.14.2  \"node dist/server.js\"    Restarting (1) 9s ago                             api",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 142×44",
+  "dev@buildbox ~/ledger % docker ps",
+  "CONTAINER ID   IMAGE              COMMAND                  STATUS                   PORTS                    NAMES",
+  "3f2a9c1d7e8b   postgres:16.4      \"docker-entrypoint.s…\"   Up 2 hours (healthy)     0.0.0.0:5432->5432/tcp   db",
+  "a91b0c3e5d2f   redis:7.2-alpine   \"redis-server --appe…\"   Up 2 hours               6379/tcp                 cache",
+  "c7d81e2f4a90   ledger-api:0.14.2  \"node dist/server.js\"    Restarting (1) 9s ago                             api"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "docker"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_docker",
+   "type": "diagnosis",
+   "question": "Which container is restarting?",
+   "answer": "api (ledger-api:0.14.2)",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "api",
+    "ledger-api:0.14.2"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

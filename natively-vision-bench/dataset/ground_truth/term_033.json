@@ -1,0 +1,103 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_033",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_033",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_033.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "d60280b14eb48a162aa9b6a093d67a1dec27a267744f56bab4fc215aa1df210b",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": "menlo",
+  "code_px": 11,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    50,
+    110,
+    2510,
+    1550
+   ],
+   "text": "PS C:\\src\\ledger> tail -f logs/app.log\n2026-11-14T06:18:22.148Z INFO  [http] GET /v1/items?page=67 200 449ms\n2026-11-16T06:18:25.701Z WARN  [db] slow query took 590ms (threshold 250ms)\n2026-11-15T06:18:27.845Z INFO  [http] GET /v1/items?page=408 200 2330ms\n2026-11-12T06:18:33.961Z INFO  [auth] user_id=42975 login ok ip=10.0.207.136\n2026-11-21T06:18:33.140Z INFO  [auth] user_id=76213 login ok ip=10.0.188.126\n2026-11-14T06:18:38.523Z DEBUG [cache] hit ratio=0.577 keys=297\n2026-11-12T06:18:44.377Z INFO  [auth] user_id=67285 login ok ip=10.0.191.193\n2026-11-19T06:18:49.953Z ERROR [http] POST /v1/orders 500 701ms err=\"deadline exceeded\"\n2026-11-20T06:18:55.158Z WARN  [db] slow query took 1634ms (threshold 250ms)\n2026-11-17T06:18:56.067Z INFO  [http] GET /v1/items?page=603 200 1602ms\n2026-11-20T06:19:00.270Z ERROR [http] POST /v1/orders 500 553ms err=\"deadline exceeded\"\n2026-11-20T06:19:00.891Z INFO  [http] GET /v1/items?page=765 200 298ms\n2026-11-16T06:19:07.275Z DEBUG [cache] hit ratio=0.807 keys=858\n2026-11-12T06:19:11.390Z WARN  [db] slow query took 165ms (threshold 250ms)",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Windows PowerShell",
+  "PS C:\\src\\ledger> tail -f logs/app.log",
+  "2026-11-14T06:18:22.148Z INFO  [http] GET /v1/items?page=67 200 449ms",
+  "2026-11-16T06:18:25.701Z WARN  [db] slow query took 590ms (threshold 250ms)",
+  "2026-11-15T06:18:27.845Z INFO  [http] GET /v1/items?page=408 200 2330ms",
+  "2026-11-12T06:18:33.961Z INFO  [auth] user_id=42975 login ok ip=10.0.207.136",
+  "2026-11-21T06:18:33.140Z INFO  [auth] user_id=76213 login ok ip=10.0.188.126",
+  "2026-11-14T06:18:38.523Z DEBUG [cache] hit ratio=0.577 keys=297",
+  "2026-11-12T06:18:44.377Z INFO  [auth] user_id=67285 login ok ip=10.0.191.193",
+  "2026-11-19T06:18:49.953Z ERROR [http] POST /v1/orders 500 701ms err=\"deadline exceeded\"",
+  "2026-11-20T06:18:55.158Z WARN  [db] slow query took 1634ms (threshold 250ms)",
+  "2026-11-17T06:18:56.067Z INFO  [http] GET /v1/items?page=603 200 1602ms",
+  "2026-11-20T06:19:00.270Z ERROR [http] POST /v1/orders 500 553ms err=\"deadline exceeded\"",
+  "2026-11-20T06:19:00.891Z INFO  [http] GET /v1/items?page=765 200 298ms",
+  "2026-11-16T06:19:07.275Z DEBUG [cache] hit ratio=0.807 keys=858",
+  "2026-11-12T06:19:11.390Z WARN  [db] slow query took 165ms (threshold 250ms)"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "logs"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "log_errors",
+   "type": "count",
+   "question": "How many ERROR lines are visible in the log?",
+   "answer": "2",
+   "answer_type": "number",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

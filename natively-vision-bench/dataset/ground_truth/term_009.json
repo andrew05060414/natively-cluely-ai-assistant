@@ -1,0 +1,110 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_009",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_009",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_009.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "0bc5ba0a5f6a9970929a45d91e89f47f40f632bda312b1a765a73eac2bea77e9",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": "menlo",
+  "code_px": 12,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    2,
+    62,
+    2558,
+    1598
+   ],
+   "text": "dev@buildbox ~/ledger % tail -f logs/app.log\n2026-11-17T17:04:41.864Z WARN  [db] slow query took 209ms (threshold 250ms)\n2026-11-10T17:04:43.297Z ERROR [worker] job j-9647 failed: timeout after 120s\n2026-11-15T17:04:43.156Z INFO  [http] GET /v1/items?page=607 200 2228ms\n2026-11-11T17:04:46.565Z ERROR [worker] job j-3842 failed: timeout after 30s\n2026-11-20T17:04:49.414Z INFO  [auth] user_id=76364 login ok ip=10.0.110.236\n2026-11-17T17:04:56.426Z INFO  [http] GET /v1/items?page=26 200 1527ms\n2026-11-15T17:04:56.792Z INFO  [auth] user_id=84165 login ok ip=10.0.110.184\n2026-11-11T17:04:58.659Z WARN  [db] slow query took 245ms (threshold 250ms)\n2026-11-15T17:05:00.059Z ERROR [http] POST /v1/orders 500 1585ms err=\"deadline exceeded\"\n2026-11-15T17:05:07.062Z INFO  [auth] user_id=19887 login ok ip=10.0.78.27\n2026-11-11T17:05:12.631Z INFO  [http] GET /v1/items?page=646 200 201ms\n2026-11-14T17:05:14.383Z DEBUG [cache] hit ratio=0.588 keys=314\n2026-11-15T17:05:20.360Z ERROR [http] POST /v1/orders 500 2063ms err=\"deadline exceeded\"\n2026-11-21T17:05:21.474Z INFO  [http] GET /v1/items?page=289 200 361ms\n2026-11-11T17:05:24.505Z ERROR [worker] job j-7094 failed: timeout after 30s\n2026-11-20T17:05:26.163Z WARN  [db] slow query took 117ms (threshold 250ms)\n2026-11-20T17:05:26.243Z INFO  [http] GET /v1/items?page=825 200 526ms\n2026-11-21T17:05:31.551Z INFO  [http] GET /v1/items?page=425 200 1490ms\n2026-11-13T17:05:33.174Z ERROR [worker] job j-3990 failed: timeout after 120s\n2026-11-12T17:05:35.943Z INFO  [auth] user_id=58826 login ok ip=10.0.207.42\n2026-11-10T17:05:40.392Z ERROR [http] POST /v1/orders 500 580ms err=\"deadline exceeded\"",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 142×44",
+  "dev@buildbox ~/ledger % tail -f logs/app.log",
+  "2026-11-17T17:04:41.864Z WARN  [db] slow query took 209ms (threshold 250ms)",
+  "2026-11-10T17:04:43.297Z ERROR [worker] job j-9647 failed: timeout after 120s",
+  "2026-11-15T17:04:43.156Z INFO  [http] GET /v1/items?page=607 200 2228ms",
+  "2026-11-11T17:04:46.565Z ERROR [worker] job j-3842 failed: timeout after 30s",
+  "2026-11-20T17:04:49.414Z INFO  [auth] user_id=76364 login ok ip=10.0.110.236",
+  "2026-11-17T17:04:56.426Z INFO  [http] GET /v1/items?page=26 200 1527ms",
+  "2026-11-15T17:04:56.792Z INFO  [auth] user_id=84165 login ok ip=10.0.110.184",
+  "2026-11-11T17:04:58.659Z WARN  [db] slow query took 245ms (threshold 250ms)",
+  "2026-11-15T17:05:00.059Z ERROR [http] POST /v1/orders 500 1585ms err=\"deadline exceeded\"",
+  "2026-11-15T17:05:07.062Z INFO  [auth] user_id=19887 login ok ip=10.0.78.27",
+  "2026-11-11T17:05:12.631Z INFO  [http] GET /v1/items?page=646 200 201ms",
+  "2026-11-14T17:05:14.383Z DEBUG [cache] hit ratio=0.588 keys=314",
+  "2026-11-15T17:05:20.360Z ERROR [http] POST /v1/orders 500 2063ms err=\"deadline exceeded\"",
+  "2026-11-21T17:05:21.474Z INFO  [http] GET /v1/items?page=289 200 361ms",
+  "2026-11-11T17:05:24.505Z ERROR [worker] job j-7094 failed: timeout after 30s",
+  "2026-11-20T17:05:26.163Z WARN  [db] slow query took 117ms (threshold 250ms)",
+  "2026-11-20T17:05:26.243Z INFO  [http] GET /v1/items?page=825 200 526ms",
+  "2026-11-21T17:05:31.551Z INFO  [http] GET /v1/items?page=425 200 1490ms",
+  "2026-11-13T17:05:33.174Z ERROR [worker] job j-3990 failed: timeout after 120s",
+  "2026-11-12T17:05:35.943Z INFO  [auth] user_id=58826 login ok ip=10.0.207.42",
+  "2026-11-10T17:05:40.392Z ERROR [http] POST /v1/orders 500 580ms err=\"deadline exceeded\""
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "logs"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "log_errors",
+   "type": "count",
+   "question": "How many ERROR lines are visible in the log?",
+   "answer": "7",
+   "answer_type": "number",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

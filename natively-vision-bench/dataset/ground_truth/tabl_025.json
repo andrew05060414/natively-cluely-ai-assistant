@@ -1,0 +1,194 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "tabl_025",
+ "scenario": "tables",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_tabl_025",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "tabl_025.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "5a2ad20f89179600cfee48b0e752bb0bbae36e50431fe1c14b3f2d15f181adc8",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "spreadsheet",
+ "screen_subtypes": [
+  "spreadsheet",
+  "formula_bar"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Sheets",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r0",
+   "type": "toolbar",
+   "bbox": [
+    0,
+    0,
+    2880,
+    86
+   ],
+   "text": "Experiment results — Sheet1",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r1",
+   "type": "spreadsheet",
+   "bbox": [
+    0,
+    106,
+    2880,
+    488
+   ],
+   "text": "fx  =SUM(F2:F5)\nA\nB\nC\nD\nE\nF\n1\nVariant\nUsers\nConv. %\nLift\np-value\nDecision\n2\ncontrol\n38,668\n4.29\n—\nbaseline\n3\nvariant A\n22,812\n6.32\n-2.5%\n0.138\nhold\n4\nvariant B\n13,533\n4.96\n+4.9%\n0.188\nhold\n5\nvariant C\n51,190\n5.83\n+0.7%\n0.109\nkill",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Experiment results — Sheet1",
+  "fx  =SUM(F2:F5)",
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "1",
+  "Variant",
+  "Users",
+  "Conv. %",
+  "Lift",
+  "p-value",
+  "Decision",
+  "2",
+  "control",
+  "38,668",
+  "4.29",
+  "—",
+  "baseline",
+  "3",
+  "variant A",
+  "22,812",
+  "6.32",
+  "-2.5%",
+  "0.138",
+  "hold",
+  "4",
+  "variant B",
+  "13,533",
+  "4.96",
+  "+4.9%",
+  "0.188",
+  "hold",
+  "5",
+  "variant C",
+  "51,190",
+  "5.83",
+  "+0.7%",
+  "0.109",
+  "kill"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "title": "Experiment results",
+   "cells": [
+    [
+     "Variant",
+     "Users",
+     "Conv. %",
+     "Lift",
+     "p-value",
+     "Decision"
+    ],
+    [
+     "control",
+     "38,668",
+     "4.29",
+     "—",
+     "",
+     "baseline"
+    ],
+    [
+     "variant A",
+     "22,812",
+     "6.32",
+     "-2.5%",
+     "0.138",
+     "hold"
+    ],
+    [
+     "variant B",
+     "13,533",
+     "4.96",
+     "+4.9%",
+     "0.188",
+     "hold"
+    ],
+    [
+     "variant C",
+     "51,190",
+     "5.83",
+     "+0.7%",
+     "0.109",
+     "kill"
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "formula",
+   "type": "exact_reading",
+   "question": "What formula is shown in the formula bar?",
+   "answer": "=SUM(F2:F5)",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "cell",
+   "type": "table",
+   "question": "In the table, what is the value in row 'variant C' under column 'p-value'? Answer 'blank' if the cell is empty.",
+   "answer": "0.109",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

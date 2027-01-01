@@ -1,0 +1,426 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_061b",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_061",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_061b.png",
+  "width": 2560,
+  "height": 1440,
+  "sha256": "b470f42316fdaa2642aa85d87312b2203165053d3990090707e960ca6842cb5a",
+  "viewport": "1440p",
+  "dpr": 1
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "github",
+  "mono_font": "sfmono",
+  "code_px": 11,
+  "ui_font": null,
+  "skin": null,
+  "application": "IntelliJ-style IDE",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    28,
+    0,
+    463,
+    1440
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    463,
+    58,
+    2560,
+    1100
+   ],
+   "text": "PROCEDURE SchedulePrinter(jobs, slots)\n    SORT jobs BY deadline ASCENDING\n    taken <- EMPTY SET\n    FOR EACH job IN jobs DO\n        t <- MIN(job.deadline, slots)\n        WHILE t >= 1 AND t IN taken DO\n            t <- t - 2\n        END WHILE\n        IF t >= 1 THEN\nUnused variable 'tmp'\n            ADD t TO taken\n            OUTPUT job.id, t\n        END IF\n    END FOR\nEND PROCEDURE",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "pseudocode"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    463,
+    1100,
+    2560,
+    1416
+   ],
+   "text": "PROBLEMS\npseudocode.txt:9  Unused variable 'tmp'",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    463,
+    0,
+    2560,
+    36
+   ],
+   "text": "lexer.c\npseudocode.txt\ndeploy.sh",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    463,
+    1416,
+    2560,
+    1440
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nPlain Text",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "docs › pseudocode.txt",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "PROCEDURE SchedulePrinter(jobs, slots)",
+  "    SORT jobs BY deadline ASCENDING",
+  "    taken <- EMPTY SET",
+  "    FOR EACH job IN jobs DO",
+  "        t <- MIN(job.deadline, slots)",
+  "        WHILE t >= 1 AND t IN taken DO",
+  "            t <- t - 2",
+  "        END WHILE",
+  "        IF t >= 1 THEN",
+  "Unused variable 'tmp'",
+  "            ADD t TO taken",
+  "            OUTPUT job.id, t",
+  "        END IF",
+  "    END FOR",
+  "END PROCEDURE",
+  "PROBLEMS",
+  "pseudocode.txt:9  Unused variable 'tmp'",
+  "lexer.c",
+  "pseudocode.txt",
+  "deploy.sh",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "Plain Text"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "pseudocode",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "PROCEDURE SchedulePrinter(jobs, slots)",
+     "visible_text": "PROCEDURE SchedulePrinter(jobs, slots)",
+     "state": "full",
+     "bbox": [
+      498.2,
+      59,
+      749.9,
+      72
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    SORT jobs BY deadline ASCENDING",
+     "visible_text": "    SORT jobs BY deadline ASCENDING",
+     "state": "full",
+     "bbox": [
+      524.7,
+      75.5,
+      730,
+      88.5
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    taken <- EMPTY SET",
+     "visible_text": "    taken <- EMPTY SET",
+     "state": "full",
+     "bbox": [
+      524.7,
+      92,
+      643.9,
+      105
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    FOR EACH job IN jobs DO",
+     "visible_text": "    FOR EACH job IN jobs DO",
+     "state": "full",
+     "bbox": [
+      524.7,
+      108.5,
+      677,
+      121.5
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        t <- MIN(job.deadline, slots)",
+     "visible_text": "        t <- MIN(job.deadline, slots)",
+     "state": "full",
+     "bbox": [
+      551.2,
+      125,
+      743.2,
+      138
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        WHILE t >= 1 AND t IN taken DO",
+     "visible_text": "        WHILE t >= 1 AND t IN taken DO",
+     "state": "full",
+     "bbox": [
+      551.2,
+      141.5,
+      749.9,
+      154.5
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "            t <- t - 2",
+     "visible_text": "            t <- t - 2",
+     "state": "full",
+     "bbox": [
+      577.7,
+      158,
+      643.9,
+      171
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "        END WHILE",
+     "visible_text": "        END WHILE",
+     "state": "full",
+     "bbox": [
+      551.2,
+      174.5,
+      610.8,
+      187.5
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "        IF t >= 1 THEN",
+     "visible_text": "        IF t >= 1 THEN",
+     "state": "full",
+     "bbox": [
+      551.2,
+      191,
+      643.9,
+      204
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "            ADD t TO taken",
+     "visible_text": "            ADD t TO taken",
+     "state": "full",
+     "bbox": [
+      577.7,
+      207.5,
+      670.4,
+      220.5
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "            OUTPUT job.id, t",
+     "visible_text": "            OUTPUT job.id, t",
+     "state": "full",
+     "bbox": [
+      577.7,
+      224,
+      683.6,
+      237
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "        END IF",
+     "visible_text": "        END IF",
+     "state": "full",
+     "bbox": [
+      551.2,
+      240.5,
+      590.9,
+      253.5
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "    END FOR",
+     "visible_text": "    END FOR",
+     "state": "full",
+     "bbox": [
+      524.7,
+      257,
+      571,
+      270
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "END PROCEDURE",
+     "visible_text": "END PROCEDURE",
+     "state": "full",
+     "bbox": [
+      498.2,
+      273.5,
+      584.3,
+      286.5
+     ]
+    }
+   ],
+   "text": "PROCEDURE SchedulePrinter(jobs, slots)\n    SORT jobs BY deadline ASCENDING\n    taken <- EMPTY SET\n    FOR EACH job IN jobs DO\n        t <- MIN(job.deadline, slots)\n        WHILE t >= 1 AND t IN taken DO\n            t <- t - 2\n        END WHILE\n        IF t >= 1 THEN\n            ADD t TO taken\n            OUTPUT job.id, t\n        END IF\n    END FOR\nEND PROCEDURE",
+   "strict_text": "PROCEDURE SchedulePrinter(jobs, slots)\n    SORT jobs BY deadline ASCENDING\n    taken <- EMPTY SET\n    FOR EACH job IN jobs DO\n        t <- MIN(job.deadline, slots)\n        WHILE t >= 1 AND t IN taken DO\n            t <- t - 2\n        END WHILE\n        IF t >= 1 THEN\n            ADD t TO taken\n            OUTPUT job.id, t\n        END IF\n    END FOR\nEND PROCEDURE",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "lexer.c",
+   "pseudocode.txt",
+   "deploy.sh"
+  ],
+  "active_tabs": [
+   "pseudocode.txt"
+  ],
+  "buttons": [],
+  "errors": [
+   "Unused variable 'tmp'"
+  ],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [
+   {
+    "line": 9,
+    "message": "Unused variable 'tmp'",
+    "file": "pseudocode.txt"
+   }
+  ],
+  "file_path": "docs/pseudocode.txt",
+  "start_line": 1
+ },
+ "mutation": {
+  "kind": "digit",
+  "line": 7,
+  "from": "1",
+  "to": "2",
+  "offset": 224
+ },
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 11 of the code exactly (without the line number).",
+   "answer": "OUTPUT job.id, t",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 10 of the code exactly (without the line number).",
+   "answer": "ADD t TO taken",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "pseudocode.txt",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diag",
+   "type": "diagnosis",
+   "question": "What diagnostic message is shown, and on which line? Answer as 'line N: message'.",
+   "answer": "line 9: Unused variable 'tmp'",
+   "answer_type": "diag",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

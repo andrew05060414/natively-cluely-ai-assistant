@@ -1,0 +1,599 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "apps_018",
+ "scenario": "apps",
+ "split": "dev",
+ "sets": [
+  "smoke",
+  "screening"
+ ],
+ "group": "g_apps_018",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "apps_018.png",
+  "width": 2560,
+  "height": 1080,
+  "sha256": "2e057d7a83a5b89cf5cad3eed89e5a41d47b4fa40226cf2ca602772078581ba0",
+  "viewport": "ultrawide",
+  "dpr": 1
+ },
+ "screen_type": "multi_window",
+ "screen_subtypes": [
+  "code_editor",
+  "chat",
+  "occlusion"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Desktop",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "code_editor",
+   "bbox": [
+    41,
+    79,
+    1523,
+    748
+   ],
+   "text": "package main\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n    \"strings\"\n)\ntype Metric struct {\n    Name  string\n    Value float64\n    Tags  map[string]string\n}\nfunc parseLine(line string) (*Metric, error) {\n    parts := strings.Fields(line)\n    if len(parts) < 2 {\n        return nil, fmt.Errorf(\"short line: %q\", line)\n    }\n    var v float64\n    if _, err := fmt.Sscanf(parts[1], \"%g\", &v); err != nil {\n        return nil, err\n    }\n    m := &Metric{Name: parts[0], Value: v, Tags: map[string]string{}}\n    for _, kv := range parts[2:] {\n        if k, val, ok := strings.Cut(kv, \"=\"); ok {\n            m.Tags[k] = val\n        }\n    }\n    return m, nil\n}\nfunc main() {\n",
+   "reading_order": 0,
+   "clipped": true,
+   "lang": "go"
+  },
+  {
+   "id": "r2",
+   "type": "chat",
+   "bbox": [
+    1153,
+    303,
+    2303,
+    610
+   ],
+   "text": "Team chat\nPriya\ndid the deploy to staging finish?\nMarco\nyes, 14:02 — tag 9c1e7a2\nPriya\nseeing 401s on /session after 15 min idle, expected?\nMarco\nthat's MAX_IDLE_MS = 15 * 60 * 1000, so yes",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "cmd/ingest/main.go",
+  "package main",
+  "import (",
+  "    \"bufio\"",
+  "    \"fmt\"",
+  "    \"os\"",
+  "    \"strings\"",
+  ")",
+  "type Metric struct {",
+  "    Name  string",
+  "    Value float64",
+  "    Tags  map[string]string",
+  "}",
+  "func parseLine(line string) (*Metric, error) {",
+  "    parts := strings.Fields(line)",
+  "    if len(parts) < 2 {",
+  "        return nil, fmt.Errorf(\"short line: %q\", line)",
+  "    }",
+  "    var v float64",
+  "    if _, err := fmt.Sscanf(parts[1], \"%g\", &v); err != nil {",
+  "        return nil, err",
+  "    }",
+  "    m := &Metric{Name: parts[0], Value: v, Tags: map[string]string{}}",
+  "    for _, kv := range parts[2:] {",
+  "        if k, val, ok := strings.Cut(kv, \"=\"); ok {",
+  "            m.Tags[k] = val",
+  "        }",
+  "    }",
+  "    return m, nil",
+  "}",
+  "func main() {",
+  "Team chat",
+  "Priya",
+  "did the deploy to staging finish?",
+  "Marco",
+  "yes, 14:02 — tag 9c1e7a2",
+  "Priya",
+  "seeing 401s on /session after 15 min idle, expected?",
+  "Marco",
+  "that's MAX_IDLE_MS = 15 * 60 * 1000, so yes"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r1",
+   "language": "go",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "package main",
+     "visible_text": "package main",
+     "state": "full",
+     "bbox": [
+      82.6,
+      81,
+      176.5,
+      96
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 3,
+     "text": "import (",
+     "visible_text": "import (",
+     "state": "full",
+     "bbox": [
+      82.6,
+      120,
+      145.2,
+      135
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    \"bufio\"",
+     "visible_text": "    \"bufio\"",
+     "state": "full",
+     "bbox": [
+      113.9,
+      139.5,
+      168.7,
+      154.5
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    \"fmt\"",
+     "visible_text": "    \"fmt\"",
+     "state": "full",
+     "bbox": [
+      113.9,
+      159,
+      153,
+      174
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "    \"os\"",
+     "visible_text": "    \"os\"",
+     "state": "full",
+     "bbox": [
+      113.9,
+      178.5,
+      145.2,
+      193.5
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "    \"strings\"",
+     "visible_text": "    \"strings\"",
+     "state": "full",
+     "bbox": [
+      113.9,
+      198,
+      184.4,
+      213
+     ]
+    },
+    {
+     "ln": 8,
+     "text": ")",
+     "visible_text": ")",
+     "state": "full",
+     "bbox": [
+      82.6,
+      217.5,
+      90.4,
+      232.5
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 10,
+     "text": "type Metric struct {",
+     "visible_text": "type Metric struct {",
+     "state": "full",
+     "bbox": [
+      82.6,
+      256.5,
+      239.2,
+      271.5
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "    Name  string",
+     "visible_text": "    Name  string",
+     "state": "full",
+     "bbox": [
+      113.9,
+      276,
+      207.8,
+      291
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "    Value float64",
+     "visible_text": "    Value float64",
+     "state": "full",
+     "bbox": [
+      113.9,
+      295.5,
+      215.7,
+      310.5
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "    Tags  map[string]string",
+     "visible_text": "    Tags  map[string]string",
+     "state": "full",
+     "bbox": [
+      113.9,
+      315,
+      294,
+      330
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      82.6,
+      334.5,
+      90.4,
+      349.5
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 16,
+     "text": "func parseLine(line string) (*Metric, error) {",
+     "visible_text": "func parseLine(line string) (*Metric, error) {",
+     "state": "full",
+     "bbox": [
+      82.6,
+      373.5,
+      442.7,
+      388.5
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "    parts := strings.Fields(line)",
+     "visible_text": "    parts := strings.Fields(line)",
+     "state": "full",
+     "bbox": [
+      113.9,
+      393,
+      340.9,
+      408
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "    if len(parts) < 2 {",
+     "visible_text": "    if len(parts) < 2 {",
+     "state": "full",
+     "bbox": [
+      113.9,
+      412.5,
+      262.6,
+      427.5
+     ]
+    },
+    {
+     "ln": 19,
+     "text": "        return nil, fmt.Errorf(\"short line: %q\", line)",
+     "visible_text": "        return nil, fmt.Errorf(\"short line: %q\", line)",
+     "state": "full",
+     "bbox": [
+      145.2,
+      432,
+      505.3,
+      447
+     ]
+    },
+    {
+     "ln": 20,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      113.9,
+      451.5,
+      121.7,
+      466.5
+     ]
+    },
+    {
+     "ln": 21,
+     "text": "    var v float64",
+     "visible_text": "    var v float64",
+     "state": "full",
+     "bbox": [
+      113.9,
+      471,
+      215.7,
+      486
+     ]
+    },
+    {
+     "ln": 22,
+     "text": "    if _, err := fmt.Sscanf(parts[1], \"%g\", &v); err != nil {",
+     "visible_text": "    if _, err := fmt.Sscanf(parts[1], \"%g\", &v); err != nil {",
+     "state": "full",
+     "bbox": [
+      113.9,
+      490.5,
+      560.1,
+      505.5
+     ]
+    },
+    {
+     "ln": 23,
+     "text": "        return nil, err",
+     "visible_text": "        return nil, err",
+     "state": "full",
+     "bbox": [
+      145.2,
+      510,
+      262.6,
+      525
+     ]
+    },
+    {
+     "ln": 24,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      113.9,
+      529.5,
+      121.7,
+      544.5
+     ]
+    },
+    {
+     "ln": 25,
+     "text": "    m := &Metric{Name: parts[0], Value: v, Tags: map[string]string{}}",
+     "visible_text": "    m := &Metric{Name: parts[0], Value: v, Tags: map[string]string{}}",
+     "state": "full",
+     "bbox": [
+      113.9,
+      549,
+      622.7,
+      564
+     ]
+    },
+    {
+     "ln": 26,
+     "text": "    for _, kv := range parts[2:] {",
+     "visible_text": "    for _, kv := range parts[2:] {",
+     "state": "full",
+     "bbox": [
+      113.9,
+      568.5,
+      348.8,
+      583.5
+     ]
+    },
+    {
+     "ln": 27,
+     "text": "        if k, val, ok := strings.Cut(kv, \"=\"); ok {",
+     "visible_text": "        if k, val, ok := strings.Cut(kv, \"=\"); ok {",
+     "state": "full",
+     "bbox": [
+      145.2,
+      588,
+      481.8,
+      603
+     ]
+    },
+    {
+     "ln": 28,
+     "text": "            m.Tags[k] = val",
+     "visible_text": "            m.Tags[k] = val",
+     "state": "full",
+     "bbox": [
+      176.5,
+      607.5,
+      293.9,
+      622.5
+     ]
+    },
+    {
+     "ln": 29,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      145.2,
+      627,
+      153,
+      642
+     ]
+    },
+    {
+     "ln": 30,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      113.9,
+      646.5,
+      121.7,
+      661.5
+     ]
+    },
+    {
+     "ln": 31,
+     "text": "    return m, nil",
+     "visible_text": "    return m, nil",
+     "state": "full",
+     "bbox": [
+      113.9,
+      666,
+      215.7,
+      681
+     ]
+    },
+    {
+     "ln": 32,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      82.6,
+      685.5,
+      90.4,
+      700.5
+     ]
+    },
+    {
+     "ln": 33,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 34,
+     "text": "func main() {",
+     "visible_text": "func main() {",
+     "state": "full",
+     "bbox": [
+      82.6,
+      724.5,
+      184.4,
+      739.5
+     ]
+    },
+    {
+     "ln": 35,
+     "text": "    sc := bufio.NewScanner(os.Stdin)",
+     "visible_text": "",
+     "state": "partial",
+     "bbox": [
+      113.9,
+      744,
+      364.4,
+      759
+     ]
+    }
+   ],
+   "text": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n    \"strings\"\n)\n\ntype Metric struct {\n    Name  string\n    Value float64\n    Tags  map[string]string\n}\n\nfunc parseLine(line string) (*Metric, error) {\n    parts := strings.Fields(line)\n    if len(parts) < 2 {\n        return nil, fmt.Errorf(\"short line: %q\", line)\n    }\n    var v float64\n    if _, err := fmt.Sscanf(parts[1], \"%g\", &v); err != nil {\n        return nil, err\n    }\n    m := &Metric{Name: parts[0], Value: v, Tags: map[string]string{}}\n    for _, kv := range parts[2:] {\n        if k, val, ok := strings.Cut(kv, \"=\"); ok {\n            m.Tags[k] = val\n        }\n    }\n    return m, nil\n}\n\nfunc main() {\n    sc := bufio.NewScanner(os.Stdin)",
+   "strict_text": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n    \"strings\"\n)\n\ntype Metric struct {\n    Name  string\n    Value float64\n    Tags  map[string]string\n}\n\nfunc parseLine(line string) (*Metric, error) {\n    parts := strings.Fields(line)\n    if len(parts) < 2 {\n        return nil, fmt.Errorf(\"short line: %q\", line)\n    }\n    var v float64\n    if _, err := fmt.Sscanf(parts[1], \"%g\", &v); err != nil {\n        return nil, err\n    }\n    m := &Metric{Name: parts[0], Value: v, Tags: map[string]string{}}\n    for _, kv := range parts[2:] {\n        if k, val, ok := strings.Cut(kv, \"=\"); ok {\n            m.Tags[k] = val\n        }\n    }\n    return m, nil\n}\n\nfunc main() {",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+   ],
+   "incomplete": true,
+   "n_hidden_lines_after": 6,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [
+    35
+   ],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "app_extra": {
+   "code_source": "package main\n\nimport (\n\t\"bufio\"\n\t\"fmt\"\n\t\"os\"\n\t\"strings\"\n)\n\ntype Metric struct {\n\tName  string\n\tValue float64\n\tTags  map[string]string\n}\n\nfunc parseLine(line string) (*Metric, error) {\n\tparts := strings.Fields(line)\n\tif len(parts) < 2 {\n\t\treturn nil, fmt.Errorf(\"short line: %q\", line)\n\t}\n\tvar v float64\n\tif _, err := fmt.Sscanf(parts[1], \"%g\", &v); err != nil {\n\t\treturn nil, err\n\t}\n\tm := &Metric{Name: parts[0], Value: v, Tags: map[string]string{}}\n\tfor _, kv := range parts[2:] {\n\t\tif k, val, ok := strings.Cut(kv, \"=\"); ok {\n\t\t\tm.Tags[k] = val\n\t\t}\n\t}\n\treturn m, nil\n}\n\nfunc main() {\n\tsc := bufio.NewScanner(os.Stdin)\n\tfor sc.Scan() {\n\t\tif m, err := parseLine(sc.Text()); err == nil && m.Value >= 0 {\n\t\t\tfmt.Printf(\"%s=%.3f\\n\", m.Name, m.Value)\n\t\t}\n\t}\n}",
+   "language": "go"
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "occluded",
+   "type": "field",
+   "question": "Which window is in front: the code editor or the team chat?",
+   "answer": "team chat",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

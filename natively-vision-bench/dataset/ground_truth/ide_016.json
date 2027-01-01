@@ -1,0 +1,418 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_016",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_016",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_016.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "dbb6891f6b6e112247f2a4502bcfd5231a5041a06cbe984f4d10d89fd8fd8306",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "monokai",
+  "mono_font": "andale",
+  "code_px": 15,
+  "ui_font": null,
+  "skin": null,
+  "application": "IntelliJ-style IDE",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    28,
+    0,
+    245,
+    720
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    245,
+    58,
+    1280,
+    538
+   ],
+   "text": "import re\nEMAIL = re.compile(r\"^[\\w.+-]+@[\\w-]+\\.[\\w.-]+$\")\nVERSION = re.compile(r\"v?(\\d+)\\.(\\d+)\\.(\\d+)(?:-(rc|beta)\\.(\\d+))?\")\nTIME_24H = re.compile(r\"\\b([01]\\d|2[0-3]):([0-5]\\d)\\b\")\ndef parse_version(s: str) -> tuple[int, int, int] | None:\n    m = VERSION.fullmatch(s.strip())\n    if m is None:\n        return None\n    return int(m[1]), int(m[2]), int(m[3])\ndef mask_email(s: str) -> str:\n    user, _, host = s.partition(\"@\")\n    return user[:1] + \"***@\" + host if host else s",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "python"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    245,
+    538,
+    1280,
+    696
+   ],
+   "text": "TERMINAL\n$ git log --oneline -6\n9c1e7a2 (HEAD -> main) fix: clamp discount to 0..100\n4b8d0f3 test: cover rounding at half-cent boundary\ne72a915 feat(api): touchSession returns scopes",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    245,
+    0,
+    1280,
+    36
+   ],
+   "text": "lexer.c\nregex.py\npipeline.yaml",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    245,
+    696,
+    1280,
+    720
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nPython",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "src › utils › regex.py",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "import re",
+  "EMAIL = re.compile(r\"^[\\w.+-]+@[\\w-]+\\.[\\w.-]+$\")",
+  "VERSION = re.compile(r\"v?(\\d+)\\.(\\d+)\\.(\\d+)(?:-(rc|beta)\\.(\\d+))?\")",
+  "TIME_24H = re.compile(r\"\\b([01]\\d|2[0-3]):([0-5]\\d)\\b\")",
+  "def parse_version(s: str) -> tuple[int, int, int] | None:",
+  "    m = VERSION.fullmatch(s.strip())",
+  "    if m is None:",
+  "        return None",
+  "    return int(m[1]), int(m[2]), int(m[3])",
+  "def mask_email(s: str) -> str:",
+  "    user, _, host = s.partition(\"@\")",
+  "    return user[:1] + \"***@\" + host if host else s",
+  "TERMINAL",
+  "$ git log --oneline -6",
+  "9c1e7a2 (HEAD -> main) fix: clamp discount to 0..100",
+  "4b8d0f3 test: cover rounding at half-cent boundary",
+  "e72a915 feat(api): touchSession returns scopes",
+  "lexer.c",
+  "regex.py",
+  "pipeline.yaml",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "Python"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "python",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "import re",
+     "visible_text": "import re",
+     "state": "full",
+     "bbox": [
+      293,
+      60,
+      374,
+      77
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 3,
+     "text": "EMAIL = re.compile(r\"^[\\w.+-]+@[\\w-]+\\.[\\w.-]+$\")",
+     "visible_text": "EMAIL = re.compile(r\"^[\\w.+-]+@[\\w-]+\\.[\\w.-]+$\")",
+     "state": "full",
+     "bbox": [
+      293,
+      105,
+      734.3,
+      122
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "VERSION = re.compile(r\"v?(\\d+)\\.(\\d+)\\.(\\d+)(?:-(rc|beta)\\.(\\d+))?\")",
+     "visible_text": "VERSION = re.compile(r\"v?(\\d+)\\.(\\d+)\\.(\\d+)(?:-(rc|beta)\\.(\\d+))?\")",
+     "state": "full",
+     "bbox": [
+      293,
+      127.5,
+      905.4,
+      144.5
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "TIME_24H = re.compile(r\"\\b([01]\\d|2[0-3]):([0-5]\\d)\\b\")",
+     "visible_text": "TIME_24H = re.compile(r\"\\b([01]\\d|2[0-3]):([0-5]\\d)\\b\")",
+     "state": "full",
+     "bbox": [
+      293,
+      150,
+      788.3,
+      167
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 7,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 8,
+     "text": "def parse_version(s: str) -> tuple[int, int, int] | None:",
+     "visible_text": "def parse_version(s: str) -> tuple[int, int, int] | None:",
+     "state": "full",
+     "bbox": [
+      293,
+      217.5,
+      806.5,
+      234.5
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "    m = VERSION.fullmatch(s.strip())",
+     "visible_text": "    m = VERSION.fullmatch(s.strip())",
+     "state": "full",
+     "bbox": [
+      329,
+      240,
+      617.2,
+      257
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "    if m is None:",
+     "visible_text": "    if m is None:",
+     "state": "full",
+     "bbox": [
+      329,
+      262.5,
+      446.1,
+      279.5
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "        return None",
+     "visible_text": "        return None",
+     "state": "full",
+     "bbox": [
+      365,
+      285,
+      464.1,
+      302
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "    return int(m[1]), int(m[2]), int(m[3])",
+     "visible_text": "    return int(m[1]), int(m[2]), int(m[3])",
+     "state": "full",
+     "bbox": [
+      329,
+      307.5,
+      671.4,
+      324.5
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 14,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 15,
+     "text": "def mask_email(s: str) -> str:",
+     "visible_text": "def mask_email(s: str) -> str:",
+     "state": "full",
+     "bbox": [
+      293,
+      375,
+      563.2,
+      392
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "    user, _, host = s.partition(\"@\")",
+     "visible_text": "    user, _, host = s.partition(\"@\")",
+     "state": "full",
+     "bbox": [
+      329,
+      397.5,
+      617.2,
+      414.5
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "    return user[:1] + \"***@\" + host if host else s",
+     "visible_text": "    return user[:1] + \"***@\" + host if host else s",
+     "state": "full",
+     "bbox": [
+      329,
+      420,
+      743.3,
+      437
+     ]
+    }
+   ],
+   "text": "import re\n\nEMAIL = re.compile(r\"^[\\w.+-]+@[\\w-]+\\.[\\w.-]+$\")\nVERSION = re.compile(r\"v?(\\d+)\\.(\\d+)\\.(\\d+)(?:-(rc|beta)\\.(\\d+))?\")\nTIME_24H = re.compile(r\"\\b([01]\\d|2[0-3]):([0-5]\\d)\\b\")\n\n\ndef parse_version(s: str) -> tuple[int, int, int] | None:\n    m = VERSION.fullmatch(s.strip())\n    if m is None:\n        return None\n    return int(m[1]), int(m[2]), int(m[3])\n\n\ndef mask_email(s: str) -> str:\n    user, _, host = s.partition(\"@\")\n    return user[:1] + \"***@\" + host if host else s",
+   "strict_text": "import re\n\nEMAIL = re.compile(r\"^[\\w.+-]+@[\\w-]+\\.[\\w.-]+$\")\nVERSION = re.compile(r\"v?(\\d+)\\.(\\d+)\\.(\\d+)(?:-(rc|beta)\\.(\\d+))?\")\nTIME_24H = re.compile(r\"\\b([01]\\d|2[0-3]):([0-5]\\d)\\b\")\n\n\ndef parse_version(s: str) -> tuple[int, int, int] | None:\n    m = VERSION.fullmatch(s.strip())\n    if m is None:\n        return None\n    return int(m[1]), int(m[2]), int(m[3])\n\n\ndef mask_email(s: str) -> str:\n    user, _, host = s.partition(\"@\")\n    return user[:1] + \"***@\" + host if host else s",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "lexer.c",
+   "regex.py",
+   "pipeline.yaml"
+  ],
+  "active_tabs": [
+   "regex.py"
+  ],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [],
+  "file_path": "src/utils/regex.py",
+  "start_line": 1
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 5 of the code exactly (without the line number).",
+   "answer": "TIME_24H = re.compile(r\"\\b([01]\\d|2[0-3]):([0-5]\\d)\\b\")",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 11 of the code exactly (without the line number).",
+   "answer": "return None",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "regex.py",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

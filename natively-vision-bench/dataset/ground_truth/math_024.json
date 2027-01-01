@@ -1,0 +1,107 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_024",
+ "scenario": "math",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_math_024",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_024.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "c01b416eaf96a4dae5c7baaadd12587f612da3ede933c106d6974923db694d4a",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "math",
+ "screen_subtypes": [
+  "equations"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "equations",
+   "bbox": [
+    0,
+    60,
+    2880,
+    573
+   ],
+   "text": "Recurrences & identities\n(1)  λmax ≥ 0.75 · Δ\n(2)  P(A|B) = P(B|A) P(A)P(B)\n(3)  eiπ + 1 = 0\n(4)  ∑i=1n i = n(n+1)2",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Recurrences & identities",
+  "(1)  λmax ≥ 0.75 · Δ",
+  "(2)  P(A|B) = P(B|A) P(A)P(B)",
+  "(3)  eiπ + 1 = 0",
+  "(4)  ∑i=1n i = n(n+1)2"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [
+  {
+   "index": 1,
+   "linear": "λ_max ≥ 0.75 · Δ"
+  },
+  {
+   "index": 2,
+   "linear": "P(A|B) = P(B|A) P(A) / P(B)"
+  },
+  {
+   "index": 3,
+   "linear": "e^{iπ} + 1 = 0"
+  },
+  {
+   "index": 4,
+   "linear": "sum_{i=1}^{n} i = n(n+1)/2"
+  }
+ ],
+ "extra": {
+  "math_extra": {}
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "eq",
+   "type": "exact_reading",
+   "question": "Write equation (2) in plain text.",
+   "answer": "P(A|B) = P(B|A) P(A) / P(B)",
+   "answer_type": "math",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

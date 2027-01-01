@@ -1,0 +1,114 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "docu_038",
+ "scenario": "documents",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_docu_038",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "docu_038.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "9247cff9ddb69285e29ce3c2a8692d8a193761652e204f11b217531eb212bcd4",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "document",
+ "screen_subtypes": [
+  "article"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Docs",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "document_body",
+   "bbox": [
+    140,
+    246,
+    2740,
+    1746
+   ],
+   "text": "1. Write-ahead logging\nWrite-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.\nIdempotency keys let clients retry a request safely. The server stores the first response for each key and returns it again for duplicates instead of repeating the side effect.\n2. Two-phase commit\nTwo-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes. Its weakness is blocking: if the coordinator fails after prepare, participants must wait while holding locks.\nRead replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.\n3. Backpressure lets\nBackpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out.\nA token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Onboarding: storage basics",
+  "Updated 19 Nov 2026 · 5 min read",
+  "1. Write-ahead logging",
+  "Write-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.",
+  "Idempotency keys let clients retry a request safely. The server stores the first response for each key and returns it again for duplicates instead of repeating the side effect.",
+  "2. Two-phase commit",
+  "Two-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes. Its weakness is blocking: if the coordinator fails after prepare, participants must wait while holding locks.",
+  "Read replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.",
+  "3. Backpressure lets",
+  "Backpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out.",
+  "A token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes."
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "document": {
+   "title": "Onboarding: storage basics",
+   "paragraphs": [
+    "Write-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.",
+    "Idempotency keys let clients retry a request safely. The server stores the first response for each key and returns it again for duplicates instead of repeating the side effect.",
+    "Two-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes. Its weakness is blocking: if the coordinator fails after prepare, participants must wait while holding locks.",
+    "Read replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.",
+    "Backpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out.",
+    "A token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes."
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "doc_title",
+   "type": "field",
+   "question": "What is the document title?",
+   "answer": "Onboarding: storage basics",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "first_sentence",
+   "type": "exact_reading",
+   "question": "Quote the first sentence of paragraph 2 of the body text.",
+   "answer": "Idempotency keys let clients retry a request safely.",
+   "answer_type": "prose",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

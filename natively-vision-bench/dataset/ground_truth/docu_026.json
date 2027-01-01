@@ -1,0 +1,109 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "docu_026",
+ "scenario": "documents",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_docu_026",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "docu_026.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "8467147b76845213368435863e385694cfd31eefa06dec1d857f95fb16653e9c",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "document",
+ "screen_subtypes": [
+  "article"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Docs",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "document_body",
+   "bbox": [
+    70,
+    120,
+    1850,
+    1050
+   ],
+   "text": "1. Read replicas\nRead replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.\nWrite-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.\n2. Backpressure lets\nBackpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out.\nA token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Reading list summary",
+  "Updated 21 Nov 2026 · 8 min read",
+  "1. Read replicas",
+  "Read replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.",
+  "Write-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.",
+  "2. Backpressure lets",
+  "Backpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out.",
+  "A token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes."
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "document": {
+   "title": "Reading list summary",
+   "paragraphs": [
+    "Read replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.",
+    "Write-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.",
+    "Backpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out.",
+    "A token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes."
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "doc_title",
+   "type": "field",
+   "question": "What is the document title?",
+   "answer": "Reading list summary",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "first_sentence",
+   "type": "exact_reading",
+   "question": "Quote the first sentence of paragraph 1 of the body text.",
+   "answer": "Read replicas scale read traffic but introduce replication lag.",
+   "answer_type": "prose",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

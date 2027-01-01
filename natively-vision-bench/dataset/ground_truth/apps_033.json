@@ -1,0 +1,366 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "apps_033",
+ "scenario": "apps",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_apps_033",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "apps_033.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "c39d8ead5e0b86056e7d7805cb3ac13e28eaecef4004e6d43efbaaff63e40a05",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "multi_window",
+ "screen_subtypes": [
+  "code_editor",
+  "chat",
+  "occlusion"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Desktop",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "code_editor",
+   "bbox": [
+    82,
+    158,
+    1748,
+    1274
+   ],
+   "text": "#!/usr/bin/env bash\nset -euo pipefail\nENV=\"${1:-staging}\"\nTAG=\"$(git rev-parse --short HEAD)\"\nLOG_DIR=\"${HOME}/.deploy/logs\"\nif [[ \"$ENV\" != \"staging\" && \"$ENV\" != \"prod\" ]]; then\n  echo \"usage: $0 [staging|prod]\" >&2\n  exit 2\nfi\nmkdir -p \"$LOG_DIR\"\nfor svc in api worker web; do\n  echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"\n  docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_\ndone\necho \"done: $ENV @ $TAG\"",
+   "reading_order": 0,
+   "clipped": true,
+   "lang": "bash"
+  },
+  {
+   "id": "r2",
+   "type": "chat",
+   "bbox": [
+    1298,
+    506,
+    2590,
+    1120
+   ],
+   "text": "Team chat\nPriya\ndid the deploy to staging finish?\nMarco\nyes, 14:02 — tag 9c1e7a2\nPriya\nseeing 401s on /session after 15 min idle, expected?\nMarco\nthat's MAX_IDLE_MS = 15 * 60 * 1000, so yes",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "scripts/deploy.sh",
+  "#!/usr/bin/env bash",
+  "set -euo pipefail",
+  "ENV=\"${1:-staging}\"",
+  "TAG=\"$(git rev-parse --short HEAD)\"",
+  "LOG_DIR=\"${HOME}/.deploy/logs\"",
+  "if [[ \"$ENV\" != \"staging\" && \"$ENV\" != \"prod\" ]]; then",
+  "  echo \"usage: $0 [staging|prod]\" >&2",
+  "  exit 2",
+  "fi",
+  "mkdir -p \"$LOG_DIR\"",
+  "for svc in api worker web; do",
+  "  echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"",
+  "  docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_",
+  "done",
+  "echo \"done: $ENV @ $TAG\"",
+  "Team chat",
+  "Priya",
+  "did the deploy to staging finish?",
+  "Marco",
+  "yes, 14:02 — tag 9c1e7a2",
+  "Priya",
+  "seeing 401s on /session after 15 min idle, expected?",
+  "Marco",
+  "that's MAX_IDLE_MS = 15 * 60 * 1000, so yes"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r1",
+   "language": "bash",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "#!/usr/bin/env bash",
+     "visible_text": "#!/usr/bin/env bash",
+     "state": "full",
+     "bbox": [
+      165.2,
+      162,
+      462.6,
+      192
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "set -euo pipefail",
+     "visible_text": "set -euo pipefail",
+     "state": "full",
+     "bbox": [
+      165.2,
+      201,
+      431.3,
+      231
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 4,
+     "text": "ENV=\"${1:-staging}\"",
+     "visible_text": "ENV=\"${1:-staging}\"",
+     "state": "full",
+     "bbox": [
+      165.2,
+      279,
+      462.7,
+      309
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "TAG=\"$(git rev-parse --short HEAD)\"",
+     "visible_text": "TAG=\"$(git rev-parse --short HEAD)\"",
+     "state": "full",
+     "bbox": [
+      165.2,
+      318,
+      713.1,
+      348
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "LOG_DIR=\"${HOME}/.deploy/logs\"",
+     "visible_text": "LOG_DIR=\"${HOME}/.deploy/logs\"",
+     "state": "full",
+     "bbox": [
+      165.2,
+      357,
+      634.8,
+      387
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 8,
+     "text": "if [[ \"$ENV\" != \"staging\" && \"$ENV\" != \"prod\" ]]; then",
+     "visible_text": "if [[ \"$ENV\" != \"staging\" && \"$ENV\" != \"prod\" ]]; then",
+     "state": "full",
+     "bbox": [
+      165.2,
+      435,
+      1010.6,
+      465
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "  echo \"usage: $0 [staging|prod]\" >&2",
+     "visible_text": "  echo \"usage: $0 [staging|prod]\" >&2",
+     "state": "full",
+     "bbox": [
+      196.5,
+      474,
+      744.4,
+      504
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "  exit 2",
+     "visible_text": "  exit 2",
+     "state": "full",
+     "bbox": [
+      196.5,
+      513,
+      290.4,
+      543
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "fi",
+     "visible_text": "fi",
+     "state": "full",
+     "bbox": [
+      165.2,
+      552,
+      196.5,
+      582
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 13,
+     "text": "mkdir -p \"$LOG_DIR\"",
+     "visible_text": "mkdir -p \"$LOG_DIR\"",
+     "state": "full",
+     "bbox": [
+      165.2,
+      630,
+      462.7,
+      660
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "for svc in api worker web; do",
+     "visible_text": "for svc in api worker web; do",
+     "state": "full",
+     "bbox": [
+      165.2,
+      669,
+      619.2,
+      699
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "  echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"",
+     "visible_text": "  echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"",
+     "state": "full",
+     "bbox": [
+      196.5,
+      708,
+      901,
+      738
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "  docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1",
+     "visible_text": "  docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_",
+     "state": "partial",
+     "bbox": [
+      196.5,
+      747,
+      1292.3,
+      777
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "done",
+     "visible_text": "done",
+     "state": "full",
+     "bbox": [
+      165.2,
+      786,
+      227.8,
+      816
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "echo \"done: $ENV @ $TAG\"",
+     "visible_text": "echo \"done: $ENV @ $TAG\"",
+     "state": "full",
+     "bbox": [
+      165.2,
+      825,
+      540.9,
+      855
+     ]
+    }
+   ],
+   "text": "#!/usr/bin/env bash\nset -euo pipefail\n\nENV=\"${1:-staging}\"\nTAG=\"$(git rev-parse --short HEAD)\"\nLOG_DIR=\"${HOME}/.deploy/logs\"\n\nif [[ \"$ENV\" != \"staging\" && \"$ENV\" != \"prod\" ]]; then\n  echo \"usage: $0 [staging|prod]\" >&2\n  exit 2\nfi\n\nmkdir -p \"$LOG_DIR\"\nfor svc in api worker web; do\n  echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"\n  docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1\ndone\necho \"done: $ENV @ $TAG\"",
+   "strict_text": "#!/usr/bin/env bash\nset -euo pipefail\n\nENV=\"${1:-staging}\"\nTAG=\"$(git rev-parse --short HEAD)\"\nLOG_DIR=\"${HOME}/.deploy/logs\"\n\nif [[ \"$ENV\" != \"staging\" && \"$ENV\" != \"prod\" ]]; then\n  echo \"usage: $0 [staging|prod]\" >&2\n  exit 2\nfi\n\nmkdir -p \"$LOG_DIR\"\nfor svc in api worker web; do\n  echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"\ndone\necho \"done: $ENV @ $TAG\"",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "incomplete": true,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [
+    16
+   ],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "app_extra": {
+   "code_source": "#!/usr/bin/env bash\nset -euo pipefail\n\nENV=\"${1:-staging}\"\nTAG=\"$(git rev-parse --short HEAD)\"\nLOG_DIR=\"${HOME}/.deploy/logs\"\n\nif [[ \"$ENV\" != \"staging\" && \"$ENV\" != \"prod\" ]]; then\n  echo \"usage: $0 [staging|prod]\" >&2\n  exit 2\nfi\n\nmkdir -p \"$LOG_DIR\"\nfor svc in api worker web; do\n  echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"\n  docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1\ndone\necho \"done: $ENV @ $TAG\"",
+   "language": "bash"
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "occluded",
+   "type": "field",
+   "question": "Which window is in front: the code editor or the team chat?",
+   "answer": "team chat",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

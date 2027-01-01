@@ -1,0 +1,101 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_025",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_025",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_025.png",
+  "width": 2940,
+  "height": 1912,
+  "sha256": "7229a144ee19e8ae7619a48e9ec70bc18de50d109a4923f75865d0c22373407b",
+  "viewport": "air13-1470x956@2",
+  "dpr": 2
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal",
+  "stack_trace"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": "sfmono",
+  "code_px": 12,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    2,
+    62,
+    2938,
+    1910
+   ],
+   "text": "dev@buildbox ~/ledger % java -cp build com.acme.grid.Main\nException in thread \"main\" java.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 5\n\tat com.acme.grid.Board.cellAt(Board.java:57)\n\tat com.acme.grid.Board.neighbours(Board.java:103)\n\tat com.acme.grid.Life.step(Life.java:29)\n\tat com.acme.grid.Main.main(Main.java:14)\ndev@buildbox ~/ledger % ",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 163×53",
+  "dev@buildbox ~/ledger % java -cp build com.acme.grid.Main",
+  "Exception in thread \"main\" java.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 5",
+  "\tat com.acme.grid.Board.cellAt(Board.java:57)",
+  "\tat com.acme.grid.Board.neighbours(Board.java:103)",
+  "\tat com.acme.grid.Life.step(Life.java:29)",
+  "\tat com.acme.grid.Main.main(Main.java:14)",
+  "dev@buildbox ~/ledger % "
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "java_trace"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_java_trace",
+   "type": "diagnosis",
+   "question": "What exception is thrown and at which file:line is the top frame?",
+   "answer": "ArrayIndexOutOfBoundsException at Board.java:57",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "ArrayIndexOutOfBoundsException",
+    "at",
+    "Board.java:57"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

@@ -1,0 +1,1609 @@
+generated_by: scripts/build_registry.py
+families:
+- id: mirage
+  group: A
+  name: Cactus Mirage
+  model_id: Cactus-Compute/mirage
+  url: https://huggingface.co/Cactus-Compute/mirage
+  source_code: https://github.com/cactus-compute/cactus
+  cls: tiny_perception
+  tasks:
+  - describe
+  - detect
+  - ocr?
+  - classify
+  - vqa?
+  license_note: Weights Apache-2.0 (HF tag); SDK cactus-compute Apache-2.0 (PyPI)
+  commercial_ok: true
+  runtimes:
+  - cactus-compute Python SDK (official)
+  configs:
+  - id: mirage_sdk
+    runtime: cactus-sdk
+    venv: cactus
+    adapter: mirage_adapter
+    quant: native .cact
+    params: {}
+    default_task: native
+    timeout_s: 120
+    sdk_pinned_weights_revision: 76c1e9e53381aca8fc3843c636216c96ff220122
+  - id: mirage_sdk_tiles
+    runtime: cactus-sdk
+    venv: cactus
+    adapter: mirage_adapter
+    quant: native .cact
+    params:
+      tile_px: 1000
+    default_task: native
+    timeout_s: 240
+    ablation: tiling (model downsamples to ~1000 px)
+    sdk_pinned_weights_revision: 76c1e9e53381aca8fc3843c636216c96ff220122
+  - id: mirage_dense
+    runtime: cactus-sdk
+    venv: cactus
+    adapter: mirage_adapter
+    quant: native .cact
+    params:
+      sections: [text]
+      dense_text: true
+    default_task: native
+    timeout_s: 240
+    ablation: dense_text engine mode (screen/document text); text section only
+    sdk_pinned_weights_revision: 76c1e9e53381aca8fc3843c636216c96ff220122
+  - id: mirage_dense_c01
+    runtime: cactus-sdk
+    venv: cactus
+    adapter: mirage_adapter
+    quant: native .cact
+    params:
+      sections: [text]
+      dense_text: true
+      text_conf: 0.1
+      max_text_lines: 500
+    default_task: native
+    timeout_s: 240
+    ablation: dense_text + text_conf 0.1 + max_text_lines 500
+    sdk_pinned_weights_revision: 76c1e9e53381aca8fc3843c636216c96ff220122
+  - id: mirage_dense_tiles
+    runtime: cactus-sdk
+    venv: cactus
+    adapter: mirage_adapter
+    quant: native .cact
+    params:
+      sections: [text]
+      dense_text: true
+      tile_px: 1000
+    default_task: native
+    timeout_s: 240
+    ablation: dense_text on 1000 px tiles
+    sdk_pinned_weights_revision: 76c1e9e53381aca8fc3843c636216c96ff220122
+  - id: mirage_dense_c01_tiles
+    runtime: cactus-sdk
+    venv: cactus
+    adapter: mirage_adapter
+    quant: native .cact
+    params:
+      sections: [text]
+      dense_text: true
+      text_conf: 0.1
+      max_text_lines: 500
+      tile_px: 1000
+    default_task: native
+    timeout_s: 240
+    ablation: dense_text + text_conf 0.1 on 1000 px tiles
+    sdk_pinned_weights_revision: 76c1e9e53381aca8fc3843c636216c96ff220122
+  upstream:
+    Cactus-Compute/mirage:
+      revision: 3d03cee88c0acbe4e71b94b567ab14e6e55f40c9
+      license_tag: apache-2.0
+      params: null
+      repo_bytes: 238610263
+      weight_bytes: 237981547
+      last_modified: '2026-11-06T18:51:27.000Z'
+      error: null
+  revision: 3d03cee88c0acbe4e71b94b567ab14e6e55f40c9
+  param_count: null
+- id: apple_vision
+  group: A
+  name: Apple Vision OCR
+  model_id: apple/vision-VNRecognizeTextRequest
+  url: https://developer.apple.com/documentation/vision
+  cls: native_ocr
+  tasks:
+  - ocr
+  license_note: OS framework on macOS 27; usable in shipping Mac/iOS apps
+  commercial_ok: true
+  local: true
+  runtimes:
+  - Swift VNRecognizeTextRequest rev3
+  configs:
+  - id: applevision_accurate
+    runtime: apple-vision
+    venv: core
+    adapter: ocr_worker
+    quant: null
+    params:
+      engine: apple_vision
+      level: accurate
+      correction: false
+    default_task: ocr
+    timeout_s: 60
+  - id: applevision_fast
+    runtime: apple-vision
+    venv: core
+    adapter: ocr_worker
+    quant: null
+    params:
+      engine: apple_vision
+      level: fast
+      correction: false
+    default_task: ocr
+    timeout_s: 60
+  - id: applevision_accurate_corr
+    runtime: apple-vision
+    venv: core
+    adapter: ocr_worker
+    quant: null
+    params:
+      engine: apple_vision
+      level: accurate
+      correction: true
+    default_task: ocr
+    timeout_s: 60
+    ablation: true
+  upstream: {}
+- id: ppocrv6_tiny
+  group: A
+  name: PP-OCRv6 Tiny
+  model_id: PaddlePaddle/PP-OCRv6_tiny_det_onnx+PaddlePaddle/PP-OCRv6_tiny_rec_onnx
+  url: https://github.com/PaddlePaddle/PaddleOCR
+  cls: tiny_ocr
+  tasks:
+  - ocr
+  license_note: Apache-2.0
+  commercial_ok: true
+  repos:
+  - PaddlePaddle/PP-OCRv6_tiny_det_onnx
+  - PaddlePaddle/PP-OCRv6_tiny_rec_onnx
+  runtimes:
+  - ONNX Runtime CPU (own DB+CTC pipeline, params from official inference.yml)
+  configs:
+  - id: ppocrv6_tiny_onnx
+    runtime: onnxruntime-cpu
+    venv: core
+    adapter: ocr_worker
+    quant: fp32 onnx
+    params:
+      engine: ppocr
+      det_repo: PaddlePaddle/PP-OCRv6_tiny_det_onnx
+      rec_repo: PaddlePaddle/PP-OCRv6_tiny_rec_onnx
+      limit_side: 1920
+      threads: 4
+      det_rev: 2ba1506c0380b8f0b03dd142459aac66d4421f6c
+      rec_rev: 2612ab37152ae0a677521bae4e1e3d4fb4cf7c30
+    default_task: ocr
+    timeout_s: 120
+    weights_bytes: 6243229
+  upstream:
+    PaddlePaddle/PP-OCRv6_tiny_det_onnx:
+      revision: 2ba1506c0380b8f0b03dd142459aac66d4421f6c
+      license_tag: apache-2.0
+      params: null
+      repo_bytes: 2028240
+      weight_bytes: 1780590
+      last_modified: '2026-06-18T10:59:06.000Z'
+      error: null
+    PaddlePaddle/PP-OCRv6_tiny_rec_onnx:
+      revision: 2612ab37152ae0a677521bae4e1e3d4fb4cf7c30
+      license_tag: apache-2.0
+      params: null
+      repo_bytes: 4645288
+      weight_bytes: 4462639
+      last_modified: '2026-06-18T11:09:58.000Z'
+      error: null
+  revision: 2ba1506c0380b8f0b03dd142459aac66d4421f6c
+  param_count: null
+- id: ppocrv6_small
+  group: A
+  name: PP-OCRv6 Small
+  model_id: PaddlePaddle/PP-OCRv6_small_det_onnx+PaddlePaddle/PP-OCRv6_small_rec_onnx
+  url: https://github.com/PaddlePaddle/PaddleOCR
+  cls: tiny_ocr
+  tasks:
+  - ocr
+  license_note: Apache-2.0
+  commercial_ok: true
+  repos:
+  - PaddlePaddle/PP-OCRv6_small_det_onnx
+  - PaddlePaddle/PP-OCRv6_small_rec_onnx
+  runtimes:
+  - ONNX Runtime CPU (own DB+CTC pipeline, params from official inference.yml)
+  configs:
+  - id: ppocrv6_small_onnx
+    runtime: onnxruntime-cpu
+    venv: core
+    adapter: ocr_worker
+    quant: fp32 onnx
+    params:
+      engine: ppocr
+      det_repo: PaddlePaddle/PP-OCRv6_small_det_onnx
+      rec_repo: PaddlePaddle/PP-OCRv6_small_rec_onnx
+      limit_side: 1920
+      threads: 4
+      det_rev: 28fe5895c24fd108c19eb3e8479f4ab385fbfc62
+      rec_rev: b8f84f0b80c529de40b4fbb3544b84fa7233a513
+    default_task: ocr
+    timeout_s: 120
+    weights_bytes: 31039890
+  upstream:
+    PaddlePaddle/PP-OCRv6_small_det_onnx:
+      revision: 28fe5895c24fd108c19eb3e8479f4ab385fbfc62
+      license_tag: apache-2.0
+      params: null
+      repo_bytes: 10128299
+      weight_bytes: 9880512
+      last_modified: '2026-06-18T10:57:07.000Z'
+      error: null
+    PaddlePaddle/PP-OCRv6_small_rec_onnx:
+      revision: b8f84f0b80c529de40b4fbb3544b84fa7233a513
+      license_tag: apache-2.0
+      params: null
+      repo_bytes: 21536065
+      weight_bytes: 21159378
+      last_modified: '2026-06-18T11:08:57.000Z'
+      error: null
+  revision: 28fe5895c24fd108c19eb3e8479f4ab385fbfc62
+  param_count: null
+- id: ppocrv6_medium
+  group: A
+  name: PP-OCRv6 Medium
+  model_id: PaddlePaddle/PP-OCRv6_medium_det_onnx+PaddlePaddle/PP-OCRv6_medium_rec_onnx
+  url: https://github.com/PaddlePaddle/PaddleOCR
+  cls: tiny_ocr
+  tasks:
+  - ocr
+  license_note: Apache-2.0
+  commercial_ok: true
+  repos:
+  - PaddlePaddle/PP-OCRv6_medium_det_onnx
+  - PaddlePaddle/PP-OCRv6_medium_rec_onnx
+  runtimes:
+  - ONNX Runtime CPU (own DB+CTC pipeline, params from official inference.yml)
+  configs:
+  - id: ppocrv6_medium_onnx
+    runtime: onnxruntime-cpu
+    venv: core
+    adapter: ocr_worker
+    quant: fp32 onnx
+    params:
+      engine: ppocr
+      det_repo: PaddlePaddle/PP-OCRv6_medium_det_onnx
+      rec_repo: PaddlePaddle/PP-OCRv6_medium_rec_onnx
+      limit_side: 1920
+      threads: 4
+      det_rev: 61323801669c338b7891481ec7bac61ce31b576a
+      rec_rev: 50c7eacafc52fa7bcf4194e8cd08e46f8558504b
+    default_task: ocr
+    timeout_s: 120
+    weights_bytes: 138587816
+  upstream:
+    PaddlePaddle/PP-OCRv6_medium_det_onnx:
+      revision: 61323801669c338b7891481ec7bac61ce31b576a
+      license_tag: apache-2.0
+      params: null
+      repo_bytes: 62363481
+      weight_bytes: 62032837
+      last_modified: '2026-06-18T10:55:30.000Z'
+      error: null
+    PaddlePaddle/PP-OCRv6_medium_rec_onnx:
+      revision: 50c7eacafc52fa7bcf4194e8cd08e46f8558504b
+      license_tag: apache-2.0
+      params: null
+      repo_bytes: 76945479
+      weight_bytes: 76554979
+      last_modified: '2026-06-18T11:07:56.000Z'
+      error: null
+  revision: 61323801669c338b7891481ec7bac61ce31b576a
+  param_count: null
+- id: ppocrv5_mobile
+  group: A
+  name: PP-OCRv5 Mobile
+  model_id: PaddlePaddle/PP-OCRv5_mobile_det_onnx+PaddlePaddle/PP-OCRv5_mobile_rec_onnx
+  url: https://github.com/PaddlePaddle/PaddleOCR
+  cls: tiny_ocr
+  tasks:
+  - ocr
+  license_note: Apache-2.0
+  commercial_ok: true
+  repos:
+  - PaddlePaddle/PP-OCRv5_mobile_det_onnx
+  - PaddlePaddle/PP-OCRv5_mobile_rec_onnx
+  runtimes:
+  - ONNX Runtime CPU
+  configs:
+  - id: ppocrv5_mobile_onnx
+    runtime: onnxruntime-cpu
+    venv: core
+    adapter: ocr_worker
+    quant: fp32 onnx
+    params:
+      engine: ppocr
+      det_repo: PaddlePaddle/PP-OCRv5_mobile_det_onnx
+      rec_repo: PaddlePaddle/PP-OCRv5_mobile_rec_onnx
+      limit_side: 1920
+      threads: 4
+      det_rev: e6f4fa85f00e168c862bc462aebca69eef9b3d3d
+      rec_rev: ed152b8b495f84de93cda5709d768548a9127622
+    default_task: ocr
+    timeout_s: 120
+    weights_bytes: 21361300
+  upstream:
+    PaddlePaddle/PP-OCRv5_mobile_det_onnx:
+      revision: e6f4fa85f00e168c862bc462aebca69eef9b3d3d
+      license_tag: apache-2.0
+      params: null
+      repo_bytes: 4830768
+      weight_bytes: 4826518
+      last_modified: '2026-06-10T07:49:02.000Z'
+      error: null
+    PaddlePaddle/PP-OCRv5_mobile_rec_onnx:
+      revision: ed152b8b495f84de93cda5709d768548a9127622
+      license_tag: apache-2.0
+      params: null
+      repo_bytes: 16686414
+      weight_bytes: 16534782
+      last_modified: '2026-06-10T07:50:47.000Z'
+      error: null
+  revision: e6f4fa85f00e168c862bc462aebca69eef9b3d3d
+  param_count: null
+- id: indra_ocr
+  group: A
+  name: Indra OCR
+  model_id: datalab-to/indra-ocr
+  url: https://huggingface.co/datalab-to/indra-ocr
+  source_code: https://github.com/datalab-to/indra
+  cls: tiny_ocr
+  tasks:
+  - ocr
+  - layout
+  license_note: 'Code Apache-2.0; weights modified OpenRAIL-M: free for research/personal/startups <$20M funding+revenue, may not be used competitively with Datalab
+    API'
+  commercial_ok: conditional
+  runtimes:
+  - indra-ocr pip (ONNX Runtime CPU)
+  configs:
+  - id: indra_ocr_cpu
+    runtime: onnxruntime-cpu
+    venv: indra
+    adapter: indra_adapter
+    quant: onnx
+    params:
+      revision: bd02167fdf2005a19962cc15188f8496a2c87d3b
+      threads: 4
+    default_task: ocr
+    timeout_s: 120
+  upstream:
+    datalab-to/indra-ocr:
+      revision: bd02167fdf2005a19962cc15188f8496a2c87d3b
+      license_tag: openrail
+      params: 1250566
+      repo_bytes: 102014420
+      weight_bytes: 100757395
+      last_modified: '2026-10-19T14:36:52.000Z'
+      error: null
+  revision: bd02167fdf2005a19962cc15188f8496a2c87d3b
+  param_count: 1250566
+- id: tesseract5
+  group: A
+  name: Tesseract 5
+  model_id: tesseract-ocr/tesseract@5.5.4
+  url: https://github.com/tesseract-ocr/tesseract
+  cls: baseline_ocr
+  tasks:
+  - ocr
+  license_note: Apache-2.0
+  commercial_ok: true
+  runtimes:
+  - Homebrew tesseract 5.5.4 CLI (arm64)
+  configs:
+  - id: tesseract_psm3
+    runtime: tesseract-cli
+    venv: core
+    adapter: ocr_worker
+    quant: null
+    params:
+      engine: tesseract
+      psm: 3
+    default_task: ocr
+    timeout_s: 120
+  - id: tesseract_psm6
+    runtime: tesseract-cli
+    venv: core
+    adapter: ocr_worker
+    quant: null
+    params:
+      engine: tesseract
+      psm: 6
+    default_task: ocr
+    timeout_s: 120
+  - id: tesseract_psm11
+    runtime: tesseract-cli
+    venv: core
+    adapter: ocr_worker
+    quant: null
+    params:
+      engine: tesseract
+      psm: 11
+    default_task: ocr
+    timeout_s: 120
+  upstream: {}
+- id: windows_ocr
+  group: A
+  name: Windows native OCR (Windows.Media.Ocr)
+  model_id: microsoft/Windows.Media.Ocr
+  url: https://learn.microsoft.com/uwp/api/windows.media.ocr
+  cls: native_ocr
+  tasks:
+  - ocr
+  license_note: OS API on Windows 10/11
+  commercial_ok: true
+  runtimes: []
+  not_runnable_here: Windows-only WinRT API; not runnable or emulated on macOS. Requires physical Windows validation.
+  configs: []
+  upstream: {}
+- id: xiaomi_ocr_0
+  group: B
+  name: Xiaomi-OCR-0 (0.8B)
+  model_id: xiaomi-research/Xiaomi-OCR-0
+  url: https://huggingface.co/xiaomi-research/Xiaomi-OCR-0
+  cls: ocr_vlm
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: xiaomi_ocr0_mlx_bf16
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16 (HF weights loaded by mlx-vlm)
+    weights_repo: xiaomi-research/Xiaomi-OCR-0
+    params:
+      repo: xiaomi-research/Xiaomi-OCR-0
+      max_tokens: 4096
+      temperature: 0.0
+      revision: bbd8cf8d21f256b3644b44cb860f3a7cecb93c30
+    default_task: transcribe
+    timeout_s: 180
+    task_params: &id001
+      transcribe:
+        max_tokens: 4096
+      extract:
+        max_tokens: 4096
+    weights_revision: bbd8cf8d21f256b3644b44cb860f3a7cecb93c30
+    weights_bytes: 1746937856
+  base_model: Qwen/Qwen3.5-0.8B-Base
+  upstream:
+    xiaomi-research/Xiaomi-OCR-0:
+      revision: bbd8cf8d21f256b3644b44cb860f3a7cecb93c30
+      license_tag: apache-2.0
+      params: 873438784
+      repo_bytes: 1773852874
+      weight_bytes: 1746937856
+      last_modified: '2026-10-29T02:17:14.000Z'
+      error: null
+  revision: bbd8cf8d21f256b3644b44cb860f3a7cecb93c30
+  param_count: 873438784
+- id: glm_ocr
+  group: B
+  name: GLM-OCR (0.9B)
+  model_id: zai-org/GLM-OCR
+  url: https://huggingface.co/zai-org/GLM-OCR
+  cls: ocr_vlm
+  license_note: MIT
+  commercial_ok: true
+  configs:
+  - id: glmocr_mlx_8bit
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: 8bit
+    weights_repo: mlx-community/GLM-OCR-8bit
+    params:
+      repo: mlx-community/GLM-OCR-8bit
+      max_tokens: 4096
+      temperature: 0.0
+      revision: 350a346bea43468bcd202abb833f7d32e9a17237
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    vendor_prompt: glm_ocr
+    weights_revision: 350a346bea43468bcd202abb833f7d32e9a17237
+    weights_repo_bytes: 1590690860
+    weights_bytes: 1583785269
+    weights_license_tag: mit
+  - id: glmocr_mlx_4bit
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: 4bit
+    weights_repo: mlx-community/GLM-OCR-4bit
+    params:
+      repo: mlx-community/GLM-OCR-4bit
+      max_tokens: 4096
+      temperature: 0.0
+      revision: 97f587506984cc92fa69b2694b4128e53db6b081
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    vendor_prompt: glm_ocr
+    weights_revision: 97f587506984cc92fa69b2694b4128e53db6b081
+    weights_repo_bytes: 1254097532
+    weights_bytes: 1247191941
+    weights_license_tag: mit
+  - id: glmocr_mlx_bf16
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16
+    weights_repo: mlx-community/GLM-OCR-bf16
+    params:
+      repo: mlx-community/GLM-OCR-bf16
+      max_tokens: 4096
+      temperature: 0.0
+      revision: 24f15402e83baa0a80eeeaecf5480e172abc6f2e
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    vendor_prompt: glm_ocr
+    weights_revision: 24f15402e83baa0a80eeeaecf5480e172abc6f2e
+    weights_repo_bytes: 2221760976
+    weights_bytes: 2214872319
+    weights_license_tag: mit
+  upstream:
+    zai-org/GLM-OCR:
+      revision: 2e85a62840ccac27daa451df36c736c4636b8628
+      license_tag: mit
+      params: 1325258240
+      repo_bytes: 2657442283
+      weight_bytes: 2650579464
+      last_modified: '2026-09-11T11:59:14.000Z'
+      error: null
+  revision: 2e85a62840ccac27daa451df36c736c4636b8628
+  param_count: 1325258240
+- id: minicpm_ocr
+  group: B
+  name: MiniCPM-OCR 1.0 (1.3B)
+  model_id: openbmb/MiniCPM-OCR-1.0
+  url: https://huggingface.co/openbmb/MiniCPM-OCR-1.0
+  cls: ocr_vlm
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: minicpmocr_gguf_q8
+    runtime: llama.cpp-metal
+    venv: core
+    adapter: llamacpp_adapter
+    quant: Q8_0
+    weights_repo: openbmb/MiniCPM-OCR-1.0-gguf
+    params:
+      repo: openbmb/MiniCPM-OCR-1.0-gguf
+      model_file: resolve:Q8_0
+      mmproj: resolve:mmproj
+      max_tokens: 4096
+      temperature: 0.0
+      ctx: 16384
+      revision: 0133ad8db635210441a55dcf421e25bfb9915142
+    default_task: transcribe
+    timeout_s: 180
+    vendor_prompt: minicpm_ocr
+    weights_revision: 0133ad8db635210441a55dcf421e25bfb9915142
+    weights_repo_bytes: 8225586223
+    weights_bytes: 8225554688
+    weights_license_tag: apache-2.0
+  - id: minicpmocr_gguf_q4
+    runtime: llama.cpp-metal
+    venv: core
+    adapter: llamacpp_adapter
+    quant: Q4_K_M
+    weights_repo: openbmb/MiniCPM-OCR-1.0-gguf
+    params:
+      repo: openbmb/MiniCPM-OCR-1.0-gguf
+      model_file: resolve:Q4_K_M
+      mmproj: resolve:mmproj
+      max_tokens: 4096
+      temperature: 0.0
+      ctx: 16384
+      revision: 0133ad8db635210441a55dcf421e25bfb9915142
+    default_task: transcribe
+    timeout_s: 180
+    vendor_prompt: minicpm_ocr
+    weights_revision: 0133ad8db635210441a55dcf421e25bfb9915142
+    weights_bytes: 8225554688
+  gguf_repo: openbmb/MiniCPM-OCR-1.0-gguf
+  upstream:
+    openbmb/MiniCPM-OCR-1.0:
+      revision: 883ca368d17335b9ce5aa6fef4d000ef0684fcaa
+      license_tag: apache-2.0
+      params: 1300434160
+      repo_bytes: 2621020670
+      weight_bytes: 2600969816
+      last_modified: '2026-11-08T17:07:22.000Z'
+      error: null
+  revision: 883ca368d17335b9ce5aa6fef4d000ef0684fcaa
+  param_count: 1300434160
+- id: minicpm_ocr_jev
+  group: B
+  name: MiniCPM-OCR Jev (quality gate)
+  model_id: openbmb/MiniCPM-OCR-Jev
+  url: https://huggingface.co/openbmb/MiniCPM-OCR-Jev
+  cls: ocr_quality_gate
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: minicpm_jev_mlx_bf16
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16 (HF weights)
+    weights_repo: openbmb/MiniCPM-OCR-Jev
+    params:
+      repo: openbmb/MiniCPM-OCR-Jev
+      max_tokens: 4096
+      temperature: 0.0
+      revision: a0ed278eb6aa1f333a711665ab610055a4a816ab
+    default_task: gate
+    timeout_s: 180
+    task_params: *id001
+    weights_revision: a0ed278eb6aa1f333a711665ab610055a4a816ab
+    weights_bytes: 4426567144
+  note: Optional quality gate, not a transcription competitor
+  upstream:
+    openbmb/MiniCPM-OCR-Jev:
+      revision: a0ed278eb6aa1f333a711665ab610055a4a816ab
+      license_tag: apache-2.0
+      params: 2213245760
+      repo_bytes: 4446580100
+      weight_bytes: 4426567144
+      last_modified: '2026-11-02T04:13:10.000Z'
+      error: null
+  revision: a0ed278eb6aa1f333a711665ab610055a4a816ab
+  param_count: 2213245760
+- id: paddleocr_vl_16
+  group: B
+  name: PaddleOCR-VL 1.6 (0.9B)
+  model_id: PaddlePaddle/PaddleOCR-VL-1.6
+  url: https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6
+  cls: ocr_vlm
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: paddleocrvl16_mlx_4bit
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: 4bit
+    weights_repo: mlx-community/PaddleOCR-VL-1.6-4bit
+    params:
+      repo: mlx-community/PaddleOCR-VL-1.6-4bit
+      max_tokens: 4096
+      temperature: 0.0
+      revision: c8987b277bdd8aaec8bd265d154f391bd03ad165
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    vendor_prompt: paddleocr_vl
+    weights_revision: c8987b277bdd8aaec8bd265d154f391bd03ad165
+    weights_repo_bytes: 715013195
+    weights_bytes: 703562705
+    weights_license_tag: apache-2.0
+  - id: paddleocrvl16_mlx_5bit
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: 5bit
+    weights_repo: mlx-community/PaddleOCR-VL-1.6-5bit
+    params:
+      repo: mlx-community/PaddleOCR-VL-1.6-5bit
+      max_tokens: 4096
+      temperature: 0.0
+      revision: d3fd9cb05f2ae735f556aa94d677da2248e44673
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    vendor_prompt: paddleocr_vl
+    weights_revision: d3fd9cb05f2ae735f556aa94d677da2248e44673
+    weights_repo_bytes: 811339199
+    weights_bytes: 799888709
+    weights_license_tag: apache-2.0
+  upstream:
+    PaddlePaddle/PaddleOCR-VL-1.6:
+      revision: 132c45f52c0a26ed5a6b2f6bd8e3985794cc27dd
+      license_tag: apache-2.0
+      params: 958588736
+      repo_bytes: 1930469491
+      weight_bytes: 1917255968
+      last_modified: '2026-11-06T16:34:18.000Z'
+      error: null
+  revision: 132c45f52c0a26ed5a6b2f6bd8e3985794cc27dd
+  param_count: 958588736
+- id: lightonocr_3
+  group: B
+  name: LightOnOCR-3 0.8B
+  model_id: lightonai/LightOnOCR-3-0.8B
+  url: https://huggingface.co/lightonai/LightOnOCR-3-0.8B
+  cls: ocr_vlm
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: lightonocr3_08b_mlx_bf16
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16 (HF weights)
+    weights_repo: lightonai/LightOnOCR-3-0.8B
+    params:
+      repo: lightonai/LightOnOCR-3-0.8B
+      max_tokens: 4096
+      temperature: 0.0
+      revision: 36d8636925327c671bd8e479c517a004f7566bd9
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    vendor_prompt: lightonocr
+    weights_revision: 36d8636925327c671bd8e479c517a004f7566bd9
+    weights_bytes: 1706030528
+  resolved_from: https://huggingface.co/lightonai (LightOnOCR-3-0.8B; 1B and 4B variants exist, not substituted)
+  upstream:
+    lightonai/LightOnOCR-3-0.8B:
+      revision: 36d8636925327c671bd8e479c517a004f7566bd9
+      license_tag: apache-2.0
+      params: 852985920
+      repo_bytes: 1737771835
+      weight_bytes: 1706030528
+      last_modified: '2026-10-09T10:27:57.000Z'
+      error: null
+  revision: 36d8636925327c671bd8e479c517a004f7566bd9
+  param_count: 852985920
+- id: hunyuan_ocr
+  group: B
+  name: HunyuanOCR (1B)
+  model_id: tencent/HunyuanOCR
+  url: https://huggingface.co/tencent/HunyuanOCR
+  cls: ocr_vlm
+  license_note: 'Tencent Hunyuan Community License: excludes EU/UK/South Korea; acceptable-use policy; not OSI'
+  commercial_ok: restricted
+  configs:
+  - id: hunyuanocr_mlx_bf16
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16 (HF weights)
+    weights_repo: tencent/HunyuanOCR
+    params:
+      repo: tencent/HunyuanOCR
+      max_tokens: 4096
+      temperature: 0.0
+      revision: 47644ecc4fc854efa4f505155158831f36773ee4
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    weights_revision: 47644ecc4fc854efa4f505155158831f36773ee4
+    weights_bytes: 4595296000
+  upstream:
+    tencent/HunyuanOCR:
+      revision: 47644ecc4fc854efa4f505155158831f36773ee4
+      license_tag: other
+      params: 1119925744
+      repo_bytes: 4622600430
+      weight_bytes: 4595296000
+      last_modified: '2026-08-28T16:20:03.000Z'
+      error: null
+  revision: 47644ecc4fc854efa4f505155158831f36773ee4
+  param_count: 1119925744
+- id: deepseek_ocr_2
+  group: B
+  name: DeepSeek-OCR-2 (3.4B)
+  model_id: deepseek-ai/DeepSeek-OCR-2
+  url: https://huggingface.co/deepseek-ai/DeepSeek-OCR-2
+  cls: ocr_vlm
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: deepseekocr2_mlx_4bit
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: 4bit
+    weights_repo: mlx-community/DeepSeek-OCR-2-4bit
+    params:
+      repo: mlx-community/DeepSeek-OCR-2-4bit
+      trust_remote_code: false
+      max_tokens: 4096
+      temperature: 0.0
+      revision: 378131e9d1a6fb1fa2e130d2e81e46ada0a2c10d
+    default_task: transcribe
+    timeout_s: 240
+    task_params: *id001
+    vendor_prompt: deepseek_ocr
+    weights_revision: 378131e9d1a6fb1fa2e130d2e81e46ada0a2c10d
+    weights_repo_bytes: 2569601156
+    weights_bytes: 2559362324
+    weights_license_tag: apache-2.0
+  - id: deepseekocr2_mlx_8bit
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: 8bit
+    weights_repo: mlx-community/DeepSeek-OCR-2-8bit
+    params:
+      repo: mlx-community/DeepSeek-OCR-2-8bit
+      trust_remote_code: false
+      max_tokens: 4096
+      temperature: 0.0
+      revision: 17e005594620469a9aca994d21834f9886cc0b69
+    default_task: transcribe
+    timeout_s: 240
+    task_params: *id001
+    vendor_prompt: deepseek_ocr
+    weights_revision: 17e005594620469a9aca994d21834f9886cc0b69
+    weights_repo_bytes: 4037075381
+    weights_bytes: 4026836549
+    weights_license_tag: apache-2.0
+  upstream:
+    deepseek-ai/DeepSeek-OCR-2:
+      revision: aaa02f3811945a91062062994c5c4a3f4c0af2b0
+      license_tag: apache-2.0
+      params: 3389119360
+      repo_bytes: 6789306112
+      weight_bytes: 6778573880
+      last_modified: '2026-02-03T00:33:19.000Z'
+      error: null
+  revision: aaa02f3811945a91062062994c5c4a3f4c0af2b0
+  param_count: 3389119360
+- id: granite_docling
+  group: B
+  name: Granite Docling 258M
+  model_id: ibm-granite/granite-docling-258M
+  url: https://huggingface.co/ibm-granite/granite-docling-258M
+  cls: doc_parser
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: granitedocling_mlx
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16 (official MLX)
+    weights_repo: ibm-granite/granite-docling-258M-mlx
+    params:
+      repo: ibm-granite/granite-docling-258M-mlx
+      max_tokens: 4096
+      temperature: 0.0
+      revision: e9939db25d2f296c8678d0491c4609a8c596c50a
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    vendor_prompt: granite_docling
+    weights_revision: e9939db25d2f296c8678d0491c4609a8c596c50a
+    weights_repo_bytes: 640450891
+    weights_bytes: 630696724
+    weights_license_tag: apache-2.0
+  upstream:
+    ibm-granite/granite-docling-258M:
+      revision: 982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe
+      license_tag: apache-2.0
+      params: 257517120
+      repo_bytes: 529851188
+      weight_bytes: 515093104
+      last_modified: '2025-09-23T08:52:16.000Z'
+      error: null
+  revision: 982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe
+  param_count: 257517120
+- id: dolphin
+  group: B
+  name: ByteDance Dolphin (0.4B)
+  model_id: ByteDance/Dolphin
+  url: https://huggingface.co/ByteDance/Dolphin
+  cls: doc_parser
+  license_note: MIT
+  commercial_ok: true
+  configs:
+  - id: dolphin_hf_mps
+    runtime: transformers-mps
+    venv: hf
+    adapter: hf_adapter
+    quant: fp16
+    params:
+      kind: dolphin
+      repo: ByteDance/Dolphin
+      max_tokens: 4096
+      revision: 0ff4b22d8c00b20750cdba75cfe1336bd603b249
+    default_task: transcribe
+    timeout_s: 180
+    vendor_prompt: dolphin
+    weights_revision: 0ff4b22d8c00b20750cdba75cfe1336bd603b249
+    weights_bytes: 795822904
+  upstream:
+    ByteDance/Dolphin:
+      revision: 0ff4b22d8c00b20750cdba75cfe1336bd603b249
+      license_tag: mit
+      params: 397726220
+      repo_bytes: 807744249
+      weight_bytes: 795822904
+      last_modified: '2025-07-16T11:58:36.000Z'
+      error: null
+  revision: 0ff4b22d8c00b20750cdba75cfe1336bd603b249
+  param_count: 397726220
+- id: teleocr
+  group: B
+  name: TeleOCR (1.2B, secondary)
+  model_id: XingChen-AGI/TeleOCR
+  url: https://huggingface.co/XingChen-AGI/TeleOCR
+  cls: ocr_vlm
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: teleocr_mlx_bf16
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16 (HF weights)
+    weights_repo: XingChen-AGI/TeleOCR
+    params:
+      repo: XingChen-AGI/TeleOCR
+      max_tokens: 4096
+      temperature: 0.0
+      revision: a32e21d4f766317a6f42f341be57d374362bf843
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    weights_revision: a32e21d4f766317a6f42f341be57d374362bf843
+    weights_bytes: 2830223488
+    note: 'mlx-vlm 0.8.0 cannot load: config says qwen2_5_vl but the LM has Qwen3 q_norm/k_norm + untied lm_head (57 unexpected params)'
+  - id: teleocr_hf_mps
+    runtime: transformers-mps
+    venv: hf
+    adapter: hf_adapter
+    quant: bf16
+    weights_repo: XingChen-AGI/TeleOCR
+    params:
+      kind: qwen25vl_remote
+      repo: XingChen-AGI/TeleOCR
+      revision: a32e21d4f766317a6f42f341be57d374362bf843
+      max_tokens: 4096
+      decoding: 'vendor TeleOCR_client: greedy, no_repeat_ngram_size=100; vLLM presence/frequency penalties have no transformers equivalent (not applied)'
+    default_task: transcribe
+    timeout_s: 300
+    vendor_prompt: teleocr
+    weights_revision: a32e21d4f766317a6f42f341be57d374362bf843
+    weights_bytes: 2830223488
+  secondary: true
+  upstream:
+    XingChen-AGI/TeleOCR:
+      revision: a32e21d4f766317a6f42f341be57d374362bf843
+      license_tag: apache-2.0
+      params: 1415072768
+      repo_bytes: 2848898235
+      weight_bytes: 2830223488
+      last_modified: '2026-11-05T08:15:01.000Z'
+      error: null
+  revision: a32e21d4f766317a6f42f341be57d374362bf843
+  param_count: 1415072768
+- id: ovisocr2
+  group: B
+  name: OvisOCR2 (0.8B, secondary)
+  model_id: ATH-MaaS/OvisOCR2
+  url: https://huggingface.co/ATH-MaaS/OvisOCR2
+  cls: ocr_vlm
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: ovisocr2_mlx_bf16
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16 (HF weights)
+    weights_repo: ATH-MaaS/OvisOCR2
+    params:
+      repo: ATH-MaaS/OvisOCR2
+      max_tokens: 4096
+      temperature: 0.0
+      revision: cbdede82e048659b83310476ff807da825f8fe78
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    weights_revision: cbdede82e048659b83310476ff807da825f8fe78
+    weights_bytes: 1706030496
+  secondary: true
+  upstream:
+    ATH-MaaS/OvisOCR2:
+      revision: cbdede82e048659b83310476ff807da825f8fe78
+      license_tag: apache-2.0
+      params: 852985920
+      repo_bytes: 1731025036
+      weight_bytes: 1706030496
+      last_modified: '2026-10-22T08:04:22.000Z'
+      error: null
+  revision: cbdede82e048659b83310476ff807da825f8fe78
+  param_count: 852985920
+- id: mineru25_pro
+  group: B
+  name: MinerU2.5-Pro (1.2B, secondary)
+  model_id: opendatalab/MinerU2.5-Pro-2605-1.2B
+  url: https://huggingface.co/opendatalab/MinerU2.5-Pro-2605-1.2B
+  cls: doc_parser
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: mineru25pro_mlx_bf16
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16 (HF weights)
+    weights_repo: opendatalab/MinerU2.5-Pro-2605-1.2B
+    params:
+      repo: opendatalab/MinerU2.5-Pro-2605-1.2B
+      max_tokens: 4096
+      temperature: 0.0
+      revision: 08aaea840498d49ce16247b6263196cf02814885
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    weights_revision: 08aaea840498d49ce16247b6263196cf02814885
+    weights_bytes: 2312126640
+  secondary: true
+  upstream:
+    opendatalab/MinerU2.5-Pro-2605-1.2B:
+      revision: 08aaea840498d49ce16247b6263196cf02814885
+      license_tag: apache-2.0
+      params: 1156026624
+      repo_bytes: 2328028751
+      weight_bytes: 2312126640
+      last_modified: '2026-10-08T14:26:41.000Z'
+      error: null
+  revision: 08aaea840498d49ce16247b6263196cf02814885
+  param_count: 1156026624
+- id: qwen35_08b
+  group: C
+  name: Qwen3.5-0.8B
+  model_id: Qwen/Qwen3.5-0.8B
+  url: https://huggingface.co/Qwen/Qwen3.5-0.8B
+  cls: general_vlm
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: qwen35_08b_mlx_4bit
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: 4bit
+    weights_repo: mlx-community/Qwen3.5-0.8B-4bit
+    params:
+      repo: mlx-community/Qwen3.5-0.8B-4bit
+      max_tokens: 4096
+      temperature: 0.0
+      enable_thinking: false
+      revision: da28692b5f139cb0ec58a356b437486b7dac7462
+    default_task: transcribe
+    timeout_s: 240
+    task_params: *id001
+    weights_revision: da28692b5f139cb0ec58a356b437486b7dac7462
+    weights_repo_bytes: 652029391
+    weights_bytes: 625229487
+    weights_license_tag: apache-2.0
+  - id: qwen35_08b_mlx_8bit
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: 8bit
+    weights_repo: mlx-community/Qwen3.5-0.8B-8bit
+    params:
+      repo: mlx-community/Qwen3.5-0.8B-8bit
+      max_tokens: 4096
+      temperature: 0.0
+      enable_thinking: false
+      revision: 87e768fbfa03994095f3d14527c80c5ae70c5758
+    default_task: transcribe
+    timeout_s: 240
+    task_params: *id001
+    weights_revision: 87e768fbfa03994095f3d14527c80c5ae70c5758
+    weights_repo_bytes: 1027976863
+    weights_bytes: 1001176958
+    weights_license_tag: apache-2.0
+  - id: qwen35_08b_mlx_bf16
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16
+    weights_repo: mlx-community/Qwen3.5-0.8B-bf16
+    params:
+      repo: mlx-community/Qwen3.5-0.8B-bf16
+      max_tokens: 4096
+      temperature: 0.0
+      enable_thinking: false
+      revision: 3067585164dbcc505eec73d554349de6a27571a4
+    default_task: transcribe
+    timeout_s: 240
+    task_params: *id001
+    weights_revision: 3067585164dbcc505eec73d554349de6a27571a4
+    weights_repo_bytes: 1732797622
+    weights_bytes: 1706030684
+    weights_license_tag: apache-2.0
+  upstream:
+    Qwen/Qwen3.5-0.8B:
+      revision: 2fc06364715b967f1860aea9cf38778875588b17
+      license_tag: apache-2.0
+      params: 873438784
+      repo_bytes: 1769980465
+      weight_bytes: 1746942600
+      last_modified: '2026-03-02T11:26:58.000Z'
+      error: null
+  revision: 2fc06364715b967f1860aea9cf38778875588b17
+  param_count: 873438784
+- id: qwen35_2b
+  group: C
+  name: Qwen3.5-2B
+  model_id: Qwen/Qwen3.5-2B
+  url: https://huggingface.co/Qwen/Qwen3.5-2B
+  cls: general_vlm
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: qwen35_2b_mlx_4bit
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: 4bit
+    weights_repo: mlx-community/Qwen3.5-2B-4bit
+    params:
+      repo: mlx-community/Qwen3.5-2B-4bit
+      max_tokens: 4096
+      temperature: 0.0
+      enable_thinking: false
+      revision: 674aaa7240b91e8012fcad5d791b7dfe5ba90207
+    default_task: transcribe
+    timeout_s: 240
+    task_params: *id001
+    weights_revision: 674aaa7240b91e8012fcad5d791b7dfe5ba90207
+    weights_repo_bytes: 1749081927
+    weights_bytes: 1722271785
+    weights_license_tag: apache-2.0
+  - id: qwen35_2b_mlx_8bit
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: 8bit
+    weights_repo: mlx-community/Qwen3.5-2B-MLX-8bit
+    params:
+      repo: mlx-community/Qwen3.5-2B-MLX-8bit
+      max_tokens: 4096
+      temperature: 0.0
+      enable_thinking: false
+      revision: e6ffd0033d03c9efa880984e611028e0da63905f
+    default_task: transcribe
+    timeout_s: 240
+    task_params: *id001
+    weights_revision: e6ffd0033d03c9efa880984e611028e0da63905f
+    weights_repo_bytes: 2689721967
+    weights_bytes: 2662910403
+    weights_license_tag: apache-2.0
+  - id: qwen35_2b_mlx_bf16
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16
+    weights_repo: mlx-community/Qwen3.5-2B-bf16
+    params:
+      repo: mlx-community/Qwen3.5-2B-bf16
+      max_tokens: 4096
+      temperature: 0.0
+      enable_thinking: false
+      revision: fb270110eb5a9af244937040c9c3e57addab8ee9
+    default_task: transcribe
+    timeout_s: 240
+    task_params: *id001
+    weights_revision: fb270110eb5a9af244937040c9c3e57addab8ee9
+    weights_repo_bytes: 4453336320
+    weights_bytes: 4426559145
+    weights_license_tag: apache-2.0
+  upstream:
+    Qwen/Qwen3.5-2B:
+      revision: 15852e8c16360a2fea060d615a32b45270f8a8fc
+      license_tag: apache-2.0
+      params: 2274069824
+      repo_bytes: 4571274023
+      weight_bytes: 4548221488
+      last_modified: '2026-03-02T11:26:29.000Z'
+      error: null
+  revision: 15852e8c16360a2fea060d615a32b45270f8a8fc
+  param_count: 2274069824
+- id: qwen35_4b
+  group: C
+  name: Qwen3.5-4B
+  model_id: Qwen/Qwen3.5-4B
+  url: https://huggingface.co/Qwen/Qwen3.5-4B
+  cls: general_vlm
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: qwen35_4b_mlx_4bit
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: 4bit
+    weights_repo: mlx-community/Qwen3.5-4B-4bit
+    params:
+      repo: mlx-community/Qwen3.5-4B-4bit
+      max_tokens: 4096
+      temperature: 0.0
+      enable_thinking: false
+      revision: 0e7ffd5c629ef7719d4cbc04069232580bfa9d9c
+    default_task: transcribe
+    timeout_s: 240
+    task_params: *id001
+    weights_revision: 0e7ffd5c629ef7719d4cbc04069232580bfa9d9c
+    weights_repo_bytes: 3061130647
+    weights_bytes: 3034300695
+    weights_license_tag: null
+  upstream:
+    Qwen/Qwen3.5-4B:
+      revision: 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a
+      license_tag: apache-2.0
+      params: 4659865088
+      repo_bytes: 9342907469
+      weight_bytes: 9319828096
+      last_modified: '2026-03-02T00:52:52.000Z'
+      error: null
+  revision: 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a
+  param_count: 4659865088
+- id: lfm2_vl_450m
+  group: C
+  name: LFM2-VL-450M
+  model_id: LiquidAI/LFM2-VL-450M
+  url: https://huggingface.co/LiquidAI/LFM2-VL-450M
+  cls: general_vlm
+  license_note: LFM Open License v1.0 (free commercial use under $10M annual revenue)
+  commercial_ok: conditional
+  configs:
+  - id: lfm2vl450m_mlx_4bit
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: 4bit
+    weights_repo: mlx-community/LFM2-VL-450M-4bit
+    params:
+      repo: mlx-community/LFM2-VL-450M-4bit
+      max_tokens: 4096
+      temperature: 0.0
+      revision: e3577e940f4dc756477245f8b5e01b2acaaab784
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    weights_revision: e3577e940f4dc756477245f8b5e01b2acaaab784
+    weights_repo_bytes: 382096752
+    weights_bytes: 377161916
+    weights_license_tag: other
+  upstream:
+    LiquidAI/LFM2-VL-450M:
+      revision: d355d88bf86e5c7054230232120e573ca2238286
+      license_tag: other
+      params: 450822656
+      repo_bytes: 906544011
+      weight_bytes: 901692416
+      last_modified: '2026-06-29T08:51:28.000Z'
+      error: null
+  revision: d355d88bf86e5c7054230232120e573ca2238286
+  param_count: 450822656
+- id: lfm25_vl_16b
+  group: C
+  name: LFM2.5-VL-1.6B
+  model_id: LiquidAI/LFM2.5-VL-1.6B
+  url: https://huggingface.co/LiquidAI/LFM2.5-VL-1.6B
+  cls: general_vlm
+  license_note: LFM Open License v1.0 (free commercial use under $10M annual revenue)
+  commercial_ok: conditional
+  configs:
+  - id: lfm25vl16b_mlx_4bit
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: 4bit
+    weights_repo: mlx-community/LFM2.5-VL-1.6B-4bit
+    params:
+      repo: mlx-community/LFM2.5-VL-1.6B-4bit
+      max_tokens: 4096
+      temperature: 0.0
+      revision: 2a53fd7871a8f23c9d4427cf7a8d0dbb2e267605
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    weights_revision: 2a53fd7871a8f23c9d4427cf7a8d0dbb2e267605
+    weights_repo_bytes: 1496383379
+    weights_bytes: 1491575838
+    weights_license_tag: other
+  - id: lfm25vl16b_gguf_q8
+    runtime: llama.cpp-metal
+    venv: core
+    adapter: llamacpp_adapter
+    quant: Q8_0
+    weights_repo: LiquidAI/LFM2.5-VL-1.6B-GGUF
+    params:
+      repo: LiquidAI/LFM2.5-VL-1.6B-GGUF
+      model_file: resolve:Q8_0
+      mmproj: resolve:mmproj
+      max_tokens: 4096
+      temperature: 0.0
+      ctx: 16384
+      revision: 36fc16bc95133424921bcc3da009e83b2f23ffb5
+    default_task: transcribe
+    timeout_s: 180
+    weights_revision: 36fc16bc95133424921bcc3da009e83b2f23ffb5
+    weights_repo_bytes: 11458641234
+    weights_bytes: 11458626304
+    weights_license_tag: other
+  official_variants:
+  - LiquidAI/LFM2.5-VL-1.6B-GGUF
+  - LiquidAI/LFM2.5-VL-1.6B-ONNX
+  - LiquidAI/LFM2.5-VL-1.6B-Extract (separate ID, not substituted)
+  upstream:
+    LiquidAI/LFM2.5-VL-1.6B:
+      revision: 919fde3d022e3f90a4716006f993938ee8c2eb97
+      license_tag: other
+      params: 1596625904
+      repo_bytes: 3198098033
+      weight_bytes: 3193334216
+      last_modified: '2026-03-30T11:10:42.000Z'
+      error: null
+  revision: 919fde3d022e3f90a4716006f993938ee8c2eb97
+  param_count: 1596625904
+- id: smolvlm2_256m
+  group: C
+  name: SmolVLM2-256M-Video-Instruct
+  model_id: HuggingFaceTB/SmolVLM2-256M-Video-Instruct
+  url: https://huggingface.co/HuggingFaceTB/SmolVLM2-256M-Video-Instruct
+  cls: general_vlm
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: smolvlm2_256m_mlx
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16 (mlx-community)
+    weights_repo: mlx-community/SmolVLM2-256M-Video-Instruct-mlx
+    params:
+      repo: mlx-community/SmolVLM2-256M-Video-Instruct-mlx
+      max_tokens: 4096
+      temperature: 0.0
+      revision: 79901655c1a3d7ed6646c91325e3fde47e40e611
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    vendor_prompt: smolvlm
+    weights_revision: 79901655c1a3d7ed6646c91325e3fde47e40e611
+    weights_repo_bytes: 517928208
+    weights_bytes: 513026834
+    weights_license_tag: apache-2.0
+  resolved_from: HuggingFaceTB instruction checkpoint for SmolVLM2 256M
+  upstream:
+    HuggingFaceTB/SmolVLM2-256M-Video-Instruct:
+      revision: 9cda5c165b28c68a52e9bb542d2b89f0f6963709
+      license_tag: apache-2.0
+      params: 256484928
+      repo_bytes: 4058527515
+      weight_bytes: 4053660380
+      last_modified: '2026-11-13T08:37:27.000Z'
+      error: null
+  revision: 9cda5c165b28c68a52e9bb542d2b89f0f6963709
+  param_count: 256484928
+- id: florence2_base
+  group: C
+  name: Florence-2-base
+  model_id: microsoft/Florence-2-base
+  url: https://huggingface.co/microsoft/Florence-2-base
+  cls: detection_captioner
+  license_note: MIT
+  commercial_ok: true
+  configs:
+  - id: florence2_base_hf
+    runtime: transformers-mps
+    venv: hf
+    adapter: hf_adapter
+    quant: fp16
+    params:
+      kind: florence2
+      repo: florence-community/Florence-2-base
+      max_tokens: 1024
+      revision: 00921df66db728a9ceb750f5eca43e5c203a2051
+      upstream_repo: microsoft/Florence-2-base@5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac
+      substitution: microsoft repo is remote code written for transformers 4.41; florence-community is the transformers-team native conversion of the same weights (Florence2ForConditionalGeneration, no remote code)
+    default_task: transcribe
+    timeout_s: 120
+    vendor_prompt: florence2
+    weights_revision: 5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac
+    weights_bytes: 927643093
+  note: Task-prompted model (<OCR>, <OCR_WITH_REGION>, <CAPTION>); evaluated on supported tasks only
+  upstream:
+    microsoft/Florence-2-base:
+      revision: 5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac
+      license_tag: mit
+      params: 231567705
+      repo_bytes: 930315210
+      weight_bytes: 927643093
+      last_modified: '2025-08-04T17:36:57.000Z'
+      error: null
+  revision: 5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac
+  param_count: 231567705
+- id: florence2_large
+  group: C
+  name: Florence-2-large
+  model_id: microsoft/Florence-2-large
+  url: https://huggingface.co/microsoft/Florence-2-large
+  cls: detection_captioner
+  license_note: MIT
+  commercial_ok: true
+  configs:
+  - id: florence2_large_hf
+    runtime: transformers-mps
+    venv: hf
+    adapter: hf_adapter
+    quant: fp16
+    params:
+      kind: florence2
+      repo: florence-community/Florence-2-large
+      max_tokens: 1024
+      revision: 4271c66b88cdbc05735372ec13b2360108de5317
+      upstream_repo: microsoft/Florence-2-large@21a599d414c4d928c9032694c424fb94458e3594
+      substitution: microsoft repo is remote code written for transformers 4.41; florence-community is the transformers-team native conversion of the same weights (Florence2ForConditionalGeneration, no remote code)
+    default_task: transcribe
+    timeout_s: 120
+    vendor_prompt: florence2
+    weights_revision: 21a599d414c4d928c9032694c424fb94458e3594
+    weights_bytes: 3109253250
+  note: Task-prompted model (<OCR>, <OCR_WITH_REGION>, <CAPTION>); evaluated on supported tasks only
+  upstream:
+    microsoft/Florence-2-large:
+      revision: 21a599d414c4d928c9032694c424fb94458e3594
+      license_tag: mit
+      params: 776721497
+      repo_bytes: 3117636857
+      weight_bytes: 3109253250
+      last_modified: '2025-08-04T17:09:36.000Z'
+      error: null
+  revision: 21a599d414c4d928c9032694c424fb94458e3594
+  param_count: 776721497
+- id: moondream2
+  group: C
+  name: Moondream2
+  model_id: vikhyatk/moondream2
+  url: https://huggingface.co/vikhyatk/moondream2
+  cls: general_vlm
+  license_note: Apache-2.0
+  commercial_ok: true
+  configs:
+  - id: moondream2_hf
+    runtime: transformers-mps
+    venv: hf
+    adapter: hf_adapter
+    quant: bf16
+    params:
+      kind: moondream
+      trust_remote_code: true
+      remote_code_review: docs/remote_code_review.md
+      repo: vikhyatk/moondream2
+      max_tokens: 2048
+      revision: 5d6c926f44e26b07957b0dd315bbedcb4c17a5fe
+    default_task: transcribe
+    timeout_s: 180
+    weights_revision: 5d6c926f44e26b07957b0dd315bbedcb4c17a5fe
+    weights_bytes: 3854538968
+  upstream:
+    vikhyatk/moondream2:
+      revision: 5d6c926f44e26b07957b0dd315bbedcb4c17a5fe
+      license_tag: apache-2.0
+      params: 1927237104
+      repo_bytes: 3858029923
+      weight_bytes: 3854538968
+      last_modified: '2026-09-23T19:31:05.000Z'
+      error: null
+  revision: 5d6c926f44e26b07957b0dd315bbedcb4c17a5fe
+  param_count: 1927237104
+- id: fastvlm_05b
+  group: C
+  name: Apple FastVLM 0.5B
+  model_id: apple/FastVLM-0.5B
+  url: https://huggingface.co/apple/FastVLM-0.5B
+  cls: general_vlm
+  license_note: 'Apple AMLR licence: research use only (no commercial/product use)'
+  commercial_ok: false
+  configs:
+  - id: fastvlm_05b_mlx
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16
+    weights_repo: mlx-community/FastVLM-0.5B-bf16
+    params:
+      repo: mlx-community/FastVLM-0.5B-bf16
+      max_tokens: 4096
+      temperature: 0.0
+      revision: 81ffe929046666c43de53691147b1669ba0f3a4c
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    weights_revision: 81ffe929046666c43de53691147b1669ba0f3a4c
+    weights_repo_bytes: 1268367611
+    weights_bytes: 1245513874
+    weights_license_tag: apple-amlr
+  research_only: true
+  upstream:
+    apple/FastVLM-0.5B:
+      revision: 16375720c2d673fa583e57e9876afde27549c7d0
+      license_tag: apple-amlr
+      params: 758833760
+      repo_bytes: 1529997227
+      weight_bytes: 1517799768
+      last_modified: '2025-09-03T14:17:07.000Z'
+      error: null
+  revision: 16375720c2d673fa583e57e9876afde27549c7d0
+  param_count: 758833760
+- id: fastvlm_15b
+  group: C
+  name: Apple FastVLM 1.5B
+  model_id: apple/FastVLM-1.5B
+  url: https://huggingface.co/apple/FastVLM-1.5B
+  cls: general_vlm
+  license_note: 'Apple AMLR licence: research use only (no commercial/product use)'
+  commercial_ok: false
+  configs:
+  - id: fastvlm_15b_mlx
+    runtime: mlx-vlm
+    venv: mlx
+    adapter: mlx_adapter
+    quant: bf16
+    weights_repo: apple/FastVLM-1.5B
+    params:
+      repo: apple/FastVLM-1.5B
+      max_tokens: 4096
+      temperature: 0.0
+      revision: dd6608dfa0e17b050e1dde2856c3437fcba197ac
+    default_task: transcribe
+    timeout_s: 180
+    task_params: *id001
+    weights_revision: dd6608dfa0e17b050e1dde2856c3437fcba197ac
+    weights_bytes: 3818694760
+  research_only: true
+  upstream:
+    apple/FastVLM-1.5B:
+      revision: dd6608dfa0e17b050e1dde2856c3437fcba197ac
+      license_tag: apple-amlr
+      params: 1909278176
+      repo_bytes: 3830897355
+      weight_bytes: 3818694760
+      last_modified: '2025-09-03T14:17:59.000Z'
+      error: null
+  revision: dd6608dfa0e17b050e1dde2856c3437fcba197ac
+  param_count: 1909278176
+- id: gemini_38_flash
+  group: D
+  name: Gemini 3.8 Flash (cloud reference)
+  model_id: gemini-3.8-flash
+  url: https://ai.google.dev/gemini-api/docs/models
+  cls: cloud_reference
+  license_note: Google Gemini API terms (paid API)
+  commercial_ok: true
+  runtimes:
+  - google-genai SDK, Developer API
+  configs:
+  - id: gemini38flash_api
+    runtime: gemini-developer-api
+    venv: cloud
+    adapter: gemini_adapter
+    quant: null
+    params:
+      model: gemini-3.8-flash
+      thinking_level: low
+      media_resolution: high
+    default_task: extract
+    timeout_s: 120
+    cloud: true
+  upstream: {}

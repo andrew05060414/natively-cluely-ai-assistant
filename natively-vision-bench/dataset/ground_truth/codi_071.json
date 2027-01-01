@@ -1,0 +1,414 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_071",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_071",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_071.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "d3adc500891391ea413bfa5a8a2428dc15bc450c304802536c64d90dd4a8dc16",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": "monokai",
+  "mono_font": "sfmono",
+  "code_px": 15,
+  "ui_font": "system",
+  "skin": "casetabs",
+  "application": "AlgoLab",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    486,
+    720
+   ],
+   "text": "1514. Run-Length Pack\nEasy\nCompress the string word by replacing each maximal run of a repeated character with the character followed by the run length. Return the packed string.\nExample 1:\nInput: word = \"aaabcc\"\nOutput: \"a3b1c2\"\nExample 2:\nInput: word = \"z\"\nOutput: \"z1\"\nExample 3:\nInput: word = \"abba\"\nOutput: \"a1b2a1\"\nConstraints:\n1 <= word.length <= 2 * 10^5\nword consists of lowercase English letters",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    486,
+    82,
+    1280,
+    464
+   ],
+   "text": "string pack(const string& word) {\n    string out;\n    size_t i = 0;\n    while (i < word.size()) {\n        size_t j = i;\n        while (j < word.size() && word[j] == word[i]) ++j;\n        out += word[i];\n        out += to_string(j - i);\n        i = j;\n    }\n    return out;\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "cpp"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    486,
+    464,
+    1280,
+    720
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\nCase 5\nCase 6\nword =\n\"abba\"\nExpected Output\n\"a1b2a1\"",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "AlgoLab",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "C++",
+  "Auto",
+  "1514. Run-Length Pack",
+  "Easy",
+  "Compress the string word by replacing each maximal run of a repeated character with the character followed by the run length. Return the packed string.",
+  "Example 1:",
+  "Input: word = \"aaabcc\"",
+  "Output: \"a3b1c2\"",
+  "Example 2:",
+  "Input: word = \"z\"",
+  "Output: \"z1\"",
+  "Example 3:",
+  "Input: word = \"abba\"",
+  "Output: \"a1b2a1\"",
+  "Constraints:",
+  "1 <= word.length <= 2 * 10^5",
+  "word consists of lowercase English letters",
+  "string pack(const string& word) {",
+  "    string out;",
+  "    size_t i = 0;",
+  "    while (i < word.size()) {",
+  "        size_t j = i;",
+  "        while (j < word.size() && word[j] == word[i]) ++j;",
+  "        out += word[i];",
+  "        out += to_string(j - i);",
+  "        i = j;",
+  "    }",
+  "    return out;",
+  "}",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "Case 5",
+  "Case 6",
+  "word =",
+  "\"abba\"",
+  "Expected Output",
+  "\"a1b2a1\""
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "cpp",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "string pack(const string& word) {",
+     "visible_text": "string pack(const string& word) {",
+     "state": "full",
+     "bbox": [
+      534,
+      90,
+      832,
+      108
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    string out;",
+     "visible_text": "    string out;",
+     "state": "full",
+     "bbox": [
+      570.1,
+      112.5,
+      669.5,
+      130.5
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    size_t i = 0;",
+     "visible_text": "    size_t i = 0;",
+     "state": "full",
+     "bbox": [
+      570.1,
+      135,
+      687.5,
+      153
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    while (i < word.size()) {",
+     "visible_text": "    while (i < word.size()) {",
+     "state": "full",
+     "bbox": [
+      570.1,
+      157.5,
+      795.9,
+      175.5
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        size_t j = i;",
+     "visible_text": "        size_t j = i;",
+     "state": "full",
+     "bbox": [
+      606.3,
+      180,
+      723.7,
+      198
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        while (j < word.size() && word[j] == word[i]) ++j;",
+     "visible_text": "        while (j < word.size() && word[j] == word[i]) ++j;",
+     "state": "full",
+     "bbox": [
+      606.3,
+      202.5,
+      1057.8,
+      220.5
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "        out += word[i];",
+     "visible_text": "        out += word[i];",
+     "state": "full",
+     "bbox": [
+      606.2,
+      225,
+      741.7,
+      243
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "        out += to_string(j - i);",
+     "visible_text": "        out += to_string(j - i);",
+     "state": "full",
+     "bbox": [
+      606.2,
+      247.5,
+      823,
+      265.5
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "        i = j;",
+     "visible_text": "        i = j;",
+     "state": "full",
+     "bbox": [
+      606.2,
+      270,
+      660.4,
+      288
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      570.1,
+      292.5,
+      579.2,
+      310.5
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "    return out;",
+     "visible_text": "    return out;",
+     "state": "full",
+     "bbox": [
+      570.1,
+      315,
+      669.5,
+      333
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      534,
+      337.5,
+      543,
+      355.5
+     ]
+    }
+   ],
+   "text": "string pack(const string& word) {\n    string out;\n    size_t i = 0;\n    while (i < word.size()) {\n        size_t j = i;\n        while (j < word.size() && word[j] == word[i]) ++j;\n        out += word[i];\n        out += to_string(j - i);\n        i = j;\n    }\n    return out;\n}",
+   "strict_text": "string pack(const string& word) {\n    string out;\n    size_t i = 0;\n    while (i < word.size()) {\n        size_t j = i;\n        while (j < word.size() && word[j] == word[i]) ++j;\n        out += word[i];\n        out += to_string(j - i);\n        i = j;\n    }\n    return out;\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "1514. Run-Length Pack",
+  "difficulty": "Easy",
+  "statement": "Compress the string word by replacing each maximal run of a repeated character with the character followed by the run length. Return the packed string.",
+  "constraints": [
+   "1 <= word.length <= 2 * 10^5",
+   "word consists of lowercase English letters"
+  ],
+  "examples": [
+   {
+    "input": "word = \"aaabcc\"",
+    "output": "\"a3b1c2\""
+   },
+   {
+    "input": "word = \"z\"",
+    "output": "\"z1\""
+   },
+   {
+    "input": "word = \"abba\"",
+    "output": "\"a1b2a1\""
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "word = \"abba\"",
+   "expected_output": "\"a1b2a1\"",
+   "actual_output": null,
+   "status": "unknown",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4",
+   "Case 5",
+   "Case 6"
+  ],
+  "active_tabs": [
+   "Case 3"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "unknown",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 2 of the code exactly (without the line number).",
+   "answer": "string out;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 5 of the code exactly (without the line number).",
+   "answer": "size_t j = i;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "\"a1b2a1\"",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "not run",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "C++",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

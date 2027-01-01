@@ -1,0 +1,108 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_053",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_053",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_053.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "32f7a68a794983becad7647dea536fedc8e2cb031aa96c0970b3b100e44e0942",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": null,
+  "mono_font": "menlo",
+  "code_px": 13,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    25,
+    55,
+    1895,
+    1055
+   ],
+   "text": "dev@buildbox ~/ledger % python -m pytest -q\n============================= test session starts ==============================\ncollected 14 items\ntests/test_billing.py ......F.                                           [ 57%]\ntests/test_regex.py ......                                               [100%]\n=================================== FAILURES ===================================\n_________________________ test_invoice_total_discount __________________________\n    def test_invoice_total_discount():\n        items = [LineItem(\"A1\", 2, Decimal(\"9.99\"))]\n>       assert invoice_total(items, discount_pct=10) == Decimal(\"19.46\")\nE       AssertionError: assert Decimal('19.47') == Decimal('19.46')\ntests/test_billing.py:31: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_billing.py::test_invoice_total_discount - AssertionError\n========================= 1 failed, 13 passed in 0.42s =========================",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 213×60",
+  "dev@buildbox ~/ledger % python -m pytest -q",
+  "============================= test session starts ==============================",
+  "collected 14 items",
+  "tests/test_billing.py ......F.                                           [ 57%]",
+  "tests/test_regex.py ......                                               [100%]",
+  "=================================== FAILURES ===================================",
+  "_________________________ test_invoice_total_discount __________________________",
+  "    def test_invoice_total_discount():",
+  "        items = [LineItem(\"A1\", 2, Decimal(\"9.99\"))]",
+  ">       assert invoice_total(items, discount_pct=10) == Decimal(\"19.46\")",
+  "E       AssertionError: assert Decimal('19.47') == Decimal('19.46')",
+  "tests/test_billing.py:31: AssertionError",
+  "=========================== short test summary info ============================",
+  "FAILED tests/test_billing.py::test_invoice_total_discount - AssertionError",
+  "========================= 1 failed, 13 passed in 0.42s ========================="
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "pytest"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_pytest",
+   "type": "diagnosis",
+   "question": "Which test failed, and how many tests passed?",
+   "answer": "test_invoice_total_discount; 13 passed",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "test_invoice_total_discount",
+    "13",
+    "passed"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

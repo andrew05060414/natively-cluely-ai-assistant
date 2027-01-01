@@ -1,0 +1,111 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_007",
+ "scenario": "math",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_math_007",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_007.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "39be140c4fa450ca877a31c053ad4bdc22de87b77bf2ed415cd6af8df5c3bc7b",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "math",
+ "screen_subtypes": [
+  "array"
+ ],
+ "render": {
+  "theme": "sepia",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "array_diagram",
+   "bbox": [
+    0,
+    60,
+    2880,
+    502
+   ],
+   "text": "Two-pointer walkthrough\n45\n69\n-18\n92\n-16\n14\n1\n0\n1\n2\n3\n4\n5\n6\nleft = 0, right = 6, target = 46",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Two-pointer walkthrough",
+  "45",
+  "69",
+  "-18",
+  "92",
+  "-16",
+  "14",
+  "1",
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "left = 0, right = 6, target = 46"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "math_extra": {
+   "array": [
+    45,
+    69,
+    -18,
+    92,
+    -16,
+    14,
+    1
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "arr",
+   "type": "exact_reading",
+   "question": "What value is stored at index 4 of the array?",
+   "answer": "-16",
+   "answer_type": "number",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

@@ -1,0 +1,429 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_063",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_063",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_063.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "a41dc8a202e7837f1375b560215e74c34faab451b955bfddc8209813edd2d889",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "code_diff",
+ "screen_subtypes": [
+  "code_diff",
+  "tabs"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "xcode",
+  "mono_font": "andale",
+  "code_px": 12,
+  "ui_font": null,
+  "skin": null,
+  "application": "Code review",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    48,
+    0,
+    374,
+    1080
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    374,
+    58,
+    1920,
+    819
+   ],
+   "text": "   \"name\": \"ledger-sync\",\n   \"version\": \"0.14.2\",\n   \"private\": true,\n   \"scripts\": {\n     \"dev\": \"vite --port 5173\",\n     \"build\": \"tsc -b && vite build\",\n     \"test\": \"vitest run --coverage\"\n   },\n   \"dependencies\": {\n     \"zod\": \"^3.23.8\",\n     \"date-fns\": \"~3.6.0\"\n   },\n-  \"engines\": { \"node\": \">=20.11\" }\n+  \"engines\": { \"node\": \">=21.11\" }\n }",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "json"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    374,
+    819,
+    1920,
+    1056
+   ],
+   "text": "PROBLEMS\nNo problems have been detected in the workspace.",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    374,
+    0,
+    1920,
+    36
+   ],
+   "text": "regex.py\npseudocode.txt\npackage.json",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    374,
+    1056,
+    1920,
+    1080
+   ],
+   "text": "main\nLn 5, Col 9\nUTF-8\nJSON",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "package.json",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "   \"name\": \"ledger-sync\",",
+  "   \"version\": \"0.14.2\",",
+  "   \"private\": true,",
+  "   \"scripts\": {",
+  "     \"dev\": \"vite --port 5173\",",
+  "     \"build\": \"tsc -b && vite build\",",
+  "     \"test\": \"vitest run --coverage\"",
+  "   },",
+  "   \"dependencies\": {",
+  "     \"zod\": \"^3.23.8\",",
+  "     \"date-fns\": \"~3.6.0\"",
+  "   },",
+  "-  \"engines\": { \"node\": \">=20.11\" }",
+  "+  \"engines\": { \"node\": \">=21.11\" }",
+  " }",
+  "PROBLEMS",
+  "No problems have been detected in the workspace.",
+  "regex.py",
+  "pseudocode.txt",
+  "package.json",
+  "main",
+  "Ln 5, Col 9",
+  "UTF-8",
+  "JSON"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "json",
+   "lines": [
+    {
+     "ln": 2,
+     "text": "   \"name\": \"ledger-sync\",",
+     "visible_text": "   \"name\": \"ledger-sync\",",
+     "state": "full",
+     "bbox": [
+      434,
+      60,
+      592.4,
+      74
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "   \"version\": \"0.14.2\",",
+     "visible_text": "   \"version\": \"0.14.2\",",
+     "state": "full",
+     "bbox": [
+      434,
+      78,
+      578,
+      92
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "   \"private\": true,",
+     "visible_text": "   \"private\": true,",
+     "state": "full",
+     "bbox": [
+      434,
+      96,
+      549.2,
+      110
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "   \"scripts\": {",
+     "visible_text": "   \"scripts\": {",
+     "state": "full",
+     "bbox": [
+      434,
+      114,
+      520.4,
+      128
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "     \"dev\": \"vite --port 5173\",",
+     "visible_text": "     \"dev\": \"vite --port 5173\",",
+     "state": "full",
+     "bbox": [
+      448.4,
+      132,
+      635.6,
+      146
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "     \"build\": \"tsc -b && vite build\",",
+     "visible_text": "     \"build\": \"tsc -b && vite build\",",
+     "state": "full",
+     "bbox": [
+      448.4,
+      150,
+      678.9,
+      164
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "     \"test\": \"vitest run --coverage\"",
+     "visible_text": "     \"test\": \"vitest run --coverage\"",
+     "state": "full",
+     "bbox": [
+      448.4,
+      168,
+      671.7,
+      182
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "   },",
+     "visible_text": "   },",
+     "state": "full",
+     "bbox": [
+      434,
+      186,
+      448.4,
+      200
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "   \"dependencies\": {",
+     "visible_text": "   \"dependencies\": {",
+     "state": "full",
+     "bbox": [
+      434,
+      204,
+      556.4,
+      218
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "     \"zod\": \"^3.23.8\",",
+     "visible_text": "     \"zod\": \"^3.23.8\",",
+     "state": "full",
+     "bbox": [
+      448.4,
+      222,
+      570.8,
+      236
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "     \"date-fns\": \"~3.6.0\"",
+     "visible_text": "     \"date-fns\": \"~3.6.0\"",
+     "state": "full",
+     "bbox": [
+      448.4,
+      240,
+      592.4,
+      254
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "   },",
+     "visible_text": "   },",
+     "state": "full",
+     "bbox": [
+      434,
+      258,
+      448.4,
+      272
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "-  \"engines\": { \"node\": \">=20.11\" }",
+     "visible_text": "-  \"engines\": { \"node\": \">=20.11\" }",
+     "state": "full",
+     "bbox": [
+      412.4,
+      276,
+      664.5,
+      290
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "+  \"engines\": { \"node\": \">=21.11\" }",
+     "visible_text": "+  \"engines\": { \"node\": \">=21.11\" }",
+     "state": "full",
+     "bbox": [
+      412.4,
+      294,
+      664.5,
+      308
+     ]
+    },
+    {
+     "ln": 16,
+     "text": " }",
+     "visible_text": " }",
+     "state": "full",
+     "bbox": [
+      419.6,
+      312,
+      426.8,
+      326
+     ]
+    }
+   ],
+   "text": "   \"name\": \"ledger-sync\",\n   \"version\": \"0.14.2\",\n   \"private\": true,\n   \"scripts\": {\n     \"dev\": \"vite --port 5173\",\n     \"build\": \"tsc -b && vite build\",\n     \"test\": \"vitest run --coverage\"\n   },\n   \"dependencies\": {\n     \"zod\": \"^3.23.8\",\n     \"date-fns\": \"~3.6.0\"\n   },\n-  \"engines\": { \"node\": \">=20.11\" }\n+  \"engines\": { \"node\": \">=21.11\" }\n }",
+   "strict_text": "   \"name\": \"ledger-sync\",\n   \"version\": \"0.14.2\",\n   \"private\": true,\n   \"scripts\": {\n     \"dev\": \"vite --port 5173\",\n     \"build\": \"tsc -b && vite build\",\n     \"test\": \"vitest run --coverage\"\n   },\n   \"dependencies\": {\n     \"zod\": \"^3.23.8\",\n     \"date-fns\": \"~3.6.0\"\n   },\n-  \"engines\": { \"node\": \">=20.11\" }\n+  \"engines\": { \"node\": \">=21.11\" }\n }",
+   "visible_line_numbers": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "regex.py",
+   "pseudocode.txt",
+   "package.json"
+  ],
+  "active_tabs": [
+   "package.json"
+  ],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [],
+  "file_path": "package.json",
+  "start_line": 2
+ },
+ "mutation": {
+  "kind": "diff",
+  "line": 14,
+  "old": "  \"engines\": { \"node\": \">=20.11\" }",
+  "new": "  \"engines\": { \"node\": \">=21.11\" }"
+ },
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 8 of the code exactly (without the line number).",
+   "answer": "\"test\": \"vitest run --coverage\"",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 2 of the code exactly (without the line number).",
+   "answer": "\"name\": \"ledger-sync\",",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "package.json",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diff_change",
+   "type": "diagnosis",
+   "question": "In the diff, what is the full text of the added (+) line?",
+   "answer": "\"engines\": { \"node\": \">=21.11\" }",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

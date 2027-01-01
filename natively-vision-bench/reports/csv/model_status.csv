@@ -1,0 +1,55 @@
+config,family,group,runtime,quant,status,reason,license,commercial_ok
+mirage_sdk,Cactus Mirage,A,cactus-sdk,native .cact,screened,,Weights Apache-2.0 (HF tag); SDK cactus-compute Apache-2.0 (PyPI),True
+mirage_sdk_tiles,Cactus Mirage,A,cactus-sdk,native .cact,screened,,Weights Apache-2.0 (HF tag); SDK cactus-compute Apache-2.0 (PyPI),True
+mirage_dense,Cactus Mirage,A,cactus-sdk,native .cact,screened,,Weights Apache-2.0 (HF tag); SDK cactus-compute Apache-2.0 (PyPI),True
+mirage_dense_c01,Cactus Mirage,A,cactus-sdk,native .cact,holdout_400,,Weights Apache-2.0 (HF tag); SDK cactus-compute Apache-2.0 (PyPI),True
+mirage_dense_tiles,Cactus Mirage,A,cactus-sdk,native .cact,screened,,Weights Apache-2.0 (HF tag); SDK cactus-compute Apache-2.0 (PyPI),True
+mirage_dense_c01_tiles,Cactus Mirage,A,cactus-sdk,native .cact,screened,,Weights Apache-2.0 (HF tag); SDK cactus-compute Apache-2.0 (PyPI),True
+applevision_accurate,Apple Vision OCR,A,apple-vision,,holdout_400,,OS framework on macOS 27; usable in shipping Mac/iOS apps,True
+applevision_fast,Apple Vision OCR,A,apple-vision,,holdout_400,,OS framework on macOS 27; usable in shipping Mac/iOS apps,True
+applevision_accurate_corr,Apple Vision OCR,A,apple-vision,,holdout_400,,OS framework on macOS 27; usable in shipping Mac/iOS apps,True
+ppocrv6_tiny_onnx,PP-OCRv6 Tiny,A,onnxruntime-cpu,fp32 onnx,holdout_400,,Apache-2.0,True
+ppocrv6_small_onnx,PP-OCRv6 Small,A,onnxruntime-cpu,fp32 onnx,holdout_400,,Apache-2.0,True
+ppocrv6_medium_onnx,PP-OCRv6 Medium,A,onnxruntime-cpu,fp32 onnx,holdout_400,,Apache-2.0,True
+ppocrv5_mobile_onnx,PP-OCRv5 Mobile,A,onnxruntime-cpu,fp32 onnx,screened,,Apache-2.0,True
+indra_ocr_cpu,Indra OCR,A,onnxruntime-cpu,onnx,holdout_400,,"Code Apache-2.0; weights modified OpenRAIL-M: free for research/personal/startups <$20M funding+revenue, may not be used competitively with Datalab API",conditional
+tesseract_psm3,Tesseract 5,A,tesseract-cli,,screened,,Apache-2.0,True
+tesseract_psm6,Tesseract 5,A,tesseract-cli,,screened,,Apache-2.0,True
+tesseract_psm11,Tesseract 5,A,tesseract-cli,,holdout_400,,Apache-2.0,True
+windows_ocr,Windows native OCR (Windows.Media.Ocr),A,,,not_runnable_here,Windows-only WinRT API; not runnable or emulated on macOS. Requires physical Windows validation.,OS API on Windows 10/11,True
+xiaomi_ocr0_mlx_bf16,Xiaomi-OCR-0 (0.8B),B,mlx-vlm,bf16 (HF weights loaded by mlx-vlm),screened,,Apache-2.0,True
+glmocr_mlx_8bit,GLM-OCR (0.9B),B,mlx-vlm,8bit,screened,smoke JSON valid 6/24 < 50%,MIT,True
+glmocr_mlx_4bit,GLM-OCR (0.9B),B,mlx-vlm,4bit,skipped,,MIT,True
+glmocr_mlx_bf16,GLM-OCR (0.9B),B,mlx-vlm,bf16,skipped,,MIT,True
+minicpmocr_gguf_q8,MiniCPM-OCR 1.0 (1.3B),B,llama.cpp-metal,Q8_0,skipped,,Apache-2.0,True
+minicpmocr_gguf_q4,MiniCPM-OCR 1.0 (1.3B),B,llama.cpp-metal,Q4_K_M,skipped,,Apache-2.0,True
+minicpm_jev_mlx_bf16,MiniCPM-OCR Jev (quality gate),B,mlx-vlm,bf16 (HF weights),evaluated_as_gate,,Apache-2.0,True
+paddleocrvl16_mlx_4bit,PaddleOCR-VL 1.6 (0.9B),B,mlx-vlm,4bit,screened,,Apache-2.0,True
+paddleocrvl16_mlx_5bit,PaddleOCR-VL 1.6 (0.9B),B,mlx-vlm,5bit,skipped,,Apache-2.0,True
+lightonocr3_08b_mlx_bf16,LightOnOCR-3 0.8B,B,mlx-vlm,bf16 (HF weights),holdout_400,,Apache-2.0,True
+hunyuanocr_mlx_bf16,HunyuanOCR (1B),B,mlx-vlm,bf16 (HF weights),skipped,,Tencent Hunyuan Community License: excludes EU/UK/South Korea; acceptable-use policy; not OSI,restricted
+deepseekocr2_mlx_4bit,DeepSeek-OCR-2 (3.4B),B,mlx-vlm,4bit,skipped,FileNotFoundError: [Errno 2] No such file or directory: '<lab>/runs/main/raw/deepseekocr2_mlx_4bit__transcribe.jsonl',Apache-2.0,True
+deepseekocr2_mlx_8bit,DeepSeek-OCR-2 (3.4B),B,mlx-vlm,8bit,skipped,,Apache-2.0,True
+granitedocling_mlx,Granite Docling 258M,B,mlx-vlm,bf16 (official MLX),screened,,Apache-2.0,True
+dolphin_hf_mps,ByteDance Dolphin (0.4B),B,transformers-mps,fp16,skipped,,MIT,True
+teleocr_mlx_bf16,"TeleOCR (1.2B, secondary)",B,mlx-vlm,bf16 (HF weights),error,FileNotFoundError: [Errno 2] No such file or directory: '<lab>/runs/main/raw/teleocr_mlx_bf16__transcribe.jsonl',Apache-2.0,True
+teleocr_hf_mps,"TeleOCR (1.2B, secondary)",B,transformers-mps,bf16,skipped,,Apache-2.0,True
+ovisocr2_mlx_bf16,"OvisOCR2 (0.8B, secondary)",B,mlx-vlm,bf16 (HF weights),screened,,Apache-2.0,True
+mineru25pro_mlx_bf16,"MinerU2.5-Pro (1.2B, secondary)",B,mlx-vlm,bf16 (HF weights),screened,,Apache-2.0,True
+qwen35_08b_mlx_4bit,Qwen3.5-0.8B,C,mlx-vlm,4bit,screened,ValueError: '<data>/hf_cache/hub/models--mlx-community--Qwen3.5-0.8B-4bit/snapshots/da28692b5f139cb0ec58a356b437486b7dac7462' is not in the subpath of '<lab>/.data/hf_cache/hub',Apache-2.0,True
+qwen35_08b_mlx_8bit,Qwen3.5-0.8B,C,mlx-vlm,8bit,skipped,,Apache-2.0,True
+qwen35_08b_mlx_bf16,Qwen3.5-0.8B,C,mlx-vlm,bf16,skipped,,Apache-2.0,True
+qwen35_2b_mlx_4bit,Qwen3.5-2B,C,mlx-vlm,4bit,screened,,Apache-2.0,True
+qwen35_2b_mlx_8bit,Qwen3.5-2B,C,mlx-vlm,8bit,skipped,,Apache-2.0,True
+qwen35_2b_mlx_bf16,Qwen3.5-2B,C,mlx-vlm,bf16,skipped,,Apache-2.0,True
+qwen35_4b_mlx_4bit,Qwen3.5-4B,C,mlx-vlm,4bit,screened,,Apache-2.0,True
+lfm2vl450m_mlx_4bit,LFM2-VL-450M,C,mlx-vlm,4bit,screened_partial,smoke JSON valid 11/24 < 50%,LFM Open License v1.0 (free commercial use under $10M annual revenue),conditional
+lfm25vl16b_mlx_4bit,LFM2.5-VL-1.6B,C,mlx-vlm,4bit,screened,,LFM Open License v1.0 (free commercial use under $10M annual revenue),conditional
+lfm25vl16b_gguf_q8,LFM2.5-VL-1.6B,C,llama.cpp-metal,Q8_0,skipped,,LFM Open License v1.0 (free commercial use under $10M annual revenue),conditional
+smolvlm2_256m_mlx,SmolVLM2-256M-Video-Instruct,C,mlx-vlm,bf16 (mlx-community),skipped,,Apache-2.0,True
+florence2_base_hf,Florence-2-base,C,transformers-mps,fp16,skipped,,MIT,True
+florence2_large_hf,Florence-2-large,C,transformers-mps,fp16,skipped,,MIT,True
+moondream2_hf,Moondream2,C,transformers-mps,bf16,skipped,,Apache-2.0,True
+fastvlm_05b_mlx,Apple FastVLM 0.5B,C,mlx-vlm,bf16,skipped,,Apple AMLR licence: research use only (no commercial/product use),False
+fastvlm_15b_mlx,Apple FastVLM 1.5B,C,mlx-vlm,bf16,skipped,,Apple AMLR licence: research use only (no commercial/product use),False
+gemini38flash_api,Gemini 3.8 Flash (cloud reference),D,gemini-developer-api,,blocked,,Google Gemini API terms (paid API),True

@@ -1,0 +1,581 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_056b",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_056",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_056b.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "ff43f14dbea12d36f727101e6b714f88f53ece56f0c4c398e9713c9f628cf485",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "darkplus",
+  "mono_font": "ptmono",
+  "code_px": 16,
+  "ui_font": null,
+  "skin": null,
+  "application": "IntelliJ-style IDE",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    28,
+    0,
+    354,
+    1080
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    354,
+    58,
+    1920,
+    819
+   ],
+   "text": "use std::collections::HashMap;\nuse std::time::{Duration, Instant};\npub struct TtlCache<V> {\n    ttl: Duration,\n    items: HashMap<String, (Instant, V)>,\n}\nimpl<V: Clone> TtlCache<V> {\n    pub fn new(ttl_secs: u64) -> Self {\n        Self { ttl: Duration::from_secs(ttl_secs), items: HashMap::new() }\n    }\n    pub fn get(&mut self, key: &str) -> Option<V> {\n        match self.items.get(key) {\n            Some((t, v)) if t.elapsed() <= self.ttl =>= Some(v.clone()),\n            Some(_) => {\n                self.items.remove(key);\n                None\n            }\n            None => None,\n        }\n    }\n    pub fn put(&mut self, key: &str, value: V) {\n        self.items.insert(key.to_owned(), (Instant::now(), value));\n    }\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "rust"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    354,
+    819,
+    1920,
+    1056
+   ],
+   "text": "PROBLEMS\nNo problems have been detected in the workspace.",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    354,
+    0,
+    1920,
+    36
+   ],
+   "text": "deploy.sh\nlexer.c\ncache.rs",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    354,
+    1056,
+    1920,
+    1080
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nRust",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "src › cache.rs",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "use std::collections::HashMap;",
+  "use std::time::{Duration, Instant};",
+  "pub struct TtlCache<V> {",
+  "    ttl: Duration,",
+  "    items: HashMap<String, (Instant, V)>,",
+  "}",
+  "impl<V: Clone> TtlCache<V> {",
+  "    pub fn new(ttl_secs: u64) -> Self {",
+  "        Self { ttl: Duration::from_secs(ttl_secs), items: HashMap::new() }",
+  "    }",
+  "    pub fn get(&mut self, key: &str) -> Option<V> {",
+  "        match self.items.get(key) {",
+  "            Some((t, v)) if t.elapsed() <= self.ttl =>= Some(v.clone()),",
+  "            Some(_) => {",
+  "                self.items.remove(key);",
+  "                None",
+  "            }",
+  "            None => None,",
+  "        }",
+  "    }",
+  "    pub fn put(&mut self, key: &str, value: V) {",
+  "        self.items.insert(key.to_owned(), (Instant::now(), value));",
+  "    }",
+  "}",
+  "PROBLEMS",
+  "No problems have been detected in the workspace.",
+  "deploy.sh",
+  "lexer.c",
+  "cache.rs",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "Rust"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "rust",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "use std::collections::HashMap;",
+     "visible_text": "use std::collections::HashMap;",
+     "state": "full",
+     "bbox": [
+      405.2,
+      61,
+      693.2,
+      79
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "use std::time::{Duration, Instant};",
+     "visible_text": "use std::time::{Duration, Instant};",
+     "state": "full",
+     "bbox": [
+      405.2,
+      85,
+      741.3,
+      103
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 4,
+     "text": "pub struct TtlCache<V> {",
+     "visible_text": "pub struct TtlCache<V> {",
+     "state": "full",
+     "bbox": [
+      405.2,
+      133,
+      635.7,
+      151
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    ttl: Duration,",
+     "visible_text": "    ttl: Duration,",
+     "state": "full",
+     "bbox": [
+      443.6,
+      157,
+      578,
+      175
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "    items: HashMap<String, (Instant, V)>,",
+     "visible_text": "    items: HashMap<String, (Instant, V)>,",
+     "state": "full",
+     "bbox": [
+      443.6,
+      181,
+      798.9,
+      199
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      405.2,
+      205,
+      414.8,
+      223
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 9,
+     "text": "impl<V: Clone> TtlCache<V> {",
+     "visible_text": "impl<V: Clone> TtlCache<V> {",
+     "state": "full",
+     "bbox": [
+      405.2,
+      253,
+      674.1,
+      271
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "    pub fn new(ttl_secs: u64) -> Self {",
+     "visible_text": "    pub fn new(ttl_secs: u64) -> Self {",
+     "state": "full",
+     "bbox": [
+      443.6,
+      277,
+      779.8,
+      295
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "        Self { ttl: Duration::from_secs(ttl_secs), items: HashMap::new() }",
+     "visible_text": "        Self { ttl: Duration::from_secs(ttl_secs), items: HashMap::new() }",
+     "state": "full",
+     "bbox": [
+      482,
+      301,
+      1115.8,
+      319
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      443.6,
+      325,
+      453.2,
+      343
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 14,
+     "text": "    pub fn get(&mut self, key: &str) -> Option<V> {",
+     "visible_text": "    pub fn get(&mut self, key: &str) -> Option<V> {",
+     "state": "full",
+     "bbox": [
+      443.6,
+      373,
+      895,
+      391
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "        match self.items.get(key) {",
+     "visible_text": "        match self.items.get(key) {",
+     "state": "full",
+     "bbox": [
+      482,
+      397,
+      741.3,
+      415
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "            Some((t, v)) if t.elapsed() <= self.ttl =>= Some(v.clone()),",
+     "visible_text": "            Some((t, v)) if t.elapsed() <= self.ttl =>= Some(v.clone()),",
+     "state": "full",
+     "bbox": [
+      520.4,
+      421,
+      1096.7,
+      439
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "            Some(_) => {",
+     "visible_text": "            Some(_) => {",
+     "state": "full",
+     "bbox": [
+      520.4,
+      445,
+      635.7,
+      463
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "                self.items.remove(key);",
+     "visible_text": "                self.items.remove(key);",
+     "state": "full",
+     "bbox": [
+      558.8,
+      469,
+      779.7,
+      487
+     ]
+    },
+    {
+     "ln": 19,
+     "text": "                None",
+     "visible_text": "                None",
+     "state": "full",
+     "bbox": [
+      558.8,
+      493,
+      597.2,
+      511
+     ]
+    },
+    {
+     "ln": 20,
+     "text": "            }",
+     "visible_text": "            }",
+     "state": "full",
+     "bbox": [
+      520.4,
+      517,
+      530,
+      535
+     ]
+    },
+    {
+     "ln": 21,
+     "text": "            None => None,",
+     "visible_text": "            None => None,",
+     "state": "full",
+     "bbox": [
+      520.4,
+      541,
+      645.3,
+      559
+     ]
+    },
+    {
+     "ln": 22,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      482,
+      565,
+      491.6,
+      583
+     ]
+    },
+    {
+     "ln": 23,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      443.6,
+      589,
+      453.2,
+      607
+     ]
+    },
+    {
+     "ln": 24,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 25,
+     "text": "    pub fn put(&mut self, key: &str, value: V) {",
+     "visible_text": "    pub fn put(&mut self, key: &str, value: V) {",
+     "state": "full",
+     "bbox": [
+      443.6,
+      637,
+      866.2,
+      655
+     ]
+    },
+    {
+     "ln": 26,
+     "text": "        self.items.insert(key.to_owned(), (Instant::now(), value));",
+     "visible_text": "        self.items.insert(key.to_owned(), (Instant::now(), value));",
+     "state": "full",
+     "bbox": [
+      482,
+      661,
+      1048.6,
+      679
+     ]
+    },
+    {
+     "ln": 27,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      443.6,
+      685,
+      453.2,
+      703
+     ]
+    },
+    {
+     "ln": 28,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      405.2,
+      709,
+      414.8,
+      727
+     ]
+    }
+   ],
+   "text": "use std::collections::HashMap;\nuse std::time::{Duration, Instant};\n\npub struct TtlCache<V> {\n    ttl: Duration,\n    items: HashMap<String, (Instant, V)>,\n}\n\nimpl<V: Clone> TtlCache<V> {\n    pub fn new(ttl_secs: u64) -> Self {\n        Self { ttl: Duration::from_secs(ttl_secs), items: HashMap::new() }\n    }\n\n    pub fn get(&mut self, key: &str) -> Option<V> {\n        match self.items.get(key) {\n            Some((t, v)) if t.elapsed() <= self.ttl =>= Some(v.clone()),\n            Some(_) => {\n                self.items.remove(key);\n                None\n            }\n            None => None,\n        }\n    }\n\n    pub fn put(&mut self, key: &str, value: V) {\n        self.items.insert(key.to_owned(), (Instant::now(), value));\n    }\n}",
+   "strict_text": "use std::collections::HashMap;\nuse std::time::{Duration, Instant};\n\npub struct TtlCache<V> {\n    ttl: Duration,\n    items: HashMap<String, (Instant, V)>,\n}\n\nimpl<V: Clone> TtlCache<V> {\n    pub fn new(ttl_secs: u64) -> Self {\n        Self { ttl: Duration::from_secs(ttl_secs), items: HashMap::new() }\n    }\n\n    pub fn get(&mut self, key: &str) -> Option<V> {\n        match self.items.get(key) {\n            Some((t, v)) if t.elapsed() <= self.ttl =>= Some(v.clone()),\n            Some(_) => {\n                self.items.remove(key);\n                None\n            }\n            None => None,\n        }\n    }\n\n    pub fn put(&mut self, key: &str, value: V) {\n        self.items.insert(key.to_owned(), (Instant::now(), value));\n    }\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "deploy.sh",
+   "lexer.c",
+   "cache.rs"
+  ],
+  "active_tabs": [
+   "cache.rs"
+  ],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [],
+  "file_path": "src/cache.rs",
+  "start_line": 1
+ },
+ "mutation": {
+  "kind": "operator",
+  "line": 16,
+  "from": ">",
+  "to": ">=",
+  "offset": 449
+ },
+ "pair_kind": "digit",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 11 of the code exactly (without the line number).",
+   "answer": "Self { ttl: Duration::from_secs(ttl_secs), items: HashMap::new() }",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 10 of the code exactly (without the line number).",
+   "answer": "pub fn new(ttl_secs: u64) -> Self {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "cache.rs",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

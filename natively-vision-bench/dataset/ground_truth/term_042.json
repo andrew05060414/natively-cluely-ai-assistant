@@ -1,0 +1,106 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_042",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_042",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_042.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "4c8b81d63c43b15effd7d8f69cd51b2af71168b5802451a94c22551da222867d",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": null,
+  "mono_font": "monaco",
+  "code_px": 13,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    25,
+    55,
+    1255,
+    695
+   ],
+   "text": "PS C:\\src\\ledger> npx jest src/__tests__/session.test.ts\n FAIL  src/__tests__/session.test.ts\n  ● touchSession › rejects expired sessions\n    expect(received).toBe(expected) // Object.is equality\n    Expected: 401\n    Received: 200\n      41 |     const res = await call(app, { lastSeen: Date.now() - 16 * 60 * 1000 });\n    > 42 |     expect(res.status).toBe(401);\n         |                        ^\nTests:       1 failed, 11 passed, 12 total\nTime:        1.87 s\nPS C:\\src\\ledger> ",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Windows PowerShell",
+  "PS C:\\src\\ledger> npx jest src/__tests__/session.test.ts",
+  " FAIL  src/__tests__/session.test.ts",
+  "  ● touchSession › rejects expired sessions",
+  "    expect(received).toBe(expected) // Object.is equality",
+  "    Expected: 401",
+  "    Received: 200",
+  "      41 |     const res = await call(app, { lastSeen: Date.now() - 16 * 60 * 1000 });",
+  "    > 42 |     expect(res.status).toBe(401);",
+  "         |                        ^",
+  "Tests:       1 failed, 11 passed, 12 total",
+  "Time:        1.87 s",
+  "PS C:\\src\\ledger> "
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "jest"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_jest",
+   "type": "diagnosis",
+   "question": "What status code was expected and what was received?",
+   "answer": "Expected 401, received 200",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "Expected",
+    "401",
+    "received",
+    "200"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

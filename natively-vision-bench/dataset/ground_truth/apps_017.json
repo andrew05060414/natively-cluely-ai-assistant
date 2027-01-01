@@ -1,0 +1,122 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "apps_017",
+ "scenario": "apps",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_apps_017",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "apps_017.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "700e4649db9e9abf4cb2027d06e91033d48b8652c19792eb04b9394f1c03d50c",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "meeting",
+ "screen_subtypes": [
+  "meeting",
+  "captions"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Video meeting",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "video_grid",
+   "bbox": [
+    40,
+    40,
+    2520,
+    1420
+   ],
+   "text": "Interviewer\nAna K.\nMarco D.\n",
+   "reading_order": 0,
+   "clipped": true,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "captions",
+   "bbox": null,
+   "text": "Speaker 2: Let's take the next five minutes for questions.",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r3",
+   "type": "controls",
+   "bbox": [
+    0,
+    1532,
+    2560,
+    1568
+   ],
+   "text": "Mute\nStop video\nShare\nLeave",
+   "reading_order": 2,
+   "clipped": true,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Interviewer",
+  "Ana K.",
+  "Marco D.",
+  "Speaker 2: Let's take the next five minutes for questions.",
+  "Mute",
+  "Stop video",
+  "Share",
+  "Leave"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [
+   "Mute",
+   "Stop video",
+   "Share",
+   "Leave"
+  ],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "app_extra": {}
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "caption",
+   "type": "exact_reading",
+   "question": "What does the live caption say? Quote it.",
+   "answer": "Speaker 2: Let's take the next five minutes for questions.",
+   "answer_type": "prose",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

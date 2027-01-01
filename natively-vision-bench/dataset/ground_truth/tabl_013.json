@@ -1,0 +1,225 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "tabl_013",
+ "scenario": "tables",
+ "split": "dev",
+ "sets": [
+  "smoke",
+  "screening"
+ ],
+ "group": "g_tabl_013",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "tabl_013.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "e5312c101b5c543f791a971607dcf85c3428bcc5658885aaea69b3f7ae14b8b0",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "spreadsheet",
+ "screen_subtypes": [
+  "spreadsheet",
+  "formula_bar"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Sheets",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r0",
+   "type": "toolbar",
+   "bbox": [
+    0,
+    0,
+    2880,
+    86
+   ],
+   "text": "Quarterly revenue by region — Sheet1",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r1",
+   "type": "spreadsheet",
+   "bbox": [
+    0,
+    106,
+    2880,
+    604
+   ],
+   "text": "fx  =SUM(E2:E7)\nA\nB\nC\nD\nE\nF\n1\nRegion\nQ1\nQ2\nQ3\nQ4\nYoY %\n2\nNorth America\n$751,000\n$578,000\n-10.7%\n3\nEMEA\n$759,000\n$634,000\n$883,000\n$213,000\n−9.1%\n4\nLATAM\n$732,000\n$627,000\n$629,000\n$548,000\n-9.0%\n5\nAPAC\n$259,000\n$571,000\n$209,000\n$305,000\n−7.0%\n6\nIndia\n$240,000\n$881,000\n$396,000\n−1.3%\n7\nJapan\n$448,000\n$190,000\n$495,000\n$295,000\n−0.8%",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Quarterly revenue by region — Sheet1",
+  "fx  =SUM(E2:E7)",
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "1",
+  "Region",
+  "Q1",
+  "Q2",
+  "Q3",
+  "Q4",
+  "YoY %",
+  "2",
+  "North America",
+  "$751,000",
+  "$578,000",
+  "-10.7%",
+  "3",
+  "EMEA",
+  "$759,000",
+  "$634,000",
+  "$883,000",
+  "$213,000",
+  "−9.1%",
+  "4",
+  "LATAM",
+  "$732,000",
+  "$627,000",
+  "$629,000",
+  "$548,000",
+  "-9.0%",
+  "5",
+  "APAC",
+  "$259,000",
+  "$571,000",
+  "$209,000",
+  "$305,000",
+  "−7.0%",
+  "6",
+  "India",
+  "$240,000",
+  "$881,000",
+  "$396,000",
+  "−1.3%",
+  "7",
+  "Japan",
+  "$448,000",
+  "$190,000",
+  "$495,000",
+  "$295,000",
+  "−0.8%"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "title": "Quarterly revenue by region",
+   "cells": [
+    [
+     "Region",
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "YoY %"
+    ],
+    [
+     "North America",
+     "$751,000",
+     "",
+     "",
+     "$578,000",
+     "-10.7%"
+    ],
+    [
+     "EMEA",
+     "$759,000",
+     "$634,000",
+     "$883,000",
+     "$213,000",
+     "−9.1%"
+    ],
+    [
+     "LATAM",
+     "$732,000",
+     "$627,000",
+     "$629,000",
+     "$548,000",
+     "-9.0%"
+    ],
+    [
+     "APAC",
+     "$259,000",
+     "$571,000",
+     "$209,000",
+     "$305,000",
+     "−7.0%"
+    ],
+    [
+     "India",
+     "$240,000",
+     "$881,000",
+     "$396,000",
+     "",
+     "−1.3%"
+    ],
+    [
+     "Japan",
+     "$448,000",
+     "$190,000",
+     "$495,000",
+     "$295,000",
+     "−0.8%"
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "formula",
+   "type": "exact_reading",
+   "question": "What formula is shown in the formula bar?",
+   "answer": "=SUM(E2:E7)",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "cell",
+   "type": "table",
+   "question": "In the table, what is the value in row 'EMEA' under column 'YoY %'? Answer 'blank' if the cell is empty.",
+   "answer": "−9.1%",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_068",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_068",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_068.png",
+  "width": 2940,
+  "height": 1912,
+  "sha256": "f1b0d73332541bcc0dd36152b7954ea0f1def9ea9e6a9feaf65d3d440d32a807",
+  "viewport": "air13-1470x956@2",
+  "dpr": 2
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "github",
+  "mono_font": "menlo",
+  "code_px": 18,
+  "ui_font": "helvetica",
+  "skin": "splitpane",
+  "application": "CodeTrail",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    88,
+    895,
+    1912
+   ],
+   "text": "2636. Lantern Steps\nMedium\nA path has n stones and lighting stone i costs cost[i]. From any lit stone you may jump 1 or 2 stones forward. You start before stone 0 and must step past the last stone. Return the minimum total lighting cost.\nExample 1:\nInput: cost = [10,15,20]\nOutput: 15\nExample 2:\nInput: cost = [1,100,1,1,1,100,1,1,100,1]\nOutput: 6\nConstraints:\n2 <= cost.length <= 1000\n0 <= cost[i] <= 999",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    895,
+    164,
+    2940,
+    1220
+   ],
+   "text": "int lanternCost(int* cost, int n) {\n    int a = 0, b = 0;\n    for (int i = 2; i <= n; ++i) {\n        int next = b + cost[i - 1] < a + cost[i - 2] ? b + cost[i - 1] : a + cost[i - 2];\n        a = b;\n        b = next;\n    }\n    return b;\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "c"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    895,
+    1220,
+    2940,
+    1912
+   ],
+   "text": "Testcase\nCase 1\nCase 2\ncost =\n[10,15,20]\nExpected Output\n15\nWrong Answer\nOutput\n17",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "CodeTrail",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "C",
+  "Auto",
+  "2636. Lantern Steps",
+  "Medium",
+  "A path has n stones and lighting stone i costs cost[i]. From any lit stone you may jump 1 or 2 stones forward. You start before stone 0 and must step past the last stone. Return the minimum total lighting cost.",
+  "Example 1:",
+  "Input: cost = [10,15,20]",
+  "Output: 15",
+  "Example 2:",
+  "Input: cost = [1,100,1,1,1,100,1,1,100,1]",
+  "Output: 6",
+  "Constraints:",
+  "2 <= cost.length <= 1000",
+  "0 <= cost[i] <= 999",
+  "int lanternCost(int* cost, int n) {",
+  "    int a = 0, b = 0;",
+  "    for (int i = 2; i <= n; ++i) {",
+  "        int next = b + cost[i - 1] < a + cost[i - 2] ? b + cost[i - 1] : a + cost[i - 2];",
+  "        a = b;",
+  "        b = next;",
+  "    }",
+  "    return b;",
+  "}",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "cost =",
+  "[10,15,20]",
+  "Expected Output",
+  "15",
+  "Wrong Answer",
+  "Output",
+  "17"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "c",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "int lanternCost(int* cost, int n) {",
+     "visible_text": "int lanternCost(int* cost, int n) {",
+     "state": "full",
+     "bbox": [
+      1010.4,
+      182,
+      1769.2,
+      224
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    int a = 0, b = 0;",
+     "visible_text": "    int a = 0, b = 0;",
+     "state": "full",
+     "bbox": [
+      1097.1,
+      236,
+      1465.7,
+      278
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    for (int i = 2; i <= n; ++i) {",
+     "visible_text": "    for (int i = 2; i <= n; ++i) {",
+     "state": "full",
+     "bbox": [
+      1097.1,
+      290,
+      1747.6,
+      332
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        int next = b + cost[i - 1] < a + cost[i - 2] ? b + cost[i - 1] : a + cost[i - 2];",
+     "visible_text": "        int next = b + cost[i - 1] < a + cost[i - 2] ? b + cost[i - 1] : a + cost[i - 2];",
+     "state": "full",
+     "bbox": [
+      1183.8,
+      344,
+      2940,
+      386
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        a = b;",
+     "visible_text": "        a = b;",
+     "state": "full",
+     "bbox": [
+      1183.8,
+      398,
+      1313.9,
+      440
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        b = next;",
+     "visible_text": "        b = next;",
+     "state": "full",
+     "bbox": [
+      1183.8,
+      452,
+      1378.9,
+      494
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      1097.1,
+      506,
+      1118.8,
+      548
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "    return b;",
+     "visible_text": "    return b;",
+     "state": "full",
+     "bbox": [
+      1097.1,
+      560,
+      1292.2,
+      602
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      1010.4,
+      614,
+      1032.1,
+      656
+     ]
+    }
+   ],
+   "text": "int lanternCost(int* cost, int n) {\n    int a = 0, b = 0;\n    for (int i = 2; i <= n; ++i) {\n        int next = b + cost[i - 1] < a + cost[i - 2] ? b + cost[i - 1] : a + cost[i - 2];\n        a = b;\n        b = next;\n    }\n    return b;\n}",
+   "strict_text": "int lanternCost(int* cost, int n) {\n    int a = 0, b = 0;\n    for (int i = 2; i <= n; ++i) {\n        int next = b + cost[i - 1] < a + cost[i - 2] ? b + cost[i - 1] : a + cost[i - 2];\n        a = b;\n        b = next;\n    }\n    return b;\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "2636. Lantern Steps",
+  "difficulty": "Medium",
+  "statement": "A path has n stones and lighting stone i costs cost[i]. From any lit stone you may jump 1 or 2 stones forward. You start before stone 0 and must step past the last stone. Return the minimum total lighting cost.",
+  "constraints": [
+   "2 <= cost.length <= 1000",
+   "0 <= cost[i] <= 999"
+  ],
+  "examples": [
+   {
+    "input": "cost = [10,15,20]",
+    "output": "15"
+   },
+   {
+    "input": "cost = [1,100,1,1,1,100,1,1,100,1]",
+    "output": "6"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "cost = [10,15,20]",
+   "expected_output": "15",
+   "actual_output": "17",
+   "status": "wrong_answer",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2"
+  ],
+  "active_tabs": [
+   "Case 1"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "wrong_answer",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": false
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 1 of the code exactly (without the line number).",
+   "answer": "int lanternCost(int* cost, int n) {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 8 of the code exactly (without the line number).",
+   "answer": "return b;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "15",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Wrong Answer",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "actual",
+   "type": "expected_vs_actual",
+   "question": "What actual output did the code produce for the selected case?",
+   "answer": "17",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "C",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

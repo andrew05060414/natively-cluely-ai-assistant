@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; }
+.code .crow { display: flex; white-space: pre; align-items: baseline; min-height: 1.5em; }
+.code .gt-gutter { display: inline-block; min-width: 3.2em; padding-right: 1.2em; text-align: right; flex: none; user-select: none; }
+.code .gt-code { white-space: pre; flex: none; }
+.code .squiggle { text-decoration: underline wavy #f14c4c; text-decoration-skip-ink: none; text-underline-offset: 3px; }
+.code .diag-msg { margin-left: 2.5em; font-style: italic; opacity: .85; color: #f14c4c; white-space: pre; flex: none; }
+.cursor::after { content: ''; display: inline-block; width: 2px; height: 1.1em; background: currentColor; vertical-align: text-bottom; }
+
+body { background:#1e1e1e; color:#d4d4d4; font-family:-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.frac { display:inline-flex; flex-direction:column; vertical-align:middle; text-align:center; margin:0 4px; }
+.frac > span:first-child { border-bottom:1.5px solid currentColor; padding:0 4px; } .eq { font-family:'Times New Roman', Georgia, serif; font-size:20px; margin:14px 0 14px 60px; }
+.mt { font-size:28px; font-weight:700; margin:30px 60px 10px; } .cell { display:inline-flex; width:58px; height:58px; border:2px solid #3794ff; align-items:center; justify-content:center; font-family:Menlo; font-size:20px; margin-right:-2px; }
+.idx { display:inline-block; width:56px; text-align:center; font-family:Menlo; font-size:13px; color:#9a9a9a; }
+table.cx { margin:10px 60px; border-collapse:collapse; font-size:17px; } table.cx td, table.cx th { border:1px solid #3c3c3c; padding:8px 18px; }</style></head><body><div class="gt-region " data-rid="r1" data-rtype="table" data-order="0" style=""><div class="gt mt" data-kind="title" data-field="title" style="">Complexity cheat sheet</div><table class="cx"><tr><th class="gt " data-kind="table_header" data-cell="0,0" style="">Algorithm</th><th class="gt " data-kind="table_header" data-cell="0,1" style="">Time</th><th class="gt " data-kind="table_header" data-cell="0,2" style="">Space</th></tr><tr><td class="gt " data-kind="table_cell" data-cell="1,0" style="">Binary search</td><td class="gt " data-kind="table_cell" data-cell="1,1" style="">O(log n)</td><td class="gt " data-kind="table_cell" data-cell="1,2" style="">O(1)</td></tr><tr><td class="gt " data-kind="table_cell" data-cell="2,0" style="">Quicksort (avg)</td><td class="gt " data-kind="table_cell" data-cell="2,1" style="">O(n log n)</td><td class="gt " data-kind="table_cell" data-cell="2,2" style="">O(log n)</td></tr><tr><td class="gt " data-kind="table_cell" data-cell="3,0" style="">Floyd–Warshall</td><td class="gt " data-kind="table_cell" data-cell="3,1" style="">O(V^3)</td><td class="gt " data-kind="table_cell" data-cell="3,2" style="">O(V^2)</td></tr><tr><td class="gt " data-kind="table_cell" data-cell="4,0" style="">Union-Find (α)</td><td class="gt " data-kind="table_cell" data-cell="4,1" style="">O(α(n))</td><td class="gt " data-kind="table_cell" data-cell="4,2" style="">O(n)</td></tr><tr><td class="gt " data-kind="table_cell" data-cell="5,0" style="">Counting sort</td><td class="gt " data-kind="table_cell" data-cell="5,1" style="">O(n + k)</td><td class="gt " data-kind="table_cell" data-cell="5,2" style="">O(k)</td></tr></table></div></body></html>

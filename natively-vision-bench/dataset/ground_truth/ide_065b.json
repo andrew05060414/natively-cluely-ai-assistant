@@ -1,0 +1,428 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_065b",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_ide_065",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_065b.png",
+  "width": 2560,
+  "height": 1440,
+  "sha256": "4e0676540d8112364244ea4e0edcf79942ae4f4c1baa1911b13633938e3c22bf",
+  "viewport": "1440p",
+  "dpr": 1
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": "dracula",
+  "mono_font": "ptmono",
+  "code_px": 13,
+  "ui_font": null,
+  "skin": null,
+  "application": "Visual Studio Code",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    48,
+    0,
+    483,
+    1440
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    483,
+    58,
+    2560,
+    1100
+   ],
+   "text": "-- weekly active accounts by plan\nSELECT\n    a.plan,\n    COUNT(DISTINCT e.account_id) AS active_accounts,\n    ROUND(AVG(e.duration_ms) / 1000.0, 2) AS avg_seconds\nFROM events e\nJOIN accounts a ON a.id = e.account_id\nWHERE e.created_at >= NOW() - INTERVAL '7 days'\n  AND e.kind <>= 'heartbeat'\n  AND a.status IN ('active', 'trialing')\nGROUP BY a.plan\nHAVING COUNT(*) > 10\nORDER BY active_accounts DESC\nexpected ';' after expression\nLIMIT 20;",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "sql"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    483,
+    1100,
+    2560,
+    1416
+   ],
+   "text": "PROBLEMS\nreport.sql:13  expected ';' after expression",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    483,
+    0,
+    2560,
+    36
+   ],
+   "text": "report.sql\npackage.json\ndeploy.sh",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    483,
+    1416,
+    2560,
+    1440
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nSQL",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "db › queries › report.sql",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "-- weekly active accounts by plan",
+  "SELECT",
+  "    a.plan,",
+  "    COUNT(DISTINCT e.account_id) AS active_accounts,",
+  "    ROUND(AVG(e.duration_ms) / 1000.0, 2) AS avg_seconds",
+  "FROM events e",
+  "JOIN accounts a ON a.id = e.account_id",
+  "WHERE e.created_at >= NOW() - INTERVAL '7 days'",
+  "  AND e.kind <>= 'heartbeat'",
+  "  AND a.status IN ('active', 'trialing')",
+  "GROUP BY a.plan",
+  "HAVING COUNT(*) > 10",
+  "ORDER BY active_accounts DESC",
+  "expected ';' after expression",
+  "LIMIT 20;",
+  "PROBLEMS",
+  "report.sql:13  expected ';' after expression",
+  "report.sql",
+  "package.json",
+  "deploy.sh",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "SQL"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "sql",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "-- weekly active accounts by plan",
+     "visible_text": "-- weekly active accounts by plan",
+     "state": "full",
+     "bbox": [
+      524.6,
+      60,
+      782,
+      75
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "SELECT",
+     "visible_text": "SELECT",
+     "state": "full",
+     "bbox": [
+      524.6,
+      79.5,
+      571.4,
+      94.5
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    a.plan,",
+     "visible_text": "    a.plan,",
+     "state": "full",
+     "bbox": [
+      555.8,
+      99,
+      610.4,
+      114
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    COUNT(DISTINCT e.account_id) AS active_accounts,",
+     "visible_text": "    COUNT(DISTINCT e.account_id) AS active_accounts,",
+     "state": "full",
+     "bbox": [
+      555.8,
+      118.5,
+      930.3,
+      133.5
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    ROUND(AVG(e.duration_ms) / 1000.0, 2) AS avg_seconds",
+     "visible_text": "    ROUND(AVG(e.duration_ms) / 1000.0, 2) AS avg_seconds",
+     "state": "full",
+     "bbox": [
+      555.8,
+      138,
+      961.6,
+      153
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "FROM events e",
+     "visible_text": "FROM events e",
+     "state": "full",
+     "bbox": [
+      524.6,
+      157.5,
+      626,
+      172.5
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "JOIN accounts a ON a.id = e.account_id",
+     "visible_text": "JOIN accounts a ON a.id = e.account_id",
+     "state": "full",
+     "bbox": [
+      524.6,
+      177,
+      821.1,
+      192
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "WHERE e.created_at >= NOW() - INTERVAL '7 days'",
+     "visible_text": "WHERE e.created_at >= NOW() - INTERVAL '7 days'",
+     "state": "full",
+     "bbox": [
+      524.6,
+      196.5,
+      891.3,
+      211.5
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "  AND e.kind <>= 'heartbeat'",
+     "visible_text": "  AND e.kind <>= 'heartbeat'",
+     "state": "full",
+     "bbox": [
+      540.2,
+      216,
+      743.1,
+      231
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "  AND a.status IN ('active', 'trialing')",
+     "visible_text": "  AND a.status IN ('active', 'trialing')",
+     "state": "full",
+     "bbox": [
+      540.2,
+      235.5,
+      836.7,
+      250.5
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "GROUP BY a.plan",
+     "visible_text": "GROUP BY a.plan",
+     "state": "full",
+     "bbox": [
+      524.6,
+      255,
+      641.6,
+      270
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "HAVING COUNT(*) > 10",
+     "visible_text": "HAVING COUNT(*) > 10",
+     "state": "full",
+     "bbox": [
+      524.6,
+      274.5,
+      680.7,
+      289.5
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "ORDER BY active_accounts DESC",
+     "visible_text": "ORDER BY active_accounts DESC",
+     "state": "full",
+     "bbox": [
+      524.6,
+      294,
+      750.8,
+      309
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "LIMIT 20;",
+     "visible_text": "LIMIT 20;",
+     "state": "full",
+     "bbox": [
+      524.6,
+      313.5,
+      594.8,
+      328.5
+     ]
+    }
+   ],
+   "text": "-- weekly active accounts by plan\nSELECT\n    a.plan,\n    COUNT(DISTINCT e.account_id) AS active_accounts,\n    ROUND(AVG(e.duration_ms) / 1000.0, 2) AS avg_seconds\nFROM events e\nJOIN accounts a ON a.id = e.account_id\nWHERE e.created_at >= NOW() - INTERVAL '7 days'\n  AND e.kind <>= 'heartbeat'\n  AND a.status IN ('active', 'trialing')\nGROUP BY a.plan\nHAVING COUNT(*) > 10\nORDER BY active_accounts DESC\nLIMIT 20;",
+   "strict_text": "-- weekly active accounts by plan\nSELECT\n    a.plan,\n    COUNT(DISTINCT e.account_id) AS active_accounts,\n    ROUND(AVG(e.duration_ms) / 1000.0, 2) AS avg_seconds\nFROM events e\nJOIN accounts a ON a.id = e.account_id\nWHERE e.created_at >= NOW() - INTERVAL '7 days'\n  AND e.kind <>= 'heartbeat'\n  AND a.status IN ('active', 'trialing')\nGROUP BY a.plan\nHAVING COUNT(*) > 10\nORDER BY active_accounts DESC\nLIMIT 20;",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "report.sql",
+   "package.json",
+   "deploy.sh"
+  ],
+  "active_tabs": [
+   "report.sql"
+  ],
+  "buttons": [],
+  "errors": [
+   "expected ';' after expression"
+  ],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [
+   {
+    "line": 13,
+    "message": "expected ';' after expression",
+    "file": "report.sql"
+   }
+  ],
+  "file_path": "db/queries/report.sql",
+  "start_line": 1
+ },
+ "mutation": {
+  "kind": "operator",
+  "line": 9,
+  "from": ">",
+  "to": ">=",
+  "offset": 278
+ },
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 12 of the code exactly (without the line number).",
+   "answer": "HAVING COUNT(*) > 10",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 10 of the code exactly (without the line number).",
+   "answer": "AND a.status IN ('active', 'trialing')",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "report.sql",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diag",
+   "type": "diagnosis",
+   "question": "What diagnostic message is shown, and on which line? Answer as 'line N: message'.",
+   "answer": "line 13: expected ';' after expression",
+   "answer_type": "diag",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

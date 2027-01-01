@@ -1,0 +1,356 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_024b",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_024",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_024b.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "766f9a04bd42a6f5fccd0463508523cb6a16a86e334daa2224e402d92d3647a7",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "solarized",
+  "mono_font": "monaco",
+  "code_px": 15,
+  "ui_font": null,
+  "skin": null,
+  "application": "Visual Studio Code",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    96,
+    0,
+    530,
+    1600
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    530,
+    116,
+    2560,
+    1200
+   ],
+   "text": "      PYTHONHASHSEED: \"1\"\nexpected ';' after expression\n      COVERAGE_MIN: 87.5\n    run: |\n      pip install -r requirements.txt\n      pytest -q --maxfail=1\n  - name: deploy\n    when: branch == \"main\"\n    needs: [lint, test]\n    retries: 3",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "yaml"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    530,
+    1200,
+    2560,
+    1552
+   ],
+   "text": "PROBLEMS\npipeline.yaml:9  expected ';' after expression",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    530,
+    0,
+    2560,
+    72
+   ],
+   "text": "pseudocode.txt\npipeline.yaml\nmain.go",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    530,
+    1552,
+    2560,
+    1600
+   ],
+   "text": "main\nLn 12, Col 9\nUTF-8\nYAML",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "config › pipeline.yaml",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "      PYTHONHASHSEED: \"1\"",
+  "expected ';' after expression",
+  "      COVERAGE_MIN: 87.5",
+  "    run: |",
+  "      pip install -r requirements.txt",
+  "      pytest -q --maxfail=1",
+  "  - name: deploy",
+  "    when: branch == \"main\"",
+  "    needs: [lint, test]",
+  "    retries: 3",
+  "PROBLEMS",
+  "pipeline.yaml:9  expected ';' after expression",
+  "pseudocode.txt",
+  "pipeline.yaml",
+  "main.go",
+  "main",
+  "Ln 12, Col 9",
+  "UTF-8",
+  "YAML"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "yaml",
+   "lines": [
+    {
+     "ln": 9,
+     "text": "      PYTHONHASHSEED: \"1\"",
+     "visible_text": "      PYTHONHASHSEED: \"1\"",
+     "state": "full",
+     "bbox": [
+      734,
+      118,
+      1076.2,
+      156
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "      COVERAGE_MIN: 87.5",
+     "visible_text": "      COVERAGE_MIN: 87.5",
+     "state": "full",
+     "bbox": [
+      734,
+      163,
+      1058.1,
+      201
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "    run: |",
+     "visible_text": "    run: |",
+     "state": "full",
+     "bbox": [
+      698,
+      208,
+      806.1,
+      246
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "      pip install -r requirements.txt",
+     "visible_text": "      pip install -r requirements.txt",
+     "state": "full",
+     "bbox": [
+      734,
+      253,
+      1292.1,
+      291
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "      pytest -q --maxfail=1",
+     "visible_text": "      pytest -q --maxfail=1",
+     "state": "full",
+     "bbox": [
+      734,
+      298,
+      1112.1,
+      336
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "  - name: deploy",
+     "visible_text": "  - name: deploy",
+     "state": "full",
+     "bbox": [
+      662,
+      343,
+      914.2,
+      381
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "    when: branch == \"main\"",
+     "visible_text": "    when: branch == \"main\"",
+     "state": "full",
+     "bbox": [
+      698,
+      388,
+      1094.1,
+      426
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "    needs: [lint, test]",
+     "visible_text": "    needs: [lint, test]",
+     "state": "full",
+     "bbox": [
+      698,
+      433,
+      1040.3,
+      471
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "    retries: 3",
+     "visible_text": "    retries: 3",
+     "state": "full",
+     "bbox": [
+      698,
+      478,
+      878.1,
+      516
+     ]
+    }
+   ],
+   "text": "      PYTHONHASHSEED: \"1\"\n      COVERAGE_MIN: 87.5\n    run: |\n      pip install -r requirements.txt\n      pytest -q --maxfail=1\n  - name: deploy\n    when: branch == \"main\"\n    needs: [lint, test]\n    retries: 3",
+   "strict_text": "      PYTHONHASHSEED: \"1\"\n      COVERAGE_MIN: 87.5\n    run: |\n      pip install -r requirements.txt\n      pytest -q --maxfail=1\n  - name: deploy\n    when: branch == \"main\"\n    needs: [lint, test]\n    retries: 3",
+   "visible_line_numbers": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "pseudocode.txt",
+   "pipeline.yaml",
+   "main.go"
+  ],
+  "active_tabs": [
+   "pipeline.yaml"
+  ],
+  "buttons": [],
+  "errors": [
+   "expected ';' after expression"
+  ],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [
+   {
+    "line": 9,
+    "message": "expected ';' after expression",
+    "file": "pipeline.yaml"
+   }
+  ],
+  "file_path": "config/pipeline.yaml",
+  "start_line": 9
+ },
+ "mutation": {
+  "kind": "digit",
+  "line": 9,
+  "from": "0",
+  "to": "1",
+  "offset": 23
+ },
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 13 of the code exactly (without the line number).",
+   "answer": "pytest -q --maxfail=1",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 14 of the code exactly (without the line number).",
+   "answer": "- name: deploy",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "pipeline.yaml",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diag",
+   "type": "diagnosis",
+   "question": "What diagnostic message is shown, and on which line? Answer as 'line N: message'.",
+   "answer": "line 9: expected ';' after expression",
+   "answer_type": "diag",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "syst_050",
+ "scenario": "system_design",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_syst_050",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "syst_050.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "eba0e7c92ae7ece3876cee1efb5212594c6d654354e4eee893fe070ac62d52a4",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "diagram",
+ "screen_subtypes": [
+  "flowchart"
+ ],
+ "render": {
+  "theme": "sepia",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Diagram editor",
+  "hand_drawn": false
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "diagram",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "text": "yes\nn\nyes\nno\nRequest\nSuccess?\nattempt < 5?\nWait 2^attempt s\nReturn result\nRaise error",
+   "reading_order": 0,
+   "clipped": true,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "yes",
+  "n",
+  "yes",
+  "no",
+  "Request",
+  "Success?",
+  "attempt < 5?",
+  "Wait 2^attempt s",
+  "Return result",
+  "Raise error"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [
+  {
+   "kind": "flow",
+   "nodes": [
+    {
+     "label": "Request",
+     "shape": "box"
+    },
+    {
+     "label": "Success?",
+     "shape": "diamond"
+    },
+    {
+     "label": "attempt < 5?",
+     "shape": "diamond"
+    },
+    {
+     "label": "Wait 2^attempt s",
+     "shape": "box"
+    },
+    {
+     "label": "Return result",
+     "shape": "box"
+    },
+    {
+     "label": "Raise error",
+     "shape": "box"
+    }
+   ],
+   "edges": [
+    {
+     "from": "Request",
+     "to": "Success?",
+     "label": null
+    },
+    {
+     "from": "Success?",
+     "to": "Return result",
+     "label": "yes"
+    },
+    {
+     "from": "Success?",
+     "to": "attempt < 5?",
+     "label": "no"
+    },
+    {
+     "from": "attempt < 5?",
+     "to": "Wait 2^attempt s",
+     "label": "yes"
+    },
+    {
+     "from": "Wait 2^attempt s",
+     "to": "Request",
+     "label": null
+    },
+    {
+     "from": "attempt < 5?",
+     "to": "Raise error",
+     "label": "no"
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "edge_dir",
+   "type": "graph_relationship",
+   "question": "In the diagram, is there an arrow pointing from 'Request' to 'Wait 2^attempt s'? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_dir2",
+   "type": "graph_relationship",
+   "question": "Is there an arrow pointing from 'Success?' to 'attempt < 5?'? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "out_edges",
+   "type": "graph_relationship",
+   "question": "List every node that 'Success?' has an outgoing arrow to.",
+   "answer": "Return result, attempt < 5?",
+   "answer_type": "set",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_label",
+   "type": "graph_relationship",
+   "question": "What is the label on the arrow from 'Success?' to 'Return result'?",
+   "answer": "yes",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

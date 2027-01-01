@@ -1,0 +1,112 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_034",
+ "scenario": "terminal",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_term_034",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_034.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "995bd8ef54eab8ae8b1909e1f01230ffe9c730dc5e61ff27237b6030c7fcf1ce",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": null,
+  "mono_font": "ptmono",
+  "code_px": 15,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    1,
+    31,
+    1279,
+    719
+   ],
+   "text": "2026-11-17T04:20:38.953Z INFO  [auth] user_id=96219 login ok ip=10.0.237.192\n➜  ring git:(main) ✗ make\n[ 50%] Building C object CMakeFiles/lexer.dir/src/parser/lexer.c.o\n/src/parser/lexer.c:24:13: error: use of undeclared identifier 'TOK_STR'\n   24 |     t.kind = TOK_STR;\n      |              ^\n/src/parser/lexer.c:31:30: warning: comparison of integers of different signs: 'int' and 'size_t' [-Wsign-compare]\n   31 |     for (int i = 0; i < strlen(t.start); i++) {\n      |                     ~ ^ ~~~~~~~~~~~~~~~\n1 warning and 1 error generated.\nmake[2]: *** [CMakeFiles/lexer.dir/build.make:76: lexer.o] Error 1\n➜  ring git:(main) ✗ ",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 142×40",
+  "2026-11-17T04:20:38.953Z INFO  [auth] user_id=96219 login ok ip=10.0.237.192",
+  "➜  ring git:(main) ✗ make",
+  "[ 50%] Building C object CMakeFiles/lexer.dir/src/parser/lexer.c.o",
+  "/src/parser/lexer.c:24:13: error: use of undeclared identifier 'TOK_STR'",
+  "   24 |     t.kind = TOK_STR;",
+  "      |              ^",
+  "/src/parser/lexer.c:31:30: warning: comparison of integers of different signs: 'int' and 'size_t' [-Wsign-compare]",
+  "   31 |     for (int i = 0; i < strlen(t.start); i++) {",
+  "      |                     ~ ^ ~~~~~~~~~~~~~~~",
+  "1 warning and 1 error generated.",
+  "make[2]: *** [CMakeFiles/lexer.dir/build.make:76: lexer.o] Error 1",
+  "➜  ring git:(main) ✗ "
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "cmake"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_cmake",
+   "type": "diagnosis",
+   "question": "What error does the compiler report and on which line?",
+   "answer": "use of undeclared identifier 'TOK_STR' on line 24",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "use",
+    "of",
+    "undeclared",
+    "identifier",
+    "'TOK_STR'",
+    "on",
+    "line",
+    "24"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

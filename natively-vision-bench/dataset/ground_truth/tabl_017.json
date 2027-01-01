@@ -1,0 +1,221 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "tabl_017",
+ "scenario": "tables",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_tabl_017",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "tabl_017.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "f0a920639ef3fdea723c37a6e55bdf0172851a1acfc682fc74e08c32f0c1df3e",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "spreadsheet",
+ "screen_subtypes": [
+  "spreadsheet",
+  "formula_bar"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Sheets",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r0",
+   "type": "toolbar",
+   "bbox": [
+    0,
+    0,
+    1920,
+    43
+   ],
+   "text": "Sprint burndown — Sheet1",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r1",
+   "type": "spreadsheet",
+   "bbox": [
+    0,
+    53,
+    1920,
+    318
+   ],
+   "text": "fx  =SUM(C2:C7)\nA\nB\nC\nD\nE\nF\n1\nDay\nPlanned\nRemaining\nAdded\nDone\nNote\n2\nDay 1\n80\n76\n6\n3\n3\nDay 2\n72\n69\n2\n2\nblocked on review\n4\nDay 3\n64\n64\n6\n5\nblocked on review\n5\nDay 4\n56\n55\n2\n6\n6\nDay 5\n48\n61\n5\n3\n7\nDay 6\n40\n41\n3\n4",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Sprint burndown — Sheet1",
+  "fx  =SUM(C2:C7)",
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "1",
+  "Day",
+  "Planned",
+  "Remaining",
+  "Added",
+  "Done",
+  "Note",
+  "2",
+  "Day 1",
+  "80",
+  "76",
+  "6",
+  "3",
+  "3",
+  "Day 2",
+  "72",
+  "69",
+  "2",
+  "2",
+  "blocked on review",
+  "4",
+  "Day 3",
+  "64",
+  "64",
+  "6",
+  "5",
+  "blocked on review",
+  "5",
+  "Day 4",
+  "56",
+  "55",
+  "2",
+  "6",
+  "6",
+  "Day 5",
+  "48",
+  "61",
+  "5",
+  "3",
+  "7",
+  "Day 6",
+  "40",
+  "41",
+  "3",
+  "4"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "title": "Sprint burndown",
+   "cells": [
+    [
+     "Day",
+     "Planned",
+     "Remaining",
+     "Added",
+     "Done",
+     "Note"
+    ],
+    [
+     "Day 1",
+     "80",
+     "76",
+     "6",
+     "3",
+     ""
+    ],
+    [
+     "Day 2",
+     "72",
+     "69",
+     "2",
+     "2",
+     "blocked on review"
+    ],
+    [
+     "Day 3",
+     "64",
+     "64",
+     "6",
+     "5",
+     "blocked on review"
+    ],
+    [
+     "Day 4",
+     "56",
+     "55",
+     "2",
+     "6",
+     ""
+    ],
+    [
+     "Day 5",
+     "48",
+     "61",
+     "5",
+     "3",
+     ""
+    ],
+    [
+     "Day 6",
+     "40",
+     "41",
+     "3",
+     "4",
+     ""
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "formula",
+   "type": "exact_reading",
+   "question": "What formula is shown in the formula bar?",
+   "answer": "=SUM(C2:C7)",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "cell",
+   "type": "table",
+   "question": "In the table, what is the value in row 'Day 6' under column 'Added'? Answer 'blank' if the cell is empty.",
+   "answer": "3",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

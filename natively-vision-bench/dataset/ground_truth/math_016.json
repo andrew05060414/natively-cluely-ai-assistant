@@ -1,0 +1,174 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_016",
+ "scenario": "math",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_math_016",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_016.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "e333dcb4692f86f693be0d2436fc95a2d8779c2d8d677e8db0af690860e84dff",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "table",
+ "screen_subtypes": [
+  "complexity"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "table",
+   "bbox": [
+    0,
+    60,
+    2880,
+    596
+   ],
+   "text": "Complexity cheat sheet\nAlgorithm\nTime\nSpace\nQuicksort (avg)\nO(n log n)\nO(log n)\nMerge sort\nO(n log n)\nO(n)\nCounting sort\nO(n + k)\nO(k)\nBinary search\nO(log n)\nO(1)\nFloyd–Warshall\nO(V^3)\nO(V^2)",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Complexity cheat sheet",
+  "Algorithm",
+  "Time",
+  "Space",
+  "Quicksort (avg)",
+  "O(n log n)",
+  "O(log n)",
+  "Merge sort",
+  "O(n log n)",
+  "O(n)",
+  "Counting sort",
+  "O(n + k)",
+  "O(k)",
+  "Binary search",
+  "O(log n)",
+  "O(1)",
+  "Floyd–Warshall",
+  "O(V^3)",
+  "O(V^2)"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "cells": [
+    [
+     "Algorithm",
+     "Time",
+     "Space"
+    ],
+    [
+     "Quicksort (avg)",
+     "O(n log n)",
+     "O(log n)"
+    ],
+    [
+     "Merge sort",
+     "O(n log n)",
+     "O(n)"
+    ],
+    [
+     "Counting sort",
+     "O(n + k)",
+     "O(k)"
+    ],
+    [
+     "Binary search",
+     "O(log n)",
+     "O(1)"
+    ],
+    [
+     "Floyd–Warshall",
+     "O(V^3)",
+     "O(V^2)"
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {
+  "math_extra": {
+   "table": [
+    [
+     "Algorithm",
+     "Time",
+     "Space"
+    ],
+    [
+     "Quicksort (avg)",
+     "O(n log n)",
+     "O(log n)"
+    ],
+    [
+     "Merge sort",
+     "O(n log n)",
+     "O(n)"
+    ],
+    [
+     "Counting sort",
+     "O(n + k)",
+     "O(k)"
+    ],
+    [
+     "Binary search",
+     "O(log n)",
+     "O(1)"
+    ],
+    [
+     "Floyd–Warshall",
+     "O(V^3)",
+     "O(V^2)"
+    ]
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "cx",
+   "type": "table",
+   "question": "What time complexity is listed for Binary search?",
+   "answer": "O(log n)",
+   "answer_type": "math",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

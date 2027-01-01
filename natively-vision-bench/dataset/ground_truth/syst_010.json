@@ -1,0 +1,196 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "syst_010",
+ "scenario": "system_design",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_syst_010",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "syst_010.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "644e630a234a2443159c4fb86faf071e447ef1abce50f7268837745bd17501ea",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "diagram",
+ "screen_subtypes": [
+  "system_design"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Diagram editor",
+  "hand_drawn": false
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "diagram",
+   "bbox": [
+    0,
+    0,
+    2880,
+    1800
+   ],
+   "text": "wss\nheartbeat\nsend\npublish\nsubscribe\nppen\nWeb Client\nLoad Balancer\nWS Gateway\nPresence\nMessage Service\nKafka\nCassandra\nPush Notifier",
+   "reading_order": 0,
+   "clipped": true,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "wss",
+  "heartbeat",
+  "send",
+  "publish",
+  "subscribe",
+  "ppen",
+  "Web Client",
+  "Load Balancer",
+  "WS Gateway",
+  "Presence",
+  "Message Service",
+  "Kafka",
+  "Cassandra",
+  "Push Notifier"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [
+  {
+   "kind": "system",
+   "nodes": [
+    {
+     "label": "Web Client",
+     "shape": "box"
+    },
+    {
+     "label": "Load Balancer",
+     "shape": "box"
+    },
+    {
+     "label": "WS Gateway",
+     "shape": "box"
+    },
+    {
+     "label": "Presence",
+     "shape": "box"
+    },
+    {
+     "label": "Message Service",
+     "shape": "box"
+    },
+    {
+     "label": "Kafka",
+     "shape": "box"
+    },
+    {
+     "label": "Cassandra",
+     "shape": "box"
+    },
+    {
+     "label": "Push Notifier",
+     "shape": "box"
+    }
+   ],
+   "edges": [
+    {
+     "from": "Web Client",
+     "to": "Load Balancer",
+     "label": "wss"
+    },
+    {
+     "from": "Load Balancer",
+     "to": "WS Gateway",
+     "label": null
+    },
+    {
+     "from": "WS Gateway",
+     "to": "Presence",
+     "label": "heartbeat"
+    },
+    {
+     "from": "WS Gateway",
+     "to": "Message Service",
+     "label": "send"
+    },
+    {
+     "from": "Message Service",
+     "to": "Kafka",
+     "label": "publish"
+    },
+    {
+     "from": "Kafka",
+     "to": "Push Notifier",
+     "label": "subscribe"
+    },
+    {
+     "from": "Message Service",
+     "to": "Cassandra",
+     "label": "append"
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "edge_dir",
+   "type": "graph_relationship",
+   "question": "In the diagram, is there an arrow pointing from 'WS Gateway' to 'Load Balancer'? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_dir2",
+   "type": "graph_relationship",
+   "question": "Is there an arrow pointing from 'WS Gateway' to 'Presence'? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "out_edges",
+   "type": "graph_relationship",
+   "question": "List every node that 'Web Client' has an outgoing arrow to.",
+   "answer": "Load Balancer",
+   "answer_type": "set",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_label",
+   "type": "graph_relationship",
+   "question": "What is the label on the arrow from 'WS Gateway' to 'Message Service'?",
+   "answer": "send",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

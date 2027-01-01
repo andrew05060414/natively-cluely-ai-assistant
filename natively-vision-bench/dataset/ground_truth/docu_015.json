@@ -1,0 +1,109 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "docu_015",
+ "scenario": "documents",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_docu_015",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "docu_015.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "225936426cee8f45517c32b3b328a58d7e2e8f02859ea0f054157850357b7a2d",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "document",
+ "screen_subtypes": [
+  "multicolumn"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Docs",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "document_body",
+   "bbox": [
+    70,
+    120,
+    1850,
+    1050
+   ],
+   "text": "1. Read replicas\nRead replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.\nBackpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out.\n2. Two-phase commit\nTwo-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes. Its weakness is blocking: if the coordinator fails after prepare, participants must wait while holding locks.\nConsistent hashing assigns each key to the first node clockwise on a ring of hash values. When a node joins, only the keys between it and its predecessor move, which keeps rebalancing cheap compared with modulo hashing.",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Notes on distributed systems",
+  "Updated 2 Nov 2026 · 11 min read",
+  "1. Read replicas",
+  "Read replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.",
+  "Backpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out.",
+  "2. Two-phase commit",
+  "Two-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes. Its weakness is blocking: if the coordinator fails after prepare, participants must wait while holding locks.",
+  "Consistent hashing assigns each key to the first node clockwise on a ring of hash values. When a node joins, only the keys between it and its predecessor move, which keeps rebalancing cheap compared with modulo hashing."
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "document": {
+   "title": "Notes on distributed systems",
+   "paragraphs": [
+    "Read replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.",
+    "Backpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out.",
+    "Two-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes. Its weakness is blocking: if the coordinator fails after prepare, participants must wait while holding locks.",
+    "Consistent hashing assigns each key to the first node clockwise on a ring of hash values. When a node joins, only the keys between it and its predecessor move, which keeps rebalancing cheap compared with modulo hashing."
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "doc_title",
+   "type": "field",
+   "question": "What is the document title?",
+   "answer": "Notes on distributed systems",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "first_sentence",
+   "type": "exact_reading",
+   "question": "Quote the first sentence of paragraph 2 of the body text.",
+   "answer": "Backpressure lets a slow consumer signal an upstream producer to reduce its rate.",
+   "answer_type": "prose",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

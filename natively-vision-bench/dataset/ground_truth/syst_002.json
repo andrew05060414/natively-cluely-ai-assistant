@@ -1,0 +1,207 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "syst_002",
+ "scenario": "system_design",
+ "split": "dev",
+ "sets": [
+  "smoke",
+  "screening"
+ ],
+ "group": "g_syst_002",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "syst_002.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "b7172254816964a2c4d243ec289cb7d934e9d52f8e4c02999d55eb9fdb981dfd",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "diagram",
+ "screen_subtypes": [
+  "flowchart"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Diagram editor",
+  "hand_drawn": false
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "diagram",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "text": "no\nyes\nyes\nno\nStart\nEnter credentials\nValid?\nShow error\nMFA enabled?\nSend code\nOpen dashboard\nEnd",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "no",
+  "yes",
+  "yes",
+  "no",
+  "Start",
+  "Enter credentials",
+  "Valid?",
+  "Show error",
+  "MFA enabled?",
+  "Send code",
+  "Open dashboard",
+  "End"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [
+  {
+   "kind": "flow",
+   "nodes": [
+    {
+     "label": "Start",
+     "shape": "box"
+    },
+    {
+     "label": "Enter credentials",
+     "shape": "box"
+    },
+    {
+     "label": "Valid?",
+     "shape": "diamond"
+    },
+    {
+     "label": "Show error",
+     "shape": "box"
+    },
+    {
+     "label": "MFA enabled?",
+     "shape": "diamond"
+    },
+    {
+     "label": "Send code",
+     "shape": "box"
+    },
+    {
+     "label": "Open dashboard",
+     "shape": "box"
+    },
+    {
+     "label": "End",
+     "shape": "box"
+    }
+   ],
+   "edges": [
+    {
+     "from": "Start",
+     "to": "Enter credentials",
+     "label": null
+    },
+    {
+     "from": "Enter credentials",
+     "to": "Valid?",
+     "label": null
+    },
+    {
+     "from": "Valid?",
+     "to": "Show error",
+     "label": "no"
+    },
+    {
+     "from": "Show error",
+     "to": "Enter credentials",
+     "label": null
+    },
+    {
+     "from": "Valid?",
+     "to": "MFA enabled?",
+     "label": "yes"
+    },
+    {
+     "from": "MFA enabled?",
+     "to": "Send code",
+     "label": "yes"
+    },
+    {
+     "from": "MFA enabled?",
+     "to": "Open dashboard",
+     "label": "no"
+    },
+    {
+     "from": "Send code",
+     "to": "Open dashboard",
+     "label": null
+    },
+    {
+     "from": "Open dashboard",
+     "to": "End",
+     "label": null
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "edge_dir",
+   "type": "graph_relationship",
+   "question": "In the diagram, is there an arrow pointing from 'MFA enabled?' to 'Valid?'? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_dir2",
+   "type": "graph_relationship",
+   "question": "Is there an arrow pointing from 'Enter credentials' to 'Valid?'? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "out_edges",
+   "type": "graph_relationship",
+   "question": "List every node that 'Valid?' has an outgoing arrow to.",
+   "answer": "MFA enabled?, Show error",
+   "answer_type": "set",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_label",
+   "type": "graph_relationship",
+   "question": "What is the label on the arrow from 'Valid?' to 'MFA enabled?'?",
+   "answer": "yes",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

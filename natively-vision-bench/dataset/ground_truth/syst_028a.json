@@ -1,0 +1,202 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "syst_028a",
+ "scenario": "system_design",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_syst_028",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "syst_028a.png",
+  "width": 1080,
+  "height": 1920,
+  "sha256": "987c39ee33166bcbc5637f6118cb925b22ca52d10e63aa89ef9b6582944545e2",
+  "viewport": "tall-portrait",
+  "dpr": 1
+ },
+ "screen_type": "diagram",
+ "screen_subtypes": [
+  "system_design"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Diagram editor",
+  "hand_drawn": false
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "diagram",
+   "bbox": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "text": "next URL\nTM\nnew links\nke\nrit\nquery\nfan-out\nCrawler\nURL Frontier\nFetcher\nParser\nIndexer\nShards\nQuery Router\nUser",
+   "reading_order": 0,
+   "clipped": true,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "next URL",
+  "TM",
+  "new links",
+  "ke",
+  "rit",
+  "query",
+  "fan-out",
+  "Crawler",
+  "URL Frontier",
+  "Fetcher",
+  "Parser",
+  "Indexer",
+  "Shards",
+  "Query Router",
+  "User"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [
+  {
+   "kind": "system",
+   "nodes": [
+    {
+     "label": "Crawler",
+     "shape": "box"
+    },
+    {
+     "label": "URL Frontier",
+     "shape": "box"
+    },
+    {
+     "label": "Fetcher",
+     "shape": "box"
+    },
+    {
+     "label": "Parser",
+     "shape": "box"
+    },
+    {
+     "label": "Indexer",
+     "shape": "box"
+    },
+    {
+     "label": "Shards",
+     "shape": "box"
+    },
+    {
+     "label": "Query Router",
+     "shape": "box"
+    },
+    {
+     "label": "User",
+     "shape": "box"
+    }
+   ],
+   "edges": [
+    {
+     "from": "URL Frontier",
+     "to": "Crawler",
+     "label": "next URL"
+    },
+    {
+     "from": "Crawler",
+     "to": "Fetcher",
+     "label": null
+    },
+    {
+     "from": "Fetcher",
+     "to": "Parser",
+     "label": "HTML"
+    },
+    {
+     "from": "Parser",
+     "to": "URL Frontier",
+     "label": "new links"
+    },
+    {
+     "from": "Parser",
+     "to": "Indexer",
+     "label": "tokens"
+    },
+    {
+     "from": "Indexer",
+     "to": "Shards",
+     "label": "write"
+    },
+    {
+     "from": "User",
+     "to": "Query Router",
+     "label": "query"
+    },
+    {
+     "from": "Query Router",
+     "to": "Shards",
+     "label": "fan-out"
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": "reverse_edge",
+ "questions": [
+  {
+   "qid": "edge_dir",
+   "type": "graph_relationship",
+   "question": "In the diagram, is there an arrow pointing from 'Fetcher' to 'Crawler'? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_dir2",
+   "type": "graph_relationship",
+   "question": "Is there an arrow pointing from 'Crawler' to 'Fetcher'? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "out_edges",
+   "type": "graph_relationship",
+   "question": "List every node that 'Fetcher' has an outgoing arrow to.",
+   "answer": "Parser",
+   "answer_type": "set",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_label",
+   "type": "graph_relationship",
+   "question": "What is the label on the arrow from 'Parser' to 'Indexer'?",
+   "answer": "tokens",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_030",
+ "scenario": "math",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_math_030",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_030.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "d36e4a187434b7f12c7e32cab351f1c35755d4a82c5ab7a2133bb8c4271af7cb",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "math",
+ "screen_subtypes": [
+  "equations"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "equations",
+   "bbox": [
+    0,
+    30,
+    1280,
+    331
+   ],
+   "text": "Lecture 7: analysis\n(1)  a2 + b2 = c2\n(2)  T(n) = 2T(n/2) + O(n)\n(3)  x = −b ± √(b2 − 4ac)2a\n(4)  f′(x) = limh→0 f(x+h) − f(x)h\n(5)  O(n log n) < O(n2) < O(2n)",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Lecture 7: analysis",
+  "(1)  a2 + b2 = c2",
+  "(2)  T(n) = 2T(n/2) + O(n)",
+  "(3)  x = −b ± √(b2 − 4ac)2a",
+  "(4)  f′(x) = limh→0 f(x+h) − f(x)h",
+  "(5)  O(n log n) < O(n2) < O(2n)"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [
+  {
+   "index": 1,
+   "linear": "a^2 + b^2 = c^2"
+  },
+  {
+   "index": 2,
+   "linear": "T(n) = 2T(n/2) + O(n)"
+  },
+  {
+   "index": 3,
+   "linear": "x = (-b ± sqrt(b^2 - 4ac)) / (2a)"
+  },
+  {
+   "index": 4,
+   "linear": "f'(x) = lim_{h→0} (f(x+h) - f(x)) / h"
+  },
+  {
+   "index": 5,
+   "linear": "O(n log n) < O(n^2) < O(2^n)"
+  }
+ ],
+ "extra": {
+  "math_extra": {}
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "eq",
+   "type": "exact_reading",
+   "question": "Write equation (2) in plain text.",
+   "answer": "T(n) = 2T(n/2) + O(n)",
+   "answer_type": "math",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

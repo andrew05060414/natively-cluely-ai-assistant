@@ -1,0 +1,131 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_033",
+ "scenario": "math",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_math_033",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_033.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "de71249b446e34566efa7035c5dd73446d7028eb66f56d19a93bbdfae5201880",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "math",
+ "screen_subtypes": [
+  "plot"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "chart",
+   "bbox": null,
+   "text": "36\n1\n40\n2\n82\n3\n95\n4\n69\n5\n24\n6\n2\n7\n92\n8\nepoch\naccuracy (%)",
+   "reading_order": 0,
+   "clipped": true,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "36",
+  "1",
+  "40",
+  "2",
+  "82",
+  "3",
+  "95",
+  "4",
+  "69",
+  "5",
+  "24",
+  "6",
+  "2",
+  "7",
+  "92",
+  "8",
+  "epoch",
+  "accuracy (%)"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "math_extra": {
+   "series": {
+    "x": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "y": [
+     36,
+     40,
+     82,
+     95,
+     69,
+     24,
+     27,
+     92
+    ],
+    "x_label": "epoch",
+    "y_label": "accuracy (%)"
+   }
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "plot",
+   "type": "chart",
+   "question": "What accuracy value is labelled at epoch 5?",
+   "answer": "69",
+   "answer_type": "number",
+   "dropped_reason": null
+  },
+  {
+   "qid": "plotmax",
+   "type": "chart",
+   "question": "At which epoch is the labelled accuracy highest?",
+   "answer": "4",
+   "answer_type": "number",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_064",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_064",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_064.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "dd67feac4f74db0d00dd5be6facc886bf50709a639f3e05a665aa5526fe397f3",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal",
+  "stack_trace"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": "menlo",
+  "code_px": 14,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    1,
+    31,
+    1279,
+    719
+   ],
+   "text": "PS C:\\src\\ledger> cargo run\nthread 'main' panicked at src/main.rs:12:22:\nattempt to subtract with overflow\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\nerror: process didn't exit successfully: `target/debug/ring` (exit status: 101)\nPS C:\\src\\ledger> ",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Windows PowerShell",
+  "PS C:\\src\\ledger> cargo run",
+  "thread 'main' panicked at src/main.rs:12:22:",
+  "attempt to subtract with overflow",
+  "note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+  "error: process didn't exit successfully: `target/debug/ring` (exit status: 101)",
+  "PS C:\\src\\ledger> "
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "rust_panic"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_rust_panic",
+   "type": "diagnosis",
+   "question": "At which source location did the thread panic (file:line:col)?",
+   "answer": "src/main.rs:12:22",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "src/main.rs:12:22"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

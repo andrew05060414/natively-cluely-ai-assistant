@@ -1,0 +1,102 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_017",
+ "scenario": "math",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_math_017",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_017.png",
+  "width": 2940,
+  "height": 1912,
+  "sha256": "9a95710a460d60c6dde3083c8d36ae452dc4898ea82d547d9cdb989c2f8ee94f",
+  "viewport": "air13-1470x956@2",
+  "dpr": 2
+ },
+ "screen_type": "math",
+ "screen_subtypes": [
+  "equations"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "equations",
+   "bbox": [
+    0,
+    60,
+    2940,
+    456
+   ],
+   "text": "Lecture 7: analysis\n(1)  λmax ≥ 0.75 · Δ\n(2)  C(n, k) = n!k! (n−k)!\n(3)  P(A|B) = P(B|A) P(A)P(B)",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Lecture 7: analysis",
+  "(1)  λmax ≥ 0.75 · Δ",
+  "(2)  C(n, k) = n!k! (n−k)!",
+  "(3)  P(A|B) = P(B|A) P(A)P(B)"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [
+  {
+   "index": 1,
+   "linear": "λ_max ≥ 0.75 · Δ"
+  },
+  {
+   "index": 2,
+   "linear": "C(n, k) = n! / (k! (n-k)!)"
+  },
+  {
+   "index": 3,
+   "linear": "P(A|B) = P(B|A) P(A) / P(B)"
+  }
+ ],
+ "extra": {
+  "math_extra": {}
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "eq",
+   "type": "exact_reading",
+   "question": "Write equation (3) in plain text.",
+   "answer": "P(A|B) = P(B|A) P(A) / P(B)",
+   "answer_type": "math",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

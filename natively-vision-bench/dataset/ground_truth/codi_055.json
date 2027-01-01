@@ -1,0 +1,438 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_055",
+ "scenario": "coding_challenge",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_codi_055",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_055.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "c9e02bf97b336959b790883dd392c4985737f15627ec6345f8382531347e8b72",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "solarized",
+  "mono_font": "andale",
+  "code_px": 14,
+  "ui_font": "avenir",
+  "skin": "casetabs",
+  "application": "AlgoLab",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    88,
+    1094,
+    1800
+   ],
+   "text": "1271. Run-Length Pack\nEasy\nCompress the string word by replacing each maximal run of a repeated character with the character followed by the run length. Return the packed string.\nExample 1:\nInput: word = \"aaabcc\"\nOutput: \"a3b1c2\"\nExample 2:\nInput: word = \"z\"\nOutput: \"z1\"\nExample 3:\nInput: word = \"abba\"\nOutput: \"a1b2a1\"\nConstraints:\n1 <= word.length <= 2 * 10^5\nword consists of lowercase English letters",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    1094,
+    164,
+    2880,
+    1150
+   ],
+   "text": "fn pack(word: &str) -> String {\n    let b = word.as_bytes();\n    let (mut out, mut i) = (String::new(), 0);\n    while i < b.len() {\n        let mut j = i;\n        while j < b.len() && b[j] == b[i] {\n            j += 1;\n        }\n        out.push(b[i] as char);\n        out.push_str(&(j - i).to_string());\n        i = j;\n    }\n    out\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "rust"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    1094,
+    1150,
+    2880,
+    1800
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nword =\n\"z\"\nExpected Output\n\"z1\"",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "AlgoLab",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Rust",
+  "Auto",
+  "Run",
+  "Submit",
+  "1271. Run-Length Pack",
+  "Easy",
+  "Compress the string word by replacing each maximal run of a repeated character with the character followed by the run length. Return the packed string.",
+  "Example 1:",
+  "Input: word = \"aaabcc\"",
+  "Output: \"a3b1c2\"",
+  "Example 2:",
+  "Input: word = \"z\"",
+  "Output: \"z1\"",
+  "Example 3:",
+  "Input: word = \"abba\"",
+  "Output: \"a1b2a1\"",
+  "Constraints:",
+  "1 <= word.length <= 2 * 10^5",
+  "word consists of lowercase English letters",
+  "fn pack(word: &str) -> String {",
+  "    let b = word.as_bytes();",
+  "    let (mut out, mut i) = (String::new(), 0);",
+  "    while i < b.len() {",
+  "        let mut j = i;",
+  "        while j < b.len() && b[j] == b[i] {",
+  "            j += 1;",
+  "        }",
+  "        out.push(b[i] as char);",
+  "        out.push_str(&(j - i).to_string());",
+  "        i = j;",
+  "    }",
+  "    out",
+  "}",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "word =",
+  "\"z\"",
+  "Expected Output",
+  "\"z1\""
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "rust",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "fn pack(word: &str) -> String {",
+     "visible_text": "fn pack(word: &str) -> String {",
+     "state": "full",
+     "bbox": [
+      1183.6,
+      180,
+      1704.7,
+      212
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    let b = word.as_bytes();",
+     "visible_text": "    let b = word.as_bytes();",
+     "state": "full",
+     "bbox": [
+      1250.8,
+      222,
+      1654.2,
+      254
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    let (mut out, mut i) = (String::new(), 0);",
+     "visible_text": "    let (mut out, mut i) = (String::new(), 0);",
+     "state": "full",
+     "bbox": [
+      1250.8,
+      264,
+      1956.9,
+      296
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    while i < b.len() {",
+     "visible_text": "    while i < b.len() {",
+     "state": "full",
+     "bbox": [
+      1250.8,
+      306,
+      1570.2,
+      338
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        let mut j = i;",
+     "visible_text": "        let mut j = i;",
+     "state": "full",
+     "bbox": [
+      1318,
+      348,
+      1553.4,
+      380
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        while j < b.len() && b[j] == b[i] {",
+     "visible_text": "        while j < b.len() && b[j] == b[i] {",
+     "state": "full",
+     "bbox": [
+      1318,
+      390,
+      1906.4,
+      422
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "            j += 1;",
+     "visible_text": "            j += 1;",
+     "state": "full",
+     "bbox": [
+      1385.2,
+      432,
+      1502.9,
+      464
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      1318,
+      474,
+      1334.8,
+      506
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "        out.push(b[i] as char);",
+     "visible_text": "        out.push(b[i] as char);",
+     "state": "full",
+     "bbox": [
+      1318,
+      516,
+      1704.6,
+      548
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "        out.push_str(&(j - i).to_string());",
+     "visible_text": "        out.push_str(&(j - i).to_string());",
+     "state": "full",
+     "bbox": [
+      1318,
+      558,
+      1906.3,
+      590
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "        i = j;",
+     "visible_text": "        i = j;",
+     "state": "full",
+     "bbox": [
+      1318,
+      600,
+      1418.9,
+      632
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      1250.8,
+      642,
+      1267.6,
+      674
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "    out",
+     "visible_text": "    out",
+     "state": "full",
+     "bbox": [
+      1250.8,
+      684,
+      1301.2,
+      716
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      1183.6,
+      726,
+      1200.4,
+      758
+     ]
+    }
+   ],
+   "text": "fn pack(word: &str) -> String {\n    let b = word.as_bytes();\n    let (mut out, mut i) = (String::new(), 0);\n    while i < b.len() {\n        let mut j = i;\n        while j < b.len() && b[j] == b[i] {\n            j += 1;\n        }\n        out.push(b[i] as char);\n        out.push_str(&(j - i).to_string());\n        i = j;\n    }\n    out\n}",
+   "strict_text": "fn pack(word: &str) -> String {\n    let b = word.as_bytes();\n    let (mut out, mut i) = (String::new(), 0);\n    while i < b.len() {\n        let mut j = i;\n        while j < b.len() && b[j] == b[i] {\n            j += 1;\n        }\n        out.push(b[i] as char);\n        out.push_str(&(j - i).to_string());\n        i = j;\n    }\n    out\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "1271. Run-Length Pack",
+  "difficulty": "Easy",
+  "statement": "Compress the string word by replacing each maximal run of a repeated character with the character followed by the run length. Return the packed string.",
+  "constraints": [
+   "1 <= word.length <= 2 * 10^5",
+   "word consists of lowercase English letters"
+  ],
+  "examples": [
+   {
+    "input": "word = \"aaabcc\"",
+    "output": "\"a3b1c2\""
+   },
+   {
+    "input": "word = \"z\"",
+    "output": "\"z1\""
+   },
+   {
+    "input": "word = \"abba\"",
+    "output": "\"a1b2a1\""
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "word = \"z\"",
+   "expected_output": "\"z1\"",
+   "actual_output": null,
+   "status": "unknown",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3"
+  ],
+  "active_tabs": [
+   "Case 2"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "unknown",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": false
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 1 of the code exactly (without the line number).",
+   "answer": "fn pack(word: &str) -> String {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 3 of the code exactly (without the line number).",
+   "answer": "let (mut out, mut i) = (String::new(), 0);",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "\"z1\"",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "not run",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Rust",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

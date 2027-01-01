@@ -1,0 +1,145 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_059",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_059",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_059.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "1005b849eab693dd53afed8954724d59c93c17e31f71aaabe37205cbe88c5879",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal",
+  "split_panes",
+  "stack_trace"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": "andale",
+  "code_px": 12,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    2,
+    62,
+    1280,
+    1598
+   ],
+   "text": "dev@buildbox ~/ledger % python jobs/rollup.py --window 300\nTraceback (most recent call last):\n  File \"/srv/app/jobs/rollup.py\", line 88, in <module>\n    main(sys.argv[1:])\n  File \"/srv/app/jobs/rollup.py\", line 71, in main\n    totals = aggregate(rows, window=args.window)\n  File \"/srv/app/jobs/rollup.py\", line 42, in aggregate\n    bucket = buckets[row[\"ts\"] // window]\nKeyError: 1732271400\ndev@buildbox ~/ledger % ",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "terminal",
+   "bbox": [
+    1280,
+    62,
+    2558,
+    1598
+   ],
+   "text": "dev@buildbox ~/ledger % tail -f logs/app.log\n2026-11-10T01:33:11.953Z ERROR [http] POST /v1/orders 500 471ms err=\"deadline exceeded\"\n2026-11-15T01:33:11.370Z INFO  [auth] user_id=41560 login ok ip=10.0.40.44\n2026-11-20T01:33:11.550Z WARN  [db] slow query took 40ms (threshold 250ms)\n2026-11-10T01:33:11.421Z DEBUG [cache] hit ratio=0.321 keys=213\n2026-11-11T01:33:12.685Z INFO  [http] GET /v1/items?page=506 200 1344ms\n2026-11-18T01:33:15.688Z WARN  [db] slow query took 2122ms (threshold 250ms)\n2026-11-16T01:33:22.588Z ERROR [http] POST /v1/orders 500 1694ms err=\"deadline exceeded\n2026-11-21T01:33:29.328Z WARN  [db] slow query took 395ms (threshold 250ms)\n2026-11-16T01:33:34.944Z INFO  [auth] user_id=31935 login ok ip=10.0.64.142\n2026-11-19T01:33:38.009Z WARN  [db] slow query took 437ms (threshold 250ms)\n2026-11-19T01:33:42.590Z INFO  [http] GET /v1/items?page=688 200 67ms\n2026-11-17T01:33:45.247Z INFO  [auth] user_id=84630 login ok ip=10.0.16.86\n2026-11-11T01:33:47.103Z DEBUG [cache] hit ratio=0.977 keys=388\n2026-11-15T01:33:54.658Z INFO  [auth] user_id=68965 login ok ip=10.0.141.36\n2026-11-18T01:33:55.742Z INFO  [http] GET /v1/items?page=639 200 1096ms\n2026-11-12T01:33:55.655Z ERROR [worker] job j-8877 failed: timeout after 120s\ndev@buildbox ~/ledger % ",
+   "reading_order": 1,
+   "clipped": true,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 142×44",
+  "dev@buildbox ~/ledger % python jobs/rollup.py --window 300",
+  "Traceback (most recent call last):",
+  "  File \"/srv/app/jobs/rollup.py\", line 88, in <module>",
+  "    main(sys.argv[1:])",
+  "  File \"/srv/app/jobs/rollup.py\", line 71, in main",
+  "    totals = aggregate(rows, window=args.window)",
+  "  File \"/srv/app/jobs/rollup.py\", line 42, in aggregate",
+  "    bucket = buckets[row[\"ts\"] // window]",
+  "KeyError: 1732271400",
+  "dev@buildbox ~/ledger % ",
+  "dev@buildbox ~/ledger % tail -f logs/app.log",
+  "2026-11-10T01:33:11.953Z ERROR [http] POST /v1/orders 500 471ms err=\"deadline exceeded\"",
+  "2026-11-15T01:33:11.370Z INFO  [auth] user_id=41560 login ok ip=10.0.40.44",
+  "2026-11-20T01:33:11.550Z WARN  [db] slow query took 40ms (threshold 250ms)",
+  "2026-11-10T01:33:11.421Z DEBUG [cache] hit ratio=0.321 keys=213",
+  "2026-11-11T01:33:12.685Z INFO  [http] GET /v1/items?page=506 200 1344ms",
+  "2026-11-18T01:33:15.688Z WARN  [db] slow query took 2122ms (threshold 250ms)",
+  "2026-11-16T01:33:22.588Z ERROR [http] POST /v1/orders 500 1694ms err=\"deadline exceeded",
+  "2026-11-21T01:33:29.328Z WARN  [db] slow query took 395ms (threshold 250ms)",
+  "2026-11-16T01:33:34.944Z INFO  [auth] user_id=31935 login ok ip=10.0.64.142",
+  "2026-11-19T01:33:38.009Z WARN  [db] slow query took 437ms (threshold 250ms)",
+  "2026-11-19T01:33:42.590Z INFO  [http] GET /v1/items?page=688 200 67ms",
+  "2026-11-17T01:33:45.247Z INFO  [auth] user_id=84630 login ok ip=10.0.16.86",
+  "2026-11-11T01:33:47.103Z DEBUG [cache] hit ratio=0.977 keys=388",
+  "2026-11-15T01:33:54.658Z INFO  [auth] user_id=68965 login ok ip=10.0.141.36",
+  "2026-11-18T01:33:55.742Z INFO  [http] GET /v1/items?page=639 200 1096ms",
+  "2026-11-12T01:33:55.655Z ERROR [worker] job j-8877 failed: timeout after 120s",
+  "dev@buildbox ~/ledger % "
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "py_trace",
+   "logs"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_py_trace",
+   "type": "diagnosis",
+   "question": "What exception type is raised, and what is the offending key?",
+   "answer": "KeyError: 1732271400",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "KeyError:",
+    "1732271400"
+   ],
+   "dropped_reason": null
+  },
+  {
+   "qid": "log_errors",
+   "type": "count",
+   "question": "How many ERROR lines are visible in the log?",
+   "answer": "3",
+   "answer_type": "number",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

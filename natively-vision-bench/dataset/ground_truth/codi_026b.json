@@ -1,0 +1,413 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_026b",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_026",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_026b.png",
+  "width": 2560,
+  "height": 1080,
+  "sha256": "fa9d2f9bf324585efbcf70ffff0b5f216c56c1d48e997c770c399476dd5170c6",
+  "viewport": "ultrawide",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "dracula",
+  "mono_font": "andale",
+  "code_px": 11,
+  "ui_font": "system",
+  "skin": "threecol",
+  "application": "SignalCode",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    768,
+    1080
+   ],
+   "text": "1039. Balance Point Index\nEasy\nReturn the smallest index p such that the sum of elements strictly left of p equals the sum of elements strictly right of p. If no such index exists, return -1.\nExample 1:\nInput: weights = [1,7,3,6,5,6]\nOutput: 3\nExample 2:\nInput: weights = [1,2,3]\nOutput: -1\nExample 3:\nInput: weights = [2,1,-1]\nOutput: 0\nConstraints:\n1 <= weights.length <= 10^4\n-1000 <= weights[i] <= 1000",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    768,
+    82,
+    1946,
+    1080
+   ],
+   "text": "int balancePoint(const int *w, int n) {\n    int total = 0, left = 0;\n    for (int i = 0; i < n; i+-) total += w[i];\n    for (int i = 0; i < n; i++) {\n        if (left == total - left - w[i]) {\n            return i;\n        }\n        left += w[i];\n    }\n    return -1;\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "c"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    1946,
+    44,
+    2560,
+    1080
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\nweights =\n[1,2,3]\nExpected Output\n-1\nWrong Answer\nOutput\n0",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "SignalCode",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "C",
+  "Auto",
+  "1039. Balance Point Index",
+  "Easy",
+  "Return the smallest index p such that the sum of elements strictly left of p equals the sum of elements strictly right of p. If no such index exists, return -1.",
+  "Example 1:",
+  "Input: weights = [1,7,3,6,5,6]",
+  "Output: 3",
+  "Example 2:",
+  "Input: weights = [1,2,3]",
+  "Output: -1",
+  "Example 3:",
+  "Input: weights = [2,1,-1]",
+  "Output: 0",
+  "Constraints:",
+  "1 <= weights.length <= 10^4",
+  "-1000 <= weights[i] <= 1000",
+  "int balancePoint(const int *w, int n) {",
+  "    int total = 0, left = 0;",
+  "    for (int i = 0; i < n; i+-) total += w[i];",
+  "    for (int i = 0; i < n; i++) {",
+  "        if (left == total - left - w[i]) {",
+  "            return i;",
+  "        }",
+  "        left += w[i];",
+  "    }",
+  "    return -1;",
+  "}",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "weights =",
+  "[1,2,3]",
+  "Expected Output",
+  "-1",
+  "Wrong Answer",
+  "Output",
+  "0"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "c",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "int balancePoint(const int *w, int n) {",
+     "visible_text": "int balancePoint(const int *w, int n) {",
+     "state": "full",
+     "bbox": [
+      803.2,
+      90,
+      1060.8,
+      102
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    int total = 0, left = 0;",
+     "visible_text": "    int total = 0, left = 0;",
+     "state": "full",
+     "bbox": [
+      829.6,
+      106.5,
+      988.1,
+      118.5
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    for (int i = 0; i < n; i+-) total += w[i];",
+     "visible_text": "    for (int i = 0; i < n; i+-) total += w[i];",
+     "state": "full",
+     "bbox": [
+      829.6,
+      123,
+      1107,
+      135
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    for (int i = 0; i < n; i++) {",
+     "visible_text": "    for (int i = 0; i < n; i++) {",
+     "state": "full",
+     "bbox": [
+      829.6,
+      139.5,
+      1021.2,
+      151.5
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        if (left == total - left - w[i]) {",
+     "visible_text": "        if (left == total - left - w[i]) {",
+     "state": "full",
+     "bbox": [
+      856,
+      156,
+      1080.6,
+      168
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "            return i;",
+     "visible_text": "            return i;",
+     "state": "full",
+     "bbox": [
+      882.4,
+      172.5,
+      941.8,
+      184.5
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      856,
+      189,
+      862.6,
+      201
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "        left += w[i];",
+     "visible_text": "        left += w[i];",
+     "state": "full",
+     "bbox": [
+      856,
+      205.5,
+      941.9,
+      217.5
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      829.6,
+      222,
+      836.2,
+      234
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "    return -1;",
+     "visible_text": "    return -1;",
+     "state": "full",
+     "bbox": [
+      829.6,
+      238.5,
+      895.6,
+      250.5
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      803.2,
+      255,
+      809.8,
+      267
+     ]
+    }
+   ],
+   "text": "int balancePoint(const int *w, int n) {\n    int total = 0, left = 0;\n    for (int i = 0; i < n; i+-) total += w[i];\n    for (int i = 0; i < n; i++) {\n        if (left == total - left - w[i]) {\n            return i;\n        }\n        left += w[i];\n    }\n    return -1;\n}",
+   "strict_text": "int balancePoint(const int *w, int n) {\n    int total = 0, left = 0;\n    for (int i = 0; i < n; i+-) total += w[i];\n    for (int i = 0; i < n; i++) {\n        if (left == total - left - w[i]) {\n            return i;\n        }\n        left += w[i];\n    }\n    return -1;\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "1039. Balance Point Index",
+  "difficulty": "Easy",
+  "statement": "Return the smallest index p such that the sum of elements strictly left of p equals the sum of elements strictly right of p. If no such index exists, return -1.",
+  "constraints": [
+   "1 <= weights.length <= 10^4",
+   "-1000 <= weights[i] <= 1000"
+  ],
+  "examples": [
+   {
+    "input": "weights = [1,7,3,6,5,6]",
+    "output": "3"
+   },
+   {
+    "input": "weights = [1,2,3]",
+    "output": "-1"
+   },
+   {
+    "input": "weights = [2,1,-1]",
+    "output": "0"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "weights = [1,2,3]",
+   "expected_output": "-1",
+   "actual_output": "0",
+   "status": "wrong_answer",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4"
+  ],
+  "active_tabs": [
+   "Case 2"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "wrong_answer",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": {
+  "kind": "operator",
+  "line": 3,
+  "from": "+",
+  "to": "-",
+  "offset": 98
+ },
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 4 of the code exactly (without the line number).",
+   "answer": "for (int i = 0; i < n; i++) {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 6 of the code exactly (without the line number).",
+   "answer": "return i;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "-1",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Wrong Answer",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "actual",
+   "type": "expected_vs_actual",
+   "question": "What actual output did the code produce for the selected case?",
+   "answer": "0",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "C",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

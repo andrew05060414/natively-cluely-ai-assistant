@@ -1,0 +1,159 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "tabl_023",
+ "scenario": "tables",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_tabl_023",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "tabl_023.png",
+  "width": 2560,
+  "height": 1440,
+  "sha256": "1d3f57ede72bd935331ea665fdbb67f07b0505f7ed3c72944c2c51de6791eda5",
+  "viewport": "1440p",
+  "dpr": 1
+ },
+ "screen_type": "table",
+ "screen_subtypes": [
+  "table"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Analytics",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "table",
+   "bbox": [
+    0,
+    34,
+    2560,
+    231
+   ],
+   "text": "Experiment results\nVariant\nUsers\nConv. %\nLift\np-value\nDecision\ncontrol\n23,130\n7.08\n—\nbaseline\nvariant A\n30,479\n2.27\n+3.9%\n0.209\nhold\nvariant B\n27,522\n7.81\n+9.3%\n0.119\nkill\nvariant C\n49,342\n7.79\n+8.2%\n0.072\nhold",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Experiment results",
+  "Variant",
+  "Users",
+  "Conv. %",
+  "Lift",
+  "p-value",
+  "Decision",
+  "control",
+  "23,130",
+  "7.08",
+  "—",
+  "baseline",
+  "variant A",
+  "30,479",
+  "2.27",
+  "+3.9%",
+  "0.209",
+  "hold",
+  "variant B",
+  "27,522",
+  "7.81",
+  "+9.3%",
+  "0.119",
+  "kill",
+  "variant C",
+  "49,342",
+  "7.79",
+  "+8.2%",
+  "0.072",
+  "hold"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "title": "Experiment results",
+   "cells": [
+    [
+     "Variant",
+     "Users",
+     "Conv. %",
+     "Lift",
+     "p-value",
+     "Decision"
+    ],
+    [
+     "control",
+     "23,130",
+     "7.08",
+     "—",
+     "",
+     "baseline"
+    ],
+    [
+     "variant A",
+     "30,479",
+     "2.27",
+     "+3.9%",
+     "0.209",
+     "hold"
+    ],
+    [
+     "variant B",
+     "27,522",
+     "7.81",
+     "+9.3%",
+     "0.119",
+     "kill"
+    ],
+    [
+     "variant C",
+     "49,342",
+     "7.79",
+     "+8.2%",
+     "0.072",
+     "hold"
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "cell",
+   "type": "table",
+   "question": "In the table, what is the value in row 'control' under column 'Lift'? Answer 'blank' if the cell is empty.",
+   "answer": "—",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

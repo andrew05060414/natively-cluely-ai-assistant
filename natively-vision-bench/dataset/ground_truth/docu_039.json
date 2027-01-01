@@ -1,0 +1,109 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "docu_039",
+ "scenario": "documents",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_docu_039",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "docu_039.png",
+  "width": 2940,
+  "height": 1912,
+  "sha256": "3186720cd6e5c9bbca69d6019a8a046f7c2d509f71207b5f198bd84a8236429a",
+  "viewport": "air13-1470x956@2",
+  "dpr": 2
+ },
+ "screen_type": "document",
+ "screen_subtypes": [
+  "multicolumn"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Docs",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "document_body",
+   "bbox": [
+    140,
+    246,
+    2800,
+    1858
+   ],
+   "text": "1. Read replicas\nRead replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.\nIdempotency keys let clients retry a request safely. The server stores the first response for each key and returns it again for duplicates instead of repeating the side effect.\n2. Consistent hashing\nConsistent hashing assigns each key to the first node clockwise on a ring of hash values. When a node joins, only the keys between it and its predecessor move, which keeps rebalancing cheap compared with modulo hashing.",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Notes on distributed systems",
+  "Updated 5 Nov 2026 · 8 min read",
+  "1. Read replicas",
+  "Read replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.",
+  "Idempotency keys let clients retry a request safely. The server stores the first response for each key and returns it again for duplicates instead of repeating the side effect.",
+  "2. Consistent hashing",
+  "Consistent hashing assigns each key to the first node clockwise on a ring of hash values. When a node joins, only the keys between it and its predecessor move, which keeps rebalancing cheap compared with modulo hashing."
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "document": {
+   "title": "Notes on distributed systems",
+   "paragraphs": [
+    "Read replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.",
+    "Idempotency keys let clients retry a request safely. The server stores the first response for each key and returns it again for duplicates instead of repeating the side effect.",
+    "Consistent hashing assigns each key to the first node clockwise on a ring of hash values. When a node joins, only the keys between it and its predecessor move, which keeps rebalancing cheap compared with modulo hashing."
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "doc_title",
+   "type": "field",
+   "question": "What is the document title?",
+   "answer": "Notes on distributed systems",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "first_sentence",
+   "type": "exact_reading",
+   "question": "Quote the first sentence of paragraph 2 of the body text.",
+   "answer": "Idempotency keys let clients retry a request safely.",
+   "answer_type": "prose",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

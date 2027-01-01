@@ -1,0 +1,99 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_002",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_002",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_002.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "531edba6a16799ebf2094007bef7bb2d91b25dd2023ad3261b55b48334ede3ee",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal",
+  "stack_trace"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": "menlo",
+  "code_px": 11,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    1,
+    31,
+    1279,
+    719
+   ],
+   "text": "2026-11-11T00:44:43.471Z INFO  [auth] user_id=46029 login ok ip=10.0.238.250\n➜  ring git:(main) ✗ node src/index.js\nTypeError: Cannot read properties of undefined (reading 'map')\n    at renderRows (/app/src/table.js:23:18)\n    at Object.<anonymous> (/app/src/index.js:9:1)\n    at Module._compile (node:internal/modules/cjs/loader:1554:14)\nNode.js v22.11.0",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 142×40",
+  "2026-11-11T00:44:43.471Z INFO  [auth] user_id=46029 login ok ip=10.0.238.250",
+  "➜  ring git:(main) ✗ node src/index.js",
+  "TypeError: Cannot read properties of undefined (reading 'map')",
+  "    at renderRows (/app/src/table.js:23:18)",
+  "    at Object.<anonymous> (/app/src/index.js:9:1)",
+  "    at Module._compile (node:internal/modules/cjs/loader:1554:14)",
+  "Node.js v22.11.0"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "node_trace"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_node_trace",
+   "type": "diagnosis",
+   "question": "Which file and line:column is the top stack frame?",
+   "answer": "/app/src/table.js:23:18",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "/app/src/table.js:23:18"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

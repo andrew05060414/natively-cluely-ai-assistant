@@ -1,0 +1,110 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_021",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_021",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_021.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "f87c5b4401c1ae00afd93d7882260ba366cfafd0b581f7832413ebc0b02992d3",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": "monaco",
+  "code_px": 15,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    2,
+    62,
+    2878,
+    1798
+   ],
+   "text": "➜  ring git:(main) ✗ tail -f logs/app.log\n2026-11-19T22:16:21.577Z INFO  [http] GET /v1/items?page=608 200 2197ms\n2026-11-17T22:16:25.042Z ERROR [http] POST /v1/orders 500 1155ms err=\"deadline exceeded\"\n2026-11-18T22:16:25.197Z ERROR [http] POST /v1/orders 500 1485ms err=\"deadline exceeded\"\n2026-11-14T22:16:32.777Z WARN  [db] slow query took 813ms (threshold 250ms)\n2026-11-16T22:16:32.753Z WARN  [db] slow query took 1616ms (threshold 250ms)\n2026-11-20T22:16:38.121Z INFO  [http] GET /v1/items?page=393 200 678ms\n2026-11-14T22:16:42.680Z ERROR [worker] job j-8834 failed: timeout after 30s\n2026-11-15T22:16:49.363Z INFO  [http] GET /v1/items?page=120 200 1534ms\n2026-11-16T22:16:55.653Z ERROR [http] POST /v1/orders 500 1325ms err=\"deadline exceeded\"\n2026-11-21T22:16:55.945Z INFO  [http] GET /v1/items?page=697 200 1028ms\n2026-11-15T22:16:57.428Z DEBUG [cache] hit ratio=0.396 keys=598\n2026-11-10T22:17:04.249Z DEBUG [cache] hit ratio=0.155 keys=746\n2026-11-21T22:17:05.318Z WARN  [db] slow query took 65ms (threshold 250ms)\n2026-11-10T22:17:08.362Z ERROR [http] POST /v1/orders 500 329ms err=\"deadline exceeded\"\n2026-11-11T22:17:10.328Z INFO  [http] GET /v1/items?page=220 200 287ms\n2026-11-13T22:17:10.517Z WARN  [db] slow query took 43ms (threshold 250ms)\n2026-11-10T22:17:14.406Z ERROR [http] POST /v1/orders 500 257ms err=\"deadline exceeded\"\n2026-11-11T22:17:16.488Z INFO  [auth] user_id=40319 login ok ip=10.0.17.254\n2026-11-14T22:17:22.791Z INFO  [http] GET /v1/items?page=265 200 923ms\n2026-11-18T22:17:23.813Z INFO  [auth] user_id=73835 login ok ip=10.0.113.192\n➜  ring git:(main) ✗ ",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 160×50",
+  "➜  ring git:(main) ✗ tail -f logs/app.log",
+  "2026-11-19T22:16:21.577Z INFO  [http] GET /v1/items?page=608 200 2197ms",
+  "2026-11-17T22:16:25.042Z ERROR [http] POST /v1/orders 500 1155ms err=\"deadline exceeded\"",
+  "2026-11-18T22:16:25.197Z ERROR [http] POST /v1/orders 500 1485ms err=\"deadline exceeded\"",
+  "2026-11-14T22:16:32.777Z WARN  [db] slow query took 813ms (threshold 250ms)",
+  "2026-11-16T22:16:32.753Z WARN  [db] slow query took 1616ms (threshold 250ms)",
+  "2026-11-20T22:16:38.121Z INFO  [http] GET /v1/items?page=393 200 678ms",
+  "2026-11-14T22:16:42.680Z ERROR [worker] job j-8834 failed: timeout after 30s",
+  "2026-11-15T22:16:49.363Z INFO  [http] GET /v1/items?page=120 200 1534ms",
+  "2026-11-16T22:16:55.653Z ERROR [http] POST /v1/orders 500 1325ms err=\"deadline exceeded\"",
+  "2026-11-21T22:16:55.945Z INFO  [http] GET /v1/items?page=697 200 1028ms",
+  "2026-11-15T22:16:57.428Z DEBUG [cache] hit ratio=0.396 keys=598",
+  "2026-11-10T22:17:04.249Z DEBUG [cache] hit ratio=0.155 keys=746",
+  "2026-11-21T22:17:05.318Z WARN  [db] slow query took 65ms (threshold 250ms)",
+  "2026-11-10T22:17:08.362Z ERROR [http] POST /v1/orders 500 329ms err=\"deadline exceeded\"",
+  "2026-11-11T22:17:10.328Z INFO  [http] GET /v1/items?page=220 200 287ms",
+  "2026-11-13T22:17:10.517Z WARN  [db] slow query took 43ms (threshold 250ms)",
+  "2026-11-10T22:17:14.406Z ERROR [http] POST /v1/orders 500 257ms err=\"deadline exceeded\"",
+  "2026-11-11T22:17:16.488Z INFO  [auth] user_id=40319 login ok ip=10.0.17.254",
+  "2026-11-14T22:17:22.791Z INFO  [http] GET /v1/items?page=265 200 923ms",
+  "2026-11-18T22:17:23.813Z INFO  [auth] user_id=73835 login ok ip=10.0.113.192",
+  "➜  ring git:(main) ✗ "
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "logs"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "log_errors",
+   "type": "count",
+   "question": "How many ERROR lines are visible in the log?",
+   "answer": "6",
+   "answer_type": "number",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

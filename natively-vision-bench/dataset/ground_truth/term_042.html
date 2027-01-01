@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; }
+.code .crow { display: flex; white-space: pre; align-items: baseline; min-height: 1.5em; }
+.code .gt-gutter { display: inline-block; min-width: 3.2em; padding-right: 1.2em; text-align: right; flex: none; user-select: none; }
+.code .gt-code { white-space: pre; flex: none; }
+.code .squiggle { text-decoration: underline wavy #f14c4c; text-decoration-skip-ink: none; text-underline-offset: 3px; }
+.code .diag-msg { margin-left: 2.5em; font-style: italic; opacity: .85; color: #f14c4c; white-space: pre; flex: none; }
+.cursor::after { content: ''; display: inline-block; width: 2px; height: 1.1em; background: currentColor; vertical-align: text-bottom; }
+
+body { background:#0d1117; color:#e6edf3; font-family:-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+
+.win { position:absolute; inset:24px; border-radius:10px; overflow:hidden; background:#0d1117; box-shadow:0 10px 40px rgba(0,0,0,.4); border:1px solid #30363d; }
+.bar { height:30px; background:#21262d; display:flex; align-items:center; justify-content:center; font-size:13px; color:#8b949e; }
+.panes { display:flex; height:calc(100% - 30px); }
+.tp { flex:1; padding:10px 12px; font-family:Monaco, monospace; font-size:13px; line-height:1.45; overflow:hidden; white-space:pre; border-right:1px solid #30363d; }
+.tp .gt { white-space:pre; }
+.err { color:#ff7b72; } .ok { color:#3fb950; } .wrn { color:#e3b341; }
+</style></head><body><div style="position:absolute;inset:0;background:linear-gradient(135deg,#3a4a6b,#6b4a5a)"></div><div class="win"><div class="bar"><span class="gt " data-kind="ui_label" style="">Windows PowerShell</span></div><div class="panes"><div class="gt-region tp" data-rid="r1" data-rtype="terminal" data-order="0" style=""><div class="gt term-line " data-kind="terminal">PS C:\src\ledger&gt; npx jest src/__tests__/session.test.ts</div><div class="gt term-line err" data-kind="terminal"> FAIL  src/__tests__/session.test.ts</div><div class="gt term-line " data-kind="terminal">  ● touchSession › rejects expired sessions</div><div class="gt term-line " data-kind="terminal">&#8203;</div><div class="gt term-line " data-kind="terminal">    expect(received).toBe(expected) // Object.is equality</div><div class="gt term-line " data-kind="terminal">&#8203;</div><div class="gt term-line " data-kind="terminal">    Expected: 401</div><div class="gt term-line " data-kind="terminal">    Received: 200</div><div class="gt term-line " data-kind="terminal">&#8203;</div><div class="gt term-line " data-kind="terminal">      41 |     const res = await call(app, { lastSeen: Date.now() - 16 * 60 * 1000 });</div><div class="gt term-line " data-kind="terminal">    &gt; 42 |     expect(res.status).toBe(401);</div><div class="gt term-line " data-kind="terminal">         |                        ^</div><div class="gt term-line " data-kind="terminal">&#8203;</div><div class="gt term-line err" data-kind="terminal">Tests:       1 failed, 11 passed, 12 total</div><div class="gt term-line " data-kind="terminal">Time:        1.87 s</div><div class="gt term-line " data-kind="terminal">PS C:\src\ledger&gt; </div></div></div></div></body></html>

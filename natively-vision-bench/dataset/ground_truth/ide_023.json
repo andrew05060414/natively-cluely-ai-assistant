@@ -1,0 +1,467 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_023",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_023",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_023.png",
+  "width": 2940,
+  "height": 1912,
+  "sha256": "6d1a8cd97ec1a769f8599c285988faeabde44f1aafd687cc87a4286a5907c8e0",
+  "viewport": "air13-1470x956@2",
+  "dpr": 2
+ },
+ "screen_type": "code_diff",
+ "screen_subtypes": [
+  "code_diff",
+  "tabs"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": "darkplus",
+  "mono_font": "menlo",
+  "code_px": 13,
+  "ui_font": null,
+  "skin": null,
+  "application": "Code review",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    96,
+    0,
+    594,
+    1912
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    594,
+    116,
+    2940,
+    1444
+   ],
+   "text": " import Foundation\n actor Throttle {\n     private var last: [String: Date] = [:]\n     private let window: TimeInterval\n     init(window: TimeInterval = 0.75) {\n-        self.window = window\n+        self.window = window  // updated\n     }\n     func allow(_ key: String, now: Date = .now) -> Bool {\n         if let prev = last[key], now.timeIntervalSince(prev) < window {\n             return false\n         }\n         last[key] = now\n         return true\n     }\n }",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "swift"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    594,
+    1444,
+    2940,
+    1864
+   ],
+   "text": "PROBLEMS\nNo problems have been detected in the workspace.",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    594,
+    0,
+    2940,
+    72
+   ],
+   "text": "cache.rs\npackage.json\nThrottle.swift",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    594,
+    1864,
+    2940,
+    1912
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nSwift",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Sources › App › Throttle.swift",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  " import Foundation",
+  " actor Throttle {",
+  "     private var last: [String: Date] = [:]",
+  "     private let window: TimeInterval",
+  "     init(window: TimeInterval = 0.75) {",
+  "-        self.window = window",
+  "+        self.window = window  // updated",
+  "     }",
+  "     func allow(_ key: String, now: Date = .now) -> Bool {",
+  "         if let prev = last[key], now.timeIntervalSince(prev) < window {",
+  "             return false",
+  "         }",
+  "         last[key] = now",
+  "         return true",
+  "     }",
+  " }",
+  "PROBLEMS",
+  "No problems have been detected in the workspace.",
+  "cache.rs",
+  "package.json",
+  "Throttle.swift",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "Swift"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "swift",
+   "lines": [
+    {
+     "ln": 1,
+     "text": " import Foundation",
+     "visible_text": " import Foundation",
+     "state": "full",
+     "bbox": [
+      692.8,
+      120,
+      959,
+      150
+     ]
+    },
+    {
+     "ln": 2,
+     "text": " ",
+     "visible_text": " ",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 3,
+     "text": " actor Throttle {",
+     "visible_text": " actor Throttle {",
+     "state": "full",
+     "bbox": [
+      692.8,
+      198,
+      943.3,
+      228
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "     private var last: [String: Date] = [:]",
+     "visible_text": "     private var last: [String: Date] = [:]",
+     "state": "full",
+     "bbox": [
+      755.5,
+      237,
+      1350.4,
+      267
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "     private let window: TimeInterval",
+     "visible_text": "     private let window: TimeInterval",
+     "state": "full",
+     "bbox": [
+      755.5,
+      276,
+      1256.4,
+      306
+     ]
+    },
+    {
+     "ln": 6,
+     "text": " ",
+     "visible_text": " ",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 7,
+     "text": "     init(window: TimeInterval = 0.75) {",
+     "visible_text": "     init(window: TimeInterval = 0.75) {",
+     "state": "full",
+     "bbox": [
+      755.5,
+      354,
+      1303.4,
+      384
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "-        self.window = window",
+     "visible_text": "-        self.window = window",
+     "state": "full",
+     "bbox": [
+      677.2,
+      393,
+      1131.2,
+      423
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "+        self.window = window  // updated",
+     "visible_text": "+        self.window = window  // updated",
+     "state": "full",
+     "bbox": [
+      677.2,
+      432,
+      1319.1,
+      462
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "     }",
+     "visible_text": "     }",
+     "state": "full",
+     "bbox": [
+      755.5,
+      471,
+      771.1,
+      501
+     ]
+    },
+    {
+     "ln": 11,
+     "text": " ",
+     "visible_text": " ",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 12,
+     "text": "     func allow(_ key: String, now: Date = .now) -> Bool {",
+     "visible_text": "     func allow(_ key: String, now: Date = .now) -> Bool {",
+     "state": "full",
+     "bbox": [
+      755.5,
+      549,
+      1585.3,
+      579
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "         if let prev = last[key], now.timeIntervalSince(prev) < window {",
+     "visible_text": "         if let prev = last[key], now.timeIntervalSince(prev) < window {",
+     "state": "full",
+     "bbox": [
+      818.1,
+      588,
+      1804.4,
+      618
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "             return false",
+     "visible_text": "             return false",
+     "state": "full",
+     "bbox": [
+      880.7,
+      627,
+      1068.6,
+      657
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "         }",
+     "visible_text": "         }",
+     "state": "full",
+     "bbox": [
+      818.1,
+      666,
+      833.8,
+      696
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "         last[key] = now",
+     "visible_text": "         last[key] = now",
+     "state": "full",
+     "bbox": [
+      818.1,
+      705,
+      1052.9,
+      735
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "         return true",
+     "visible_text": "         return true",
+     "state": "full",
+     "bbox": [
+      818.1,
+      744,
+      990.3,
+      774
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "     }",
+     "visible_text": "     }",
+     "state": "full",
+     "bbox": [
+      755.5,
+      783,
+      771.1,
+      813
+     ]
+    },
+    {
+     "ln": 19,
+     "text": " }",
+     "visible_text": " }",
+     "state": "full",
+     "bbox": [
+      692.8,
+      822,
+      708.5,
+      852
+     ]
+    }
+   ],
+   "text": " import Foundation\n \n actor Throttle {\n     private var last: [String: Date] = [:]\n     private let window: TimeInterval\n \n     init(window: TimeInterval = 0.75) {\n-        self.window = window\n+        self.window = window  // updated\n     }\n \n     func allow(_ key: String, now: Date = .now) -> Bool {\n         if let prev = last[key], now.timeIntervalSince(prev) < window {\n             return false\n         }\n         last[key] = now\n         return true\n     }\n }",
+   "strict_text": " import Foundation\n \n actor Throttle {\n     private var last: [String: Date] = [:]\n     private let window: TimeInterval\n \n     init(window: TimeInterval = 0.75) {\n-        self.window = window\n+        self.window = window  // updated\n     }\n \n     func allow(_ key: String, now: Date = .now) -> Bool {\n         if let prev = last[key], now.timeIntervalSince(prev) < window {\n             return false\n         }\n         last[key] = now\n         return true\n     }\n }",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "cache.rs",
+   "package.json",
+   "Throttle.swift"
+  ],
+  "active_tabs": [
+   "Throttle.swift"
+  ],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [],
+  "file_path": "Sources/App/Throttle.swift",
+  "start_line": 1
+ },
+ "mutation": {
+  "kind": "diff",
+  "line": 8,
+  "old": "        self.window = window",
+  "new": "        self.window = window  // updated"
+ },
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 14 of the code exactly (without the line number).",
+   "answer": "return false",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 5 of the code exactly (without the line number).",
+   "answer": "private let window: TimeInterval",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "Throttle.swift",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diff_change",
+   "type": "diagnosis",
+   "question": "In the diff, what is the full text of the added (+) line?",
+   "answer": "self.window = window  // updated",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

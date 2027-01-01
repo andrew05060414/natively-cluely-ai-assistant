@@ -1,0 +1,358 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_037",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_037",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_037.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "e58d7393284c062b120556ff8ef91527780fe6908c13db5bb9efc49f3c812270",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "xcode",
+  "mono_font": "courier",
+  "code_px": 12,
+  "ui_font": "helvetica",
+  "skin": "stacked",
+  "application": "HackPrep",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    88,
+    2880,
+    806
+   ],
+   "text": "2551. Merge Booking Windows\nMedium\nEach booking is a pair [start, end] with start <= end. Merge every set of overlapping or touching bookings and return the merged windows sorted by start.\nExample 1:\nInput: bookings = [[1,3],[2,6],[8,10]]\nOutput: [[1,6],[8,10]]\nExample 2:\nInput: bookings = [[5,7],[1,5]]\nOutput: [[1,7]]\nExample 3:\nInput: bookings = [[4,4]]\nOutput: [[4,4]]\nConstraints:\n1 <= bookings.length <= 10^4\n0 <= start <= end <= 10^6",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    0,
+    882,
+    2880,
+    1498
+   ],
+   "text": "def merge_windows(bookings):\n    out = []\n    for s, e in sorted(bookings):\n        if out and s <= out[-1][1]:\n            out[-1][1] = max(out[-1][1], e)\n        else:\n            out.append([s, e])\n    return out",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "python"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    0,
+    1498,
+    2880,
+    1800
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nbookings =\n[[5,7],[1,5]]\nExpected Output\n[[1,7]]",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "HackPrep",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "Python3",
+  "Auto",
+  "2551. Merge Booking Windows",
+  "Medium",
+  "Each booking is a pair [start, end] with start <= end. Merge every set of overlapping or touching bookings and return the merged windows sorted by start.",
+  "Example 1:",
+  "Input: bookings = [[1,3],[2,6],[8,10]]",
+  "Output: [[1,6],[8,10]]",
+  "Example 2:",
+  "Input: bookings = [[5,7],[1,5]]",
+  "Output: [[1,7]]",
+  "Example 3:",
+  "Input: bookings = [[4,4]]",
+  "Output: [[4,4]]",
+  "Constraints:",
+  "1 <= bookings.length <= 10^4",
+  "0 <= start <= end <= 10^6",
+  "def merge_windows(bookings):",
+  "    out = []",
+  "    for s, e in sorted(bookings):",
+  "        if out and s <= out[-1][1]:",
+  "            out[-1][1] = max(out[-1][1], e)",
+  "        else:",
+  "            out.append([s, e])",
+  "    return out",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "bookings =",
+  "[[5,7],[1,5]]",
+  "Expected Output",
+  "[[1,7]]"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "python",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "def merge_windows(bookings):",
+     "visible_text": "def merge_windows(bookings):",
+     "state": "full",
+     "bbox": [
+      76.8,
+      898,
+      480.1,
+      926
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    out = []",
+     "visible_text": "    out = []",
+     "state": "full",
+     "bbox": [
+      134.4,
+      934,
+      249.6,
+      962
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    for s, e in sorted(bookings):",
+     "visible_text": "    for s, e in sorted(bookings):",
+     "state": "full",
+     "bbox": [
+      134.4,
+      970,
+      552.2,
+      998
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        if out and s <= out[-1][1]:",
+     "visible_text": "        if out and s <= out[-1][1]:",
+     "state": "full",
+     "bbox": [
+      192,
+      1006,
+      581,
+      1034
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "            out[-1][1] = max(out[-1][1], e)",
+     "visible_text": "            out[-1][1] = max(out[-1][1], e)",
+     "state": "full",
+     "bbox": [
+      249.6,
+      1042,
+      696.2,
+      1070
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        else:",
+     "visible_text": "        else:",
+     "state": "full",
+     "bbox": [
+      192,
+      1078,
+      264,
+      1106
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "            out.append([s, e])",
+     "visible_text": "            out.append([s, e])",
+     "state": "full",
+     "bbox": [
+      249.6,
+      1114,
+      508.9,
+      1142
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "    return out",
+     "visible_text": "    return out",
+     "state": "full",
+     "bbox": [
+      134.4,
+      1150,
+      278.5,
+      1178
+     ]
+    }
+   ],
+   "text": "def merge_windows(bookings):\n    out = []\n    for s, e in sorted(bookings):\n        if out and s <= out[-1][1]:\n            out[-1][1] = max(out[-1][1], e)\n        else:\n            out.append([s, e])\n    return out",
+   "strict_text": "def merge_windows(bookings):\n    out = []\n    for s, e in sorted(bookings):\n        if out and s <= out[-1][1]:\n            out[-1][1] = max(out[-1][1], e)\n        else:\n            out.append([s, e])\n    return out",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "2551. Merge Booking Windows",
+  "difficulty": "Medium",
+  "statement": "Each booking is a pair [start, end] with start <= end. Merge every set of overlapping or touching bookings and return the merged windows sorted by start.",
+  "constraints": [
+   "1 <= bookings.length <= 10^4",
+   "0 <= start <= end <= 10^6"
+  ],
+  "examples": [
+   {
+    "input": "bookings = [[1,3],[2,6],[8,10]]",
+    "output": "[[1,6],[8,10]]"
+   },
+   {
+    "input": "bookings = [[5,7],[1,5]]",
+    "output": "[[1,7]]"
+   },
+   {
+    "input": "bookings = [[4,4]]",
+    "output": "[[4,4]]"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "bookings = [[5,7],[1,5]]",
+   "expected_output": "[[1,7]]",
+   "actual_output": null,
+   "status": "unknown",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2"
+  ],
+  "active_tabs": [
+   "Case 2"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "unknown",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": false
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 4 of the code exactly (without the line number).",
+   "answer": "if out and s <= out[-1][1]:",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 5 of the code exactly (without the line number).",
+   "answer": "out[-1][1] = max(out[-1][1], e)",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "[[1,7]]",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "not run",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Python3",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "predict",
+   "type": "predict_output",
+   "question": "Using exactly the code shown (including any bugs), what does merge_windows([[4,4]]) return?",
+   "answer": "[[4,4]]",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

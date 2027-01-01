@@ -1,0 +1,227 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "tabl_037",
+ "scenario": "tables",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_tabl_037",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "tabl_037.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "1b4cb7ef2bb3f2a42c262f6f1e42fa8459fa5974b1e90a6e010a0925affa481c",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "spreadsheet",
+ "screen_subtypes": [
+  "spreadsheet",
+  "formula_bar"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Sheets",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r0",
+   "type": "toolbar",
+   "bbox": [
+    0,
+    0,
+    1280,
+    43
+   ],
+   "text": "Inventory snapshot — Sheet1",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r1",
+   "type": "spreadsheet",
+   "bbox": [
+    0,
+    53,
+    1280,
+    302
+   ],
+   "text": "fx  =SUM(F2:F7)\nA\nB\nC\nD\nE\nF\n1\nSKU\nItem\nOn hand\nReserved\nReorder at\nStatus\n2\nA-1042\nKeycap set\n726\n26\n37\nOK\n3\nA-1043\nKeycap set\n882\n6\n168\nOK\n4\nB-2210\nUSB-C cable\n305\n0\n21\nOK\n5\nC-0007\nDesk lamp\n879\n41\n108\nOK\n6\nC-0019\nDock\n765\n6\n154\nOK\n7\nD-5150\nUSB-C cable\n665\n0\n198\nOK",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Inventory snapshot — Sheet1",
+  "fx  =SUM(F2:F7)",
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "1",
+  "SKU",
+  "Item",
+  "On hand",
+  "Reserved",
+  "Reorder at",
+  "Status",
+  "2",
+  "A-1042",
+  "Keycap set",
+  "726",
+  "26",
+  "37",
+  "OK",
+  "3",
+  "A-1043",
+  "Keycap set",
+  "882",
+  "6",
+  "168",
+  "OK",
+  "4",
+  "B-2210",
+  "USB-C cable",
+  "305",
+  "0",
+  "21",
+  "OK",
+  "5",
+  "C-0007",
+  "Desk lamp",
+  "879",
+  "41",
+  "108",
+  "OK",
+  "6",
+  "C-0019",
+  "Dock",
+  "765",
+  "6",
+  "154",
+  "OK",
+  "7",
+  "D-5150",
+  "USB-C cable",
+  "665",
+  "0",
+  "198",
+  "OK"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "title": "Inventory snapshot",
+   "cells": [
+    [
+     "SKU",
+     "Item",
+     "On hand",
+     "Reserved",
+     "Reorder at",
+     "Status"
+    ],
+    [
+     "A-1042",
+     "Keycap set",
+     "726",
+     "26",
+     "37",
+     "OK"
+    ],
+    [
+     "A-1043",
+     "Keycap set",
+     "882",
+     "6",
+     "168",
+     "OK"
+    ],
+    [
+     "B-2210",
+     "USB-C cable",
+     "305",
+     "0",
+     "21",
+     "OK"
+    ],
+    [
+     "C-0007",
+     "Desk lamp",
+     "879",
+     "41",
+     "108",
+     "OK"
+    ],
+    [
+     "C-0019",
+     "Dock",
+     "765",
+     "6",
+     "154",
+     "OK"
+    ],
+    [
+     "D-5150",
+     "USB-C cable",
+     "665",
+     "0",
+     "198",
+     "OK"
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "formula",
+   "type": "exact_reading",
+   "question": "What formula is shown in the formula bar?",
+   "answer": "=SUM(F2:F7)",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "cell",
+   "type": "table",
+   "question": "In the table, what is the value in row 'A-1042' under column 'Item'? Answer 'blank' if the cell is empty.",
+   "answer": "Keycap set",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

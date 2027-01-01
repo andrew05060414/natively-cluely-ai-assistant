@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; }
+.code .crow { display: flex; white-space: pre; align-items: baseline; min-height: 1.5em; }
+.code .gt-gutter { display: inline-block; min-width: 3.2em; padding-right: 1.2em; text-align: right; flex: none; user-select: none; }
+.code .gt-code { white-space: pre; flex: none; }
+.code .squiggle { text-decoration: underline wavy #f14c4c; text-decoration-skip-ink: none; text-underline-offset: 3px; }
+.code .diag-msg { margin-left: 2.5em; font-style: italic; opacity: .85; color: #f14c4c; white-space: pre; flex: none; }
+.cursor::after { content: ''; display: inline-block; width: 2px; height: 1.1em; background: currentColor; vertical-align: text-bottom; }
+
+body { background:#0d1117; color:#e6edf3; font-family:-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+
+.win { position:absolute; inset:0px; border-radius:10px; overflow:hidden; background:#0d1117; box-shadow:0 10px 40px rgba(0,0,0,.4); border:1px solid #30363d; }
+.bar { height:30px; background:#21262d; display:flex; align-items:center; justify-content:center; font-size:13px; color:#8b949e; }
+.panes { display:flex; height:calc(100% - 30px); }
+.tp { flex:1; padding:10px 12px; font-family:'SF Mono', SFMono-Regular, Menlo, monospace; font-size:12px; line-height:1.45; overflow:hidden; white-space:pre; border-right:1px solid #30363d; }
+.tp .gt { white-space:pre; }
+.err { color:#ff7b72; } .ok { color:#3fb950; } .wrn { color:#e3b341; }
+</style></head><body><div style="position:absolute;inset:0;background:linear-gradient(135deg,#3a4a6b,#6b4a5a)"></div><div class="win"><div class="bar"><span class="gt " data-kind="ui_label" style="">zsh — 142×44</span></div><div class="panes"><div class="gt-region tp" data-rid="r1" data-rtype="terminal" data-order="0" style=""><div class="gt term-line " data-kind="terminal">ci@runner-7:/workspace$ python -m pytest -q</div><div class="gt term-line " data-kind="terminal">============================= test session starts ==============================</div><div class="gt term-line " data-kind="terminal">collected 14 items</div><div class="gt term-line " data-kind="terminal">&#8203;</div><div class="gt term-line " data-kind="terminal">tests/test_billing.py ......F.                                           [ 57%]</div><div class="gt term-line " data-kind="terminal">tests/test_regex.py ......                                               [100%]</div><div class="gt term-line " data-kind="terminal">&#8203;</div><div class="gt term-line err" data-kind="terminal">=================================== FAILURES ===================================</div><div class="gt term-line " data-kind="terminal">_________________________ test_invoice_total_discount __________________________</div><div class="gt term-line " data-kind="terminal">&#8203;</div><div class="gt term-line " data-kind="terminal">    def test_invoice_total_discount():</div><div class="gt term-line " data-kind="terminal">        items = [LineItem(&quot;A1&quot;, 2, Decimal(&quot;9.99&quot;))]</div><div class="gt term-line " data-kind="terminal">&gt;       assert invoice_total(items, discount_pct=10) == Decimal(&quot;19.46&quot;)</div><div class="gt term-line err" data-kind="terminal">E       AssertionError: assert Decimal(&#x27;19.47&#x27;) == Decimal(&#x27;19.46&#x27;)</div><div class="gt term-line " data-kind="terminal">&#8203;</div><div class="gt term-line err" data-kind="terminal">tests/test_billing.py:31: AssertionError</div><div class="gt term-line " data-kind="terminal">=========================== short test summary info ============================</div><div class="gt term-line err" data-kind="terminal">FAILED tests/test_billing.py::test_invoice_total_discount - AssertionError</div><div class="gt term-line err" data-kind="terminal">========================= 1 failed, 13 passed in 0.42s =========================</div><div class="gt term-line " data-kind="terminal">ci@runner-7:/workspace$ </div></div></div></div></body></html>

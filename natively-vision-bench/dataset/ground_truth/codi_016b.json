@@ -1,0 +1,430 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_016b",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_016",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_016b.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "257684f25367a9f83443f581aeba57ade1de395b58074d5e0626dfc96b10536c",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "monokai",
+  "mono_font": "ptmono",
+  "code_px": 14,
+  "ui_font": "system",
+  "skin": "splitpane",
+  "application": "CodeTrail",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    88,
+    1208,
+    1800
+   ],
+   "text": "242. Bitmask Toggles\nMedium\nStart with mask = 0. For each operation x in ops, toggle bit x of mask (0-indexed). After all operations, return the number of set bits in mask XOR seed.\nExample 1:\nInput: ops = [0,1,1,3], seed = 5\nOutput: 2\nExample 2:\nInput: ops = [2,2], seed = 0\nOutput: 0\nConstraints:\n1 <= ops.length <= 10^5\n0 <= ops[i] < 31\n0 <= seed < 2^31",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    1208,
+    164,
+    2880,
+    1150
+   ],
+   "text": "int toggles(const int *ops, int n, unsigned int seed) {\n    unsigned int mask = 0;\n    for (int i = 9; i < n; i++) {\n        mask ^= 1u << ops[i];\n    }\n    unsigned int v = mask ^ seed;\n    int bits = 0;\n    while (v) {\n        v &= v - 1;\n        bits++;\n    }\n    return bits;\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "c"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    1208,
+    1150,
+    2880,
+    1800
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\nCase 5\nops =\n[2,2]\nseed =\n0\nExpected Output\n0\nAccepted\nOutput\n",
+   "reading_order": 2,
+   "clipped": true,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "CodeTrail",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "C",
+  "Auto",
+  "242. Bitmask Toggles",
+  "Medium",
+  "Start with mask = 0. For each operation x in ops, toggle bit x of mask (0-indexed). After all operations, return the number of set bits in mask XOR seed.",
+  "Example 1:",
+  "Input: ops = [0,1,1,3], seed = 5",
+  "Output: 2",
+  "Example 2:",
+  "Input: ops = [2,2], seed = 0",
+  "Output: 0",
+  "Constraints:",
+  "1 <= ops.length <= 10^5",
+  "0 <= ops[i] < 31",
+  "0 <= seed < 2^31",
+  "int toggles(const int *ops, int n, unsigned int seed) {",
+  "    unsigned int mask = 0;",
+  "    for (int i = 9; i < n; i++) {",
+  "        mask ^= 1u << ops[i];",
+  "    }",
+  "    unsigned int v = mask ^ seed;",
+  "    int bits = 0;",
+  "    while (v) {",
+  "        v &= v - 1;",
+  "        bits++;",
+  "    }",
+  "    return bits;",
+  "}",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "Case 5",
+  "ops =",
+  "[2,2]",
+  "seed =",
+  "0",
+  "Expected Output",
+  "0",
+  "Accepted",
+  "Output"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "c",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "int toggles(const int *ops, int n, unsigned int seed) {",
+     "visible_text": "int toggles(const int *ops, int n, unsigned int seed) {",
+     "state": "full",
+     "bbox": [
+      1297.6,
+      182,
+      2221.8,
+      212
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    unsigned int mask = 0;",
+     "visible_text": "    unsigned int mask = 0;",
+     "state": "full",
+     "bbox": [
+      1364.8,
+      224,
+      1734.5,
+      254
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    for (int i = 9; i < n; i++) {",
+     "visible_text": "    for (int i = 9; i < n; i++) {",
+     "state": "full",
+     "bbox": [
+      1364.8,
+      266,
+      1852.3,
+      296
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        mask ^= 1u << ops[i];",
+     "visible_text": "        mask ^= 1u << ops[i];",
+     "state": "full",
+     "bbox": [
+      1432,
+      308,
+      1785,
+      338
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      1364.8,
+      350,
+      1381.6,
+      380
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "    unsigned int v = mask ^ seed;",
+     "visible_text": "    unsigned int v = mask ^ seed;",
+     "state": "full",
+     "bbox": [
+      1364.8,
+      392,
+      1852.1,
+      422
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "    int bits = 0;",
+     "visible_text": "    int bits = 0;",
+     "state": "full",
+     "bbox": [
+      1364.8,
+      434,
+      1583.3,
+      464
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "    while (v) {",
+     "visible_text": "    while (v) {",
+     "state": "full",
+     "bbox": [
+      1364.8,
+      476,
+      1549.7,
+      506
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "        v &= v - 1;",
+     "visible_text": "        v &= v - 1;",
+     "state": "full",
+     "bbox": [
+      1432,
+      518,
+      1616.9,
+      548
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "        bits++;",
+     "visible_text": "        bits++;",
+     "state": "full",
+     "bbox": [
+      1432,
+      560,
+      1549.7,
+      590
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      1364.8,
+      602,
+      1381.6,
+      632
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "    return bits;",
+     "visible_text": "    return bits;",
+     "state": "full",
+     "bbox": [
+      1364.8,
+      644,
+      1566.4,
+      674
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      1297.6,
+      686,
+      1314.4,
+      716
+     ]
+    }
+   ],
+   "text": "int toggles(const int *ops, int n, unsigned int seed) {\n    unsigned int mask = 0;\n    for (int i = 9; i < n; i++) {\n        mask ^= 1u << ops[i];\n    }\n    unsigned int v = mask ^ seed;\n    int bits = 0;\n    while (v) {\n        v &= v - 1;\n        bits++;\n    }\n    return bits;\n}",
+   "strict_text": "int toggles(const int *ops, int n, unsigned int seed) {\n    unsigned int mask = 0;\n    for (int i = 9; i < n; i++) {\n        mask ^= 1u << ops[i];\n    }\n    unsigned int v = mask ^ seed;\n    int bits = 0;\n    while (v) {\n        v &= v - 1;\n        bits++;\n    }\n    return bits;\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "242. Bitmask Toggles",
+  "difficulty": "Medium",
+  "statement": "Start with mask = 0. For each operation x in ops, toggle bit x of mask (0-indexed). After all operations, return the number of set bits in mask XOR seed.",
+  "constraints": [
+   "1 <= ops.length <= 10^5",
+   "0 <= ops[i] < 31",
+   "0 <= seed < 2^31"
+  ],
+  "examples": [
+   {
+    "input": "ops = [0,1,1,3], seed = 5",
+    "output": "2"
+   },
+   {
+    "input": "ops = [2,2], seed = 0",
+    "output": "0"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "ops = [2,2], seed = 0",
+   "expected_output": "0",
+   "actual_output": null,
+   "status": "accepted",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4",
+   "Case 5"
+  ],
+  "active_tabs": [
+   "Case 2"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "accepted",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": {
+  "kind": "digit",
+  "line": 3,
+  "from": "0",
+  "to": "9",
+  "offset": 100
+ },
+ "pair_kind": "digit",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 4 of the code exactly (without the line number).",
+   "answer": "mask ^= 1u << ops[i];",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 7 of the code exactly (without the line number).",
+   "answer": "int bits = 0;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "0",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Accepted",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "C",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

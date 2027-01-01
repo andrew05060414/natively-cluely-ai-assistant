@@ -1,0 +1,191 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "syst_024",
+ "scenario": "system_design",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_syst_024",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "syst_024.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "6d93b2a0a90e4b345c7433233fa97b1b5b19a5eca1a305a9ddde4fcaa4994f0e",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "diagram",
+ "screen_subtypes": [
+  "system_design"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Diagram editor",
+  "hand_drawn": false
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "diagram",
+   "bbox": [
+    0,
+    0,
+    2560,
+    1600
+   ],
+   "text": "upsert\nappend\nread\nb\nlookup\na\nEvent Stream\nStream Processor\nOnline Store\nOffline Lake\nTraining Job\nModel Registry\nServing API",
+   "reading_order": 0,
+   "clipped": true,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "upsert",
+  "append",
+  "read",
+  "b",
+  "lookup",
+  "a",
+  "Event Stream",
+  "Stream Processor",
+  "Online Store",
+  "Offline Lake",
+  "Training Job",
+  "Model Registry",
+  "Serving API"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [
+  {
+   "kind": "system",
+   "nodes": [
+    {
+     "label": "Event Stream",
+     "shape": "box"
+    },
+    {
+     "label": "Stream Processor",
+     "shape": "box"
+    },
+    {
+     "label": "Online Store",
+     "shape": "box"
+    },
+    {
+     "label": "Offline Lake",
+     "shape": "box"
+    },
+    {
+     "label": "Training Job",
+     "shape": "box"
+    },
+    {
+     "label": "Model Registry",
+     "shape": "box"
+    },
+    {
+     "label": "Serving API",
+     "shape": "box"
+    }
+   ],
+   "edges": [
+    {
+     "from": "Event Stream",
+     "to": "Stream Processor",
+     "label": null
+    },
+    {
+     "from": "Stream Processor",
+     "to": "Online Store",
+     "label": "upsert"
+    },
+    {
+     "from": "Stream Processor",
+     "to": "Offline Lake",
+     "label": "append"
+    },
+    {
+     "from": "Offline Lake",
+     "to": "Training Job",
+     "label": "read"
+    },
+    {
+     "from": "Training Job",
+     "to": "Model Registry",
+     "label": "publish"
+    },
+    {
+     "from": "Serving API",
+     "to": "Online Store",
+     "label": "lookup"
+    },
+    {
+     "from": "Model Registry",
+     "to": "Serving API",
+     "label": "load"
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "edge_dir",
+   "type": "graph_relationship",
+   "question": "In the diagram, is there an arrow pointing from 'Offline Lake' to 'Stream Processor'? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_dir2",
+   "type": "graph_relationship",
+   "question": "Is there an arrow pointing from 'Training Job' to 'Model Registry'? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "out_edges",
+   "type": "graph_relationship",
+   "question": "List every node that 'Serving API' has an outgoing arrow to.",
+   "answer": "Online Store",
+   "answer_type": "set",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_label",
+   "type": "graph_relationship",
+   "question": "What is the label on the arrow from 'Stream Processor' to 'Offline Lake'?",
+   "answer": "append",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

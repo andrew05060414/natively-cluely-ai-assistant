@@ -1,0 +1,174 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "tabl_036",
+ "scenario": "tables",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_tabl_036",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "tabl_036.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "250b3e1400ca39481ae32366d7f8813c06bd6f987599df4c957dd31e78a7b141",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "table",
+ "screen_subtypes": [
+  "table"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Analytics",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "table",
+   "bbox": [
+    0,
+    34,
+    1280,
+    273
+   ],
+   "text": "Inventory snapshot\nSKU\nItem\nOn hand\nReserved\nReorder at\nStatus\nA-1042\nDesk lamp\n650\n6\n175\nOK\nA-1043\nMonitor arm\n625\n44\n66\nOK\nB-2210\nDesk lamp\n157\n34\n107\nOK\nC-0007\nMonitor arm\n784\n2\n169\nOK\nC-0019\nWebcam\n609\n19\n88\nOK",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Inventory snapshot",
+  "SKU",
+  "Item",
+  "On hand",
+  "Reserved",
+  "Reorder at",
+  "Status",
+  "A-1042",
+  "Desk lamp",
+  "650",
+  "6",
+  "175",
+  "OK",
+  "A-1043",
+  "Monitor arm",
+  "625",
+  "44",
+  "66",
+  "OK",
+  "B-2210",
+  "Desk lamp",
+  "157",
+  "34",
+  "107",
+  "OK",
+  "C-0007",
+  "Monitor arm",
+  "784",
+  "2",
+  "169",
+  "OK",
+  "C-0019",
+  "Webcam",
+  "609",
+  "19",
+  "88",
+  "OK"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "title": "Inventory snapshot",
+   "cells": [
+    [
+     "SKU",
+     "Item",
+     "On hand",
+     "Reserved",
+     "Reorder at",
+     "Status"
+    ],
+    [
+     "A-1042",
+     "Desk lamp",
+     "650",
+     "6",
+     "175",
+     "OK"
+    ],
+    [
+     "A-1043",
+     "Monitor arm",
+     "625",
+     "44",
+     "66",
+     "OK"
+    ],
+    [
+     "B-2210",
+     "Desk lamp",
+     "157",
+     "34",
+     "107",
+     "OK"
+    ],
+    [
+     "C-0007",
+     "Monitor arm",
+     "784",
+     "2",
+     "169",
+     "OK"
+    ],
+    [
+     "C-0019",
+     "Webcam",
+     "609",
+     "19",
+     "88",
+     "OK"
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "cell",
+   "type": "table",
+   "question": "In the table, what is the value in row 'C-0007' under column 'On hand'? Answer 'blank' if the cell is empty.",
+   "answer": "784",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

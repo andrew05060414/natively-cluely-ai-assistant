@@ -1,0 +1,102 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_048",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_048",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_048.png",
+  "width": 2940,
+  "height": 1912,
+  "sha256": "ab6ee4309c1f8e0eb5ca30ccba5696d1714d15c939ac5c226eef9c4dfe79fa4e",
+  "viewport": "air13-1470x956@2",
+  "dpr": 2
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal",
+  "stack_trace"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": "courier",
+  "code_px": 14,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    2,
+    62,
+    2938,
+    1910
+   ],
+   "text": "PS C:\\src\\ledger> python jobs/rollup.py --window 300\nTraceback (most recent call last):\n  File \"/srv/app/jobs/rollup.py\", line 88, in <module>\n    main(sys.argv[1:])\n  File \"/srv/app/jobs/rollup.py\", line 71, in main\n    totals = aggregate(rows, window=args.window)\n  File \"/srv/app/jobs/rollup.py\", line 42, in aggregate\n    bucket = buckets[row[\"ts\"] // window]\nKeyError: 1732271400",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Windows PowerShell",
+  "PS C:\\src\\ledger> python jobs/rollup.py --window 300",
+  "Traceback (most recent call last):",
+  "  File \"/srv/app/jobs/rollup.py\", line 88, in <module>",
+  "    main(sys.argv[1:])",
+  "  File \"/srv/app/jobs/rollup.py\", line 71, in main",
+  "    totals = aggregate(rows, window=args.window)",
+  "  File \"/srv/app/jobs/rollup.py\", line 42, in aggregate",
+  "    bucket = buckets[row[\"ts\"] // window]",
+  "KeyError: 1732271400"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "py_trace"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_py_trace",
+   "type": "diagnosis",
+   "question": "What exception type is raised, and what is the offending key?",
+   "answer": "KeyError: 1732271400",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "KeyError:",
+    "1732271400"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

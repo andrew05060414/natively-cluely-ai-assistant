@@ -1,0 +1,114 @@
+{
+  "collected_at": "2026-11-22T16:27:56+0530",
+  "machine": "arm64",
+  "macos": {
+    "product_version": "27.0",
+    "build": "26A428"
+  },
+  "cpu_brand": "Apple M4",
+  "cpu_cores_total": 10,
+  "cpu_performance_cores": 4,
+  "cpu_efficiency_cores": 6,
+  "gpu_cores": 8,
+  "metal_support": "Metal 4",
+  "unified_memory_bytes": 17179869184,
+  "unified_memory_gb": 16.0,
+  "neural_engine": "present on Apple M4 (16-core per Apple spec); usage NOT measurable without elevated tools, never claimed",
+  "disk": {
+    "internal_root": {
+      "total_gb": 245.1,
+      "free_gb": 27.1
+    },
+    "data_root": {
+      "total_gb": 499.9,
+      "free_gb": 110.0
+    }
+  },
+  "power_thermal": {
+    "power_source": "Battery Power",
+    "battery_pct": 61,
+    "battery_state": "discharging",
+    "thermal_note": "Note: No thermal warning level has been recorded Note: No performance warning level has been recorded Note: No CPU power status has been recorded",
+    "thermal_warning": false,
+    "performance_warning": false,
+    "low_power_mode": false
+  },
+  "memory_state": {
+    "free_pct": 66,
+    "pageouts": 341169,
+    "swap_mb": {
+      "total": 4096.0,
+      "used": 3299.62,
+      "free": 796.38
+    }
+  },
+  "tools": {
+    "uv": "uv 0.11.8 (0e961dd9a 2026-04-27 aarch64-apple-darwin)",
+    "tesseract": "tesseract 5.5.4",
+    "swift": "Apple Swift version 6.4.2 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)",
+    "llama-server": "version: 1.0.0 (build 12359, commit b1b770d90)",
+    "node": "v26.13.1",
+    "brew": "Homebrew 7.0.15"
+  },
+  "pythons": {
+    "python3": "Python 3.12.3",
+    "python3.11": "Python 3.11.15",
+    "python3.12": "Python 3.12.3"
+  },
+  "profiler": {
+    "SPDisplaysDataType": [
+      {
+        "_name": "Apple M4",
+        "spdisplays_mtlgpufamilysupport": "spdisplays_metal4",
+        "spdisplays_ndrvs": [
+          {
+            "_name": "Color LCD",
+            "_spdisplays_display-product-id": "a063",
+            "_spdisplays_display-vendor-id": "610",
+            "_spdisplays_display-week": "0",
+            "_spdisplays_display-year": "0",
+            "_spdisplays_displayID": "1",
+            "_spdisplays_pixels": "2940 x 1912",
+            "_spdisplays_resolution": "1470 x 956 @ 60.00Hz",
+            "spdisplays_ambient_brightness": "spdisplays_yes",
+            "spdisplays_connection_type": "spdisplays_internal",
+            "spdisplays_display_type": "spdisplays_built-in-liquid-retina",
+            "spdisplays_main": "spdisplays_yes",
+            "spdisplays_mirror": "spdisplays_off",
+            "spdisplays_online": "spdisplays_yes",
+            "spdisplays_pixelresolution": "spdisplays_2560x1664Retina"
+          }
+        ],
+        "spdisplays_vendor": "sppci_vendor_Apple",
+        "sppci_bus": "spdisplays_builtin",
+        "sppci_cores": "8",
+        "sppci_device_type": "spdisplays_gpu",
+        "sppci_model": "Apple M4"
+      }
+    ],
+    "SPHardwareDataType": [
+      {
+        "activation_lock_status": "activation_lock_enabled",
+        "boot_rom_version": "20457.1.29",
+        "chip_type": "Apple M4",
+        "machine_model": "Mac16,12",
+        "machine_name": "MacBook Air",
+        "model_number": "MC6T4HN/A",
+        "number_processors": "proc 10:0:4:6",
+        "os_loader_version": "20457.1.29",
+        "physical_memory": "16 GB"
+      }
+    ],
+    "SPSoftwareDataType": [
+      {
+        "boot_mode": "normal_boot",
+        "os_version": "macOS 27.0 (26A428)",
+        "system_integrity": "integrity_enabled"
+      }
+    ]
+  },
+  "notes": [
+    "Sanitized: serial numbers, UUIDs, host/user names and user paths removed.",
+    "Fanless MacBook Air: thermal throttling possible in sustained runs; pmset thermal notes logged per run."
+  ]
+}

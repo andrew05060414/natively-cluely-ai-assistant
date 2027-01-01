@@ -1,0 +1,185 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "syst_023",
+ "scenario": "system_design",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_syst_023",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "syst_023.png",
+  "width": 2560,
+  "height": 1440,
+  "sha256": "7ec8bffe741be2bf8314af07d1cdf820a225d11a44d889b04d29f4d72f1789dc",
+  "viewport": "1440p",
+  "dpr": 1
+ },
+ "screen_type": "diagram",
+ "screen_subtypes": [
+  "uml_class"
+ ],
+ "render": {
+  "theme": "sepia",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Diagram editor",
+  "hand_drawn": false
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "diagram",
+   "bbox": [
+    0,
+    0,
+    2560,
+    1440
+   ],
+   "text": "Book\nisbn: String\ntitle: String\ncopies: int\nisAvailable(): bool\nMember\nid: long\nname: String\nborrow(b: Book): Loan\nLoan\ndue: Date\nreturned: bool\nisOverdu(w: Date): bool\nLibrarian\nstaffId: int\napprove(l: Loan)\n1..*\n1\napproves",
+   "reading_order": 0,
+   "clipped": true,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Book",
+  "isbn: String",
+  "title: String",
+  "copies: int",
+  "isAvailable(): bool",
+  "Member",
+  "id: long",
+  "name: String",
+  "borrow(b: Book): Loan",
+  "Loan",
+  "due: Date",
+  "returned: bool",
+  "isOverdu(w: Date): bool",
+  "Librarian",
+  "staffId: int",
+  "approve(l: Loan)",
+  "1..*",
+  "1",
+  "approves"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [
+  {
+   "kind": "uml",
+   "nodes": [
+    {
+     "label": "Book",
+     "shape": "class",
+     "members": [
+      "isbn: String",
+      "title: String",
+      "copies: int",
+      "isAvailable(): bool"
+     ]
+    },
+    {
+     "label": "Member",
+     "shape": "class",
+     "members": [
+      "id: long",
+      "name: String",
+      "borrow(b: Book): Loan"
+     ]
+    },
+    {
+     "label": "Loan",
+     "shape": "class",
+     "members": [
+      "due: Date",
+      "returned: bool",
+      "isOverdue(now: Date): bool"
+     ]
+    },
+    {
+     "label": "Librarian",
+     "shape": "class",
+     "members": [
+      "staffId: int",
+      "approve(l: Loan)"
+     ]
+    }
+   ],
+   "edges": [
+    {
+     "from": "Member",
+     "to": "Loan",
+     "label": "1..*"
+    },
+    {
+     "from": "Loan",
+     "to": "Book",
+     "label": "1"
+    },
+    {
+     "from": "Librarian",
+     "to": "Loan",
+     "label": "approves"
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "edge_dir",
+   "type": "graph_relationship",
+   "question": "In the diagram, is there an arrow pointing from 'Loan' to 'Member'? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_dir2",
+   "type": "graph_relationship",
+   "question": "Is there an arrow pointing from 'Loan' to 'Book'? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "out_edges",
+   "type": "graph_relationship",
+   "question": "List every node that 'Member' has an outgoing arrow to.",
+   "answer": "Loan",
+   "answer_type": "set",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_label",
+   "type": "graph_relationship",
+   "question": "What is the label on the arrow from 'Member' to 'Loan'?",
+   "answer": "1..*",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

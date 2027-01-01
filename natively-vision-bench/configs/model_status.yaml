@@ -1,0 +1,700 @@
+mirage_sdk:
+  family: mirage
+  status: screened
+  weights_repo: null
+  smoke_native:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.6913
+    line_recall_fuzzy90: 0.3213
+    p50_ms: 283
+  screening_native:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.726
+    line_recall_fuzzy90: 0.3053
+    p50_ms: 215
+applevision_accurate:
+  family: apple_vision
+  status: holdout_400
+  weights_repo: null
+  smoke_ocr:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.3428
+    line_recall_fuzzy90: 0.6317
+    p50_ms: 91
+  screening_ocr:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.2818
+    line_recall_fuzzy90: 0.6793
+    p50_ms: 86
+  holdout: 400/400 complete
+applevision_fast:
+  family: apple_vision
+  status: holdout_400
+  weights_repo: null
+  smoke_ocr:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.6064
+    line_recall_fuzzy90: 0.5267
+    p50_ms: 38
+  screening_ocr:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.5952
+    line_recall_fuzzy90: 0.4893
+    p50_ms: 36
+  holdout: 400/400 complete
+applevision_accurate_corr:
+  family: apple_vision
+  status: holdout_400
+  weights_repo: null
+  smoke_ocr:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.3559
+    line_recall_fuzzy90: 0.6406
+    p50_ms: 105
+  screening_ocr:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.2932
+    line_recall_fuzzy90: 0.6808
+    p50_ms: 102
+  holdout: 400/400 complete
+ppocrv6_tiny_onnx:
+  family: ppocrv6_tiny
+  status: holdout_400
+  weights_repo: null
+  smoke_ocr:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.5674
+    line_recall_fuzzy90: 0.8236
+    p50_ms: 255
+  screening_ocr:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.5105
+    line_recall_fuzzy90: 0.8402
+    p50_ms: 279
+  holdout: 400/400 complete
+ppocrv6_small_onnx:
+  family: ppocrv6_small
+  status: holdout_400
+  weights_repo: null
+  smoke_ocr:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.56
+    line_recall_fuzzy90: 0.8503
+    p50_ms: 774
+  screening_ocr:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.5009
+    line_recall_fuzzy90: 0.8586
+    p50_ms: 1025
+  holdout: 400/400 complete
+ppocrv6_medium_onnx:
+  family: ppocrv6_medium
+  status: holdout_400
+  weights_repo: null
+  smoke_ocr:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.5621
+    line_recall_fuzzy90: 0.8768
+    p50_ms: 2942
+  screening_ocr:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.4889
+    line_recall_fuzzy90: 0.8961
+    p50_ms: 3770
+  holdout: 400/400 complete
+ppocrv5_mobile_onnx:
+  family: ppocrv5_mobile
+  status: screened
+  weights_repo: null
+  smoke_ocr:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.6055
+    line_recall_fuzzy90: 0.7741
+    p50_ms: 614
+  screening_ocr:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.5847
+    line_recall_fuzzy90: 0.7865
+    p50_ms: 755
+indra_ocr_cpu:
+  family: indra_ocr
+  status: holdout_400
+  holdout: 400/400 complete
+  reason: licence conditional (modified OpenRAIL-M); performance reference only unless
+    cleared
+tesseract_psm3:
+  family: tesseract5
+  status: screened
+  weights_repo: null
+  smoke_ocr:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.5692
+    line_recall_fuzzy90: 0.3868
+    p50_ms: 274
+  screening_ocr:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.4802
+    line_recall_fuzzy90: 0.427
+    p50_ms: 292
+tesseract_psm6:
+  family: tesseract5
+  status: screened
+  weights_repo: null
+  smoke_ocr:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.8215
+    line_recall_fuzzy90: 0.2982
+    p50_ms: 261
+  screening_ocr:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.6848
+    line_recall_fuzzy90: 0.2771
+    p50_ms: 284
+tesseract_psm11:
+  family: tesseract5
+  status: holdout_400
+  weights_repo: null
+  smoke_ocr:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.6304
+    line_recall_fuzzy90: 0.5409
+    p50_ms: 261
+  screening_ocr:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.612
+    line_recall_fuzzy90: 0.59
+    p50_ms: 351
+  holdout: 400/400 complete
+windows_ocr:
+  status: not_runnable_here
+  reason: Windows-only WinRT API; not runnable or emulated on macOS. Requires physical
+    Windows validation.
+xiaomi_ocr0_mlx_bf16:
+  family: xiaomi_ocr_0
+  status: screened
+  weights_repo: xiaomi-research/Xiaomi-OCR-0
+  download:
+    path: <hf_cache>/models--xiaomi-research--Xiaomi-OCR-0/snapshots/bbd8cf8d21f256b3644b44cb860f3a7cecb93c30
+    download_s: 200.4
+  extract_scope: smoke3 only (OCR-specialised model)
+  smoke_transcribe:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.0757
+    line_recall_fuzzy90: 0.4272
+    p50_ms: 9206
+  smoke_extract:
+    n: 3
+    ok: 3
+    code_cer_mean: 1.0
+    line_recall_fuzzy90: 0.0
+    p50_ms: 9476
+  screening_transcribe:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.2105
+    line_recall_fuzzy90: 0.4755
+    p50_ms: 9027
+glmocr_mlx_8bit:
+  family: glm_ocr
+  status: screened
+  weights_repo: mlx-community/GLM-OCR-8bit
+  download:
+    path: <hf_cache>/models--mlx-community--GLM-OCR-8bit/snapshots/350a346bea43468bcd202abb833f7d32e9a17237
+    download_s: 0.0
+  smoke_transcribe:
+    n: 113
+    ok: 113
+    code_cer_mean: 0.1707
+    line_recall_fuzzy90: 0.6564
+    p50_ms: 19747
+  smoke_extract:
+    n: 24
+    ok: 24
+    code_cer_mean: 1.0
+    line_recall_fuzzy90: 0.0252
+    p50_ms: 23823
+  screening_extract_skipped: smoke JSON valid 6/24 < 50%
+  extract_scope: smoke3 only (OCR-specialised model)
+  screening_transcribe:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.1707
+    line_recall_fuzzy90: 0.6477
+    p50_ms: 19490
+glmocr_mlx_4bit:
+  family: glm_ocr
+  status: skipped
+  reason: user asked to skip the remaining models (2026-11-23)
+glmocr_mlx_bf16:
+  family: glm_ocr
+  status: skipped
+  reason: user asked to skip the remaining models (2026-11-23)
+minicpmocr_gguf_q8:
+  family: minicpm_ocr
+  status: skipped
+  skip_reason: user asked to skip the remaining models (2026-11-23)
+minicpmocr_gguf_q4:
+  family: minicpm_ocr
+  status: skipped
+  reason: user asked to skip the remaining models (2026-11-23)
+minicpm_jev_mlx_bf16:
+  family: minicpm_ocr_jev
+  status: evaluated_as_gate
+  reason: Jev has a classifier head, not an LM head; evaluated as the official Q8_0
+    GGUF via llama-server over Apple Vision regions (runs/main/router/jev_gate_applevision_accurate.json).
+    The MLX config was not used.
+paddleocrvl16_mlx_4bit:
+  family: paddleocr_vl_16
+  status: screened
+  weights_repo: mlx-community/PaddleOCR-VL-1.6-4bit
+  download:
+    path: <hf_cache>/models--mlx-community--PaddleOCR-VL-1.6-4bit/snapshots/c8987b277bdd8aaec8bd265d154f391bd03ad165
+    download_s: 0.1
+  extract_scope: smoke3 only (OCR-specialised model)
+  smoke_transcribe:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.657
+    line_recall_fuzzy90: 0.4946
+    p50_ms: 6259
+  smoke_extract:
+    n: 3
+    ok: 3
+    code_cer_mean: 1.0
+    line_recall_fuzzy90: 0.3075
+    p50_ms: 5802
+  screening_transcribe:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.4224
+    line_recall_fuzzy90: 0.4889
+    p50_ms: 6172
+paddleocrvl16_mlx_5bit:
+  family: paddleocr_vl_16
+  status: skipped
+  reason: user asked to skip the remaining models (2026-11-23)
+lightonocr3_08b_mlx_bf16:
+  family: lightonocr_3
+  status: holdout_400
+  weights_repo: lightonai/LightOnOCR-3-0.8B
+  download:
+    path: <hf_cache>/models--lightonai--LightOnOCR-3-0.8B/snapshots/36d8636925327c671bd8e479c517a004f7566bd9
+    download_s: 284.5
+  extract_scope: smoke3 only (OCR-specialised model)
+  smoke_transcribe:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.0925
+    line_recall_fuzzy90: 0.4304
+    p50_ms: 16255
+  smoke_extract:
+    n: 3
+    ok: 3
+    code_cer_mean: 0.9395
+    line_recall_fuzzy90: 0.4636
+    p50_ms: 18908
+  screening_transcribe:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.0937
+    line_recall_fuzzy90: 0.4373
+    p50_ms: 13541
+  holdout: 400/400 complete
+hunyuanocr_mlx_bf16:
+  family: hunyuan_ocr
+  status: skipped
+  skip_reason: user asked to skip the remaining models (2026-11-23)
+deepseekocr2_mlx_4bit:
+  family: deepseek_ocr_2
+  status: skipped
+  weights_repo: mlx-community/DeepSeek-OCR-2-4bit
+  download:
+    path: <hf_cache>/models--mlx-community--DeepSeek-OCR-2-4bit/snapshots/378131e9d1a6fb1fa2e130d2e81e46ada0a2c10d
+    download_s: 297.2
+  extract_scope: smoke3 only (OCR-specialised model)
+  error: 'FileNotFoundError: [Errno 2] No such file or directory: ''/Users/evin/natively-cluely-ai-assistant/natively-vision-bench/runs/main/raw/deepseekocr2_mlx_4bit__transcribe.jsonl'''
+  tb: "Traceback (most recent call last):\n  File \"/Users/evin/natively-cluely-ai-assistant/natively-vision-bench/scripts/drive_queue.py\"\
+    , line 186, in main\n    res[f\"screening_{task}\"] = smoke_score(f)\n       \
+    \                        ^^^^^^^^^^^^^^\n  File \"/Users/evin/natively-cluely-ai-assistant/natively-vision-bench/scripts/drive_queue.py\"\
+    , line 72, in smoke_score\n    out = score_file(run_file, RUNS / \"main\" / \"\
+    metrics\")\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File\
+    \ \"/Users/evin/natively-cluely-ai-assistant/natively-vision-bench/src/natively_bench/score.py\"\
+    , line 280, in score_file\n    out[\"code\"] = code_from_record(g, v[\"record\"\
+    ])\n                           ^^^^^^^^^^^^^^^^\n  File \"/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py\"\
+    , line 1027, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors)\
+    \ as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File\
+    \ \"/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py\"\
+    , line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors,\
+    \ newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\
+    FileNotFoundError: [Errno 2] No such file or directory: '/Users/evin/natively-cluely-ai-assistant/natively-vision-bench/runs/main/raw/deepseekocr2_mlx_4bit__transcribe.jsonl'\n"
+  skip_reason: user asked to skip the remaining models (2026-11-23)
+deepseekocr2_mlx_8bit:
+  family: deepseek_ocr_2
+  status: skipped
+  reason: user asked to skip the remaining models (2026-11-23)
+granitedocling_mlx:
+  family: granite_docling
+  status: screened
+  weights_repo: ibm-granite/granite-docling-258M-mlx
+  download:
+    path: <hf_cache>/models--ibm-granite--granite-docling-258M-mlx/snapshots/e9939db25d2f296c8678d0491c4609a8c596c50a
+    download_s: 61.2
+  extract_scope: smoke3 only (OCR-specialised model)
+  smoke_transcribe:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.7107
+    line_recall_fuzzy90: 0.0564
+    p50_ms: 4342
+  smoke_extract:
+    n: 3
+    ok: 3
+    code_cer_mean: 1.0
+    line_recall_fuzzy90: 0.0
+    p50_ms: 5523
+  screening_transcribe:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.8272
+    line_recall_fuzzy90: 0.0863
+    p50_ms: 5091
+dolphin_hf_mps:
+  family: dolphin
+  status: skipped
+  skip_reason: user asked to skip the remaining models (2026-11-23)
+teleocr_mlx_bf16:
+  family: teleocr
+  status: error
+  weights_repo: XingChen-AGI/TeleOCR
+  download:
+    path: <hf_cache>/models--XingChen-AGI--TeleOCR/snapshots/a32e21d4f766317a6f42f341be57d374362bf843
+    download_s: 294.7
+  extract_scope: smoke3 only (OCR-specialised model)
+  error: 'FileNotFoundError: [Errno 2] No such file or directory: ''/Users/evin/natively-cluely-ai-assistant/natively-vision-bench/runs/main/raw/teleocr_mlx_bf16__transcribe.jsonl'''
+  tb: "Traceback (most recent call last):\n  File \"/Users/evin/natively-cluely-ai-assistant/natively-vision-bench/scripts/drive_queue.py\"\
+    , line 186, in main\n    set_status(cid, screening_extract_skipped=f\"smoke JSON\
+    \ valid {sum(jv)}/{len(jv)} < 50%\")\n                           ^^^^^^^^^^^^^^\n\
+    \  File \"/Users/evin/natively-cluely-ai-assistant/natively-vision-bench/scripts/drive_queue.py\"\
+    , line 72, in smoke_score\n    out = score_file(run_file, RUNS / \"main\" / \"\
+    metrics\")\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File\
+    \ \"/Users/evin/natively-cluely-ai-assistant/natively-vision-bench/src/natively_bench/score.py\"\
+    , line 280, in score_file\n    def score_row(row: dict) -> dict:\n           \
+    \                           \n  File \"/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py\"\
+    , line 1027, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors)\
+    \ as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File\
+    \ \"/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py\"\
+    , line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors,\
+    \ newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\
+    FileNotFoundError: [Errno 2] No such file or directory: '/Users/evin/natively-cluely-ai-assistant/natively-vision-bench/runs/main/raw/teleocr_mlx_bf16__transcribe.jsonl'\n"
+ovisocr2_mlx_bf16:
+  family: ovisocr2
+  status: screened
+  weights_repo: ATH-MaaS/OvisOCR2
+  download:
+    path: <hf_cache>/models--ATH-MaaS--OvisOCR2/snapshots/cbdede82e048659b83310476ff807da825f8fe78
+    download_s: 171.4
+  extract_scope: smoke3 only (OCR-specialised model)
+  smoke_transcribe:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.1917
+    line_recall_fuzzy90: 0.5732
+    p50_ms: 10700
+  smoke_extract:
+    n: 3
+    ok: 3
+    code_cer_mean: 1.0
+    line_recall_fuzzy90: 0.7112
+    p50_ms: 4880
+  screening_transcribe:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.1872
+    line_recall_fuzzy90: 0.6314
+    p50_ms: 10199
+mineru25pro_mlx_bf16:
+  family: mineru25_pro
+  status: screened
+  weights_repo: opendatalab/MinerU2.5-Pro-2605-1.2B
+  download:
+    path: <hf_cache>/models--opendatalab--MinerU2.5-Pro-2605-1.2B/snapshots/08aaea840498d49ce16247b6263196cf02814885
+    download_s: 214.1
+  extract_scope: smoke3 only (OCR-specialised model)
+  smoke_transcribe:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.5061
+    line_recall_fuzzy90: 0.2861
+    p50_ms: 12108
+  smoke_extract:
+    n: 3
+    ok: 3
+    code_cer_mean: 1.0
+    line_recall_fuzzy90: 0.25
+    p50_ms: 7815
+  screening_transcribe:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.6563
+    line_recall_fuzzy90: 0.2451
+    p50_ms: 12592
+qwen35_08b_mlx_4bit:
+  family: qwen35_08b
+  status: screened
+  weights_repo: mlx-community/Qwen3.5-0.8B-4bit
+  error: 'ValueError: ''/Volumes/ExternalSSD/natively-vision-bench-data/hf_cache/hub/models--mlx-community--Qwen3.5-0.8B-4bit/snapshots/da28692b5f139cb0ec58a356b437486b7dac7462''
+    is not in the subpath of ''/Users/evin/natively-cluely-ai-assistant/natively-vision-bench/.data/hf_cache/hub'''
+  download:
+    path: <hf_cache>/models--mlx-community--Qwen3.5-0.8B-4bit/snapshots/da28692b5f139cb0ec58a356b437486b7dac7462
+    download_s: 0.0
+  smoke_transcribe:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.3929
+    line_recall_fuzzy90: 0.6059
+    p50_ms: 8265
+  smoke_extract:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.4025
+    line_recall_fuzzy90: 0.034
+    p50_ms: 10754
+  screening_transcribe:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.4019
+    line_recall_fuzzy90: 0.6118
+    p50_ms: 8541
+  screening_extract:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.5789
+    line_recall_fuzzy90: 0.0492
+    p50_ms: 10939
+qwen35_08b_mlx_8bit:
+  family: qwen35_08b
+  status: skipped
+  reason: user asked to skip the remaining models (2026-11-23)
+qwen35_08b_mlx_bf16:
+  family: qwen35_08b
+  status: skipped
+  reason: user asked to skip the remaining models (2026-11-23)
+qwen35_2b_mlx_4bit:
+  family: qwen35_2b
+  status: screened
+  weights_repo: mlx-community/Qwen3.5-2B-4bit
+  download:
+    path: <hf_cache>/models--mlx-community--Qwen3.5-2B-4bit/snapshots/674aaa7240b91e8012fcad5d791b7dfe5ba90207
+    download_s: 198.2
+  smoke_transcribe:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.4505
+    line_recall_fuzzy90: 0.6419
+    p50_ms: 18615
+  smoke_extract:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.1712
+    line_recall_fuzzy90: 0.0673
+    p50_ms: 20800
+  screening_transcribe:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.312
+    line_recall_fuzzy90: 0.6423
+    p50_ms: 18944
+  screening_extract:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.4243
+    line_recall_fuzzy90: 0.0796
+    p50_ms: 27064
+qwen35_2b_mlx_8bit:
+  family: qwen35_2b
+  status: skipped
+  reason: user asked to skip the remaining models (2026-11-23)
+qwen35_2b_mlx_bf16:
+  family: qwen35_2b
+  status: skipped
+  reason: user asked to skip the remaining models (2026-11-23)
+qwen35_4b_mlx_4bit:
+  family: qwen35_4b
+  status: screened
+  weights_repo: mlx-community/Qwen3.5-4B-4bit
+  download:
+    path: <hf_cache>/models--mlx-community--Qwen3.5-4B-4bit/snapshots/0e7ffd5c629ef7719d4cbc04069232580bfa9d9c
+    download_s: 534.6
+  smoke_transcribe:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.2198
+    line_recall_fuzzy90: 0.6021
+    p50_ms: 23627
+  smoke_extract:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.0243
+    line_recall_fuzzy90: 0.1243
+    p50_ms: 38722
+  screening_transcribe:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.2112
+    line_recall_fuzzy90: 0.6373
+    p50_ms: 24912
+  screening_extract:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.1343
+    line_recall_fuzzy90: 0.1085
+    p50_ms: 37287
+lfm2vl450m_mlx_4bit:
+  family: lfm2_vl_450m
+  status: screened_partial
+  weights_repo: mlx-community/LFM2-VL-450M-4bit
+  download:
+    path: <hf_cache>/models--mlx-community--LFM2-VL-450M-4bit/snapshots/e3577e940f4dc756477245f8b5e01b2acaaab784
+    download_s: 68.4
+  smoke_transcribe:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.8361
+    line_recall_fuzzy90: 0.1574
+    p50_ms: 2816
+  smoke_extract:
+    n: 24
+    ok: 24
+    code_cer_mean: 1.0
+    line_recall_fuzzy90: 0.0187
+    p50_ms: 3708
+  screening_extract_skipped: smoke JSON valid 11/24 < 50%
+  screening_transcribe:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.7814
+    line_recall_fuzzy90: 0.1293
+    p50_ms: 2983
+  note: screening transcribe complete (120); extract smoke only; queue stopped by
+    user
+lfm25vl16b_mlx_4bit:
+  family: lfm25_vl_16b
+  status: screened
+  weights_repo: mlx-community/LFM2.5-VL-1.6B-4bit
+  download:
+    path: <hf_cache>/models--mlx-community--LFM2.5-VL-1.6B-4bit/snapshots/2a53fd7871a8f23c9d4427cf7a8d0dbb2e267605
+    download_s: 269.5
+  smoke_transcribe:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.527
+    line_recall_fuzzy90: 0.4627
+    p50_ms: 7715
+  smoke_extract:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.8316
+    line_recall_fuzzy90: 0.0236
+    p50_ms: 10524
+  screening_transcribe:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.4075
+    line_recall_fuzzy90: 0.4857
+    p50_ms: 7860
+  screening_extract:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.8705
+    line_recall_fuzzy90: 0.0236
+    p50_ms: 10519
+lfm25vl16b_gguf_q8:
+  family: lfm25_vl_16b
+  status: skipped
+  skip_reason: user asked to skip the remaining models (2026-11-23)
+smolvlm2_256m_mlx:
+  family: smolvlm2_256m
+  status: skipped
+  weights_repo: mlx-community/SmolVLM2-256M-Video-Instruct-mlx
+  download:
+    path: <hf_cache>/models--mlx-community--SmolVLM2-256M-Video-Instruct-mlx/snapshots/79901655c1a3d7ed6646c91325e3fde47e40e611
+    download_s: 85.8
+  skip_reason: user asked to skip the remaining models (2026-11-23)
+florence2_base_hf:
+  family: florence2_base
+  status: skipped
+  skip_reason: user asked to skip the remaining models (2026-11-23)
+florence2_large_hf:
+  family: florence2_large
+  status: skipped
+  skip_reason: user asked to skip the remaining models (2026-11-23)
+moondream2_hf:
+  family: moondream2
+  status: skipped
+  skip_reason: user asked to skip the remaining models (2026-11-23)
+fastvlm_05b_mlx:
+  family: fastvlm_05b
+  status: skipped
+  skip_reason: user asked to skip the remaining models (2026-11-23)
+fastvlm_15b_mlx:
+  family: fastvlm_15b
+  status: skipped
+  reason: user asked to skip the remaining models (2026-11-23)
+gemini38flash_api:
+  family: gemini_38_flash
+  status: blocked
+  reason: GEMINI_API_KEY not set; cloud baseline unrun (commands in README)
+mirage_sdk_tiles:
+  weights_repo: null
+  status: screened
+  smoke_native:
+    n: 24
+    ok: 24
+    code_cer_mean: 0.6546
+    line_recall_fuzzy90: 0.6113
+    p50_ms: 744
+  screening_native:
+    n: 120
+    ok: 120
+    code_cer_mean: 0.6343
+    line_recall_fuzzy90: 0.6004
+    p50_ms: 801
+teleocr_hf_mps:
+  status: skipped
+  skip_reason: user asked to skip the remaining models (2026-11-23)
+mirage_dense:
+  status: screened
+  family: mirage
+mirage_dense_c01:
+  status: holdout_400
+  family: mirage
+  holdout: 400/400 complete
+mirage_dense_tiles:
+  status: screened
+  family: mirage
+mirage_dense_c01_tiles:
+  status: screened
+  family: mirage

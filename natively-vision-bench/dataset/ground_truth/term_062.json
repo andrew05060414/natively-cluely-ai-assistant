@@ -1,0 +1,100 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_062",
+ "scenario": "terminal",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_term_062",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_062.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "7ef72adae2c439591cb4378798c19a16f88d0650567dc7a84792e887f11ade51",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal",
+  "stack_trace"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": "menlo",
+  "code_px": 14,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    2,
+    62,
+    2558,
+    1598
+   ],
+   "text": "dev@buildbox ~/ledger % node src/index.js\nTypeError: Cannot read properties of undefined (reading 'map')\n    at renderRows (/app/src/table.js:23:18)\n    at Object.<anonymous> (/app/src/index.js:9:1)\n    at Module._compile (node:internal/modules/cjs/loader:1554:14)\nNode.js v22.11.0",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 142×44",
+  "dev@buildbox ~/ledger % node src/index.js",
+  "TypeError: Cannot read properties of undefined (reading 'map')",
+  "    at renderRows (/app/src/table.js:23:18)",
+  "    at Object.<anonymous> (/app/src/index.js:9:1)",
+  "    at Module._compile (node:internal/modules/cjs/loader:1554:14)",
+  "Node.js v22.11.0"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "node_trace"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_node_trace",
+   "type": "diagnosis",
+   "question": "Which file and line:column is the top stack frame?",
+   "answer": "/app/src/table.js:23:18",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "/app/src/table.js:23:18"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_010",
+ "scenario": "math",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_math_010",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_010.png",
+  "width": 2560,
+  "height": 1440,
+  "sha256": "1a2f469d1c52885bbe8a64c7f3f5752a84bb8618303f209dc5c998d90d239268",
+  "viewport": "1440p",
+  "dpr": 1
+ },
+ "screen_type": "table",
+ "screen_subtypes": [
+  "complexity"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "table",
+   "bbox": [
+    0,
+    30,
+    2560,
+    298
+   ],
+   "text": "Complexity cheat sheet\nAlgorithm\nTime\nSpace\nDijkstra (heap)\nO((V + E) log V)\nO(V)\nUnion-Find (α)\nO(α(n))\nO(n)\nFloyd–Warshall\nO(V^3)\nO(V^2)\nMerge sort\nO(n log n)\nO(n)\nQuicksort (avg)\nO(n log n)\nO(log n)",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Complexity cheat sheet",
+  "Algorithm",
+  "Time",
+  "Space",
+  "Dijkstra (heap)",
+  "O((V + E) log V)",
+  "O(V)",
+  "Union-Find (α)",
+  "O(α(n))",
+  "O(n)",
+  "Floyd–Warshall",
+  "O(V^3)",
+  "O(V^2)",
+  "Merge sort",
+  "O(n log n)",
+  "O(n)",
+  "Quicksort (avg)",
+  "O(n log n)",
+  "O(log n)"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "cells": [
+    [
+     "Algorithm",
+     "Time",
+     "Space"
+    ],
+    [
+     "Dijkstra (heap)",
+     "O((V + E) log V)",
+     "O(V)"
+    ],
+    [
+     "Union-Find (α)",
+     "O(α(n))",
+     "O(n)"
+    ],
+    [
+     "Floyd–Warshall",
+     "O(V^3)",
+     "O(V^2)"
+    ],
+    [
+     "Merge sort",
+     "O(n log n)",
+     "O(n)"
+    ],
+    [
+     "Quicksort (avg)",
+     "O(n log n)",
+     "O(log n)"
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {
+  "math_extra": {
+   "table": [
+    [
+     "Algorithm",
+     "Time",
+     "Space"
+    ],
+    [
+     "Dijkstra (heap)",
+     "O((V + E) log V)",
+     "O(V)"
+    ],
+    [
+     "Union-Find (α)",
+     "O(α(n))",
+     "O(n)"
+    ],
+    [
+     "Floyd–Warshall",
+     "O(V^3)",
+     "O(V^2)"
+    ],
+    [
+     "Merge sort",
+     "O(n log n)",
+     "O(n)"
+    ],
+    [
+     "Quicksort (avg)",
+     "O(n log n)",
+     "O(log n)"
+    ]
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "cx",
+   "type": "table",
+   "question": "What time complexity is listed for Dijkstra (heap)?",
+   "answer": "O((V + E) log V)",
+   "answer_type": "math",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

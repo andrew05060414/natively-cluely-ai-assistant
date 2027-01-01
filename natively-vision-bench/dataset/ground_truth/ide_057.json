@@ -1,0 +1,458 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_057",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_057",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_057.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "8922e74410021ef17cc926b8381f5c22a8ba126124d3075f0e880226ad209e78",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "xcode",
+  "mono_font": "andale",
+  "code_px": 16,
+  "ui_font": null,
+  "skin": null,
+  "application": "Xcode-style IDE",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    48,
+    0,
+    374,
+    1080
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    374,
+    58,
+    1920,
+    819
+   ],
+   "text": "import Foundation\nactor Throttle {\nMissing return statement\n    private var last: [String: Date] = [:]\n    private let window: TimeInterval\n    init(window: TimeInterval = 0.75) {\n        self.window = window\n    }\n    func allow(_ key: String, now: Date = .now) -> Bool {\n        if let prev = last[key], now.timeIntervalSince(prev) < window {\n            return false\n        }\n        last[key] = now\n        return true\n    }\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "swift"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    374,
+    819,
+    1920,
+    1056
+   ],
+   "text": "PROBLEMS\nThrottle.swift:3  Missing return statement",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    374,
+    0,
+    1920,
+    36
+   ],
+   "text": "package.json\nThrottle.swift\nsession.ts",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    374,
+    1056,
+    1920,
+    1080
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nSwift",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Sources › App › Throttle.swift",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "import Foundation",
+  "actor Throttle {",
+  "Missing return statement",
+  "    private var last: [String: Date] = [:]",
+  "    private let window: TimeInterval",
+  "    init(window: TimeInterval = 0.75) {",
+  "        self.window = window",
+  "    }",
+  "    func allow(_ key: String, now: Date = .now) -> Bool {",
+  "        if let prev = last[key], now.timeIntervalSince(prev) < window {",
+  "            return false",
+  "        }",
+  "        last[key] = now",
+  "        return true",
+  "    }",
+  "}",
+  "PROBLEMS",
+  "Throttle.swift:3  Missing return statement",
+  "package.json",
+  "Throttle.swift",
+  "session.ts",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "Swift"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "swift",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "import Foundation",
+     "visible_text": "import Foundation",
+     "state": "full",
+     "bbox": [
+      425.2,
+      61,
+      588.4,
+      79
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 3,
+     "text": "actor Throttle {",
+     "visible_text": "actor Throttle {",
+     "state": "full",
+     "bbox": [
+      425.2,
+      109,
+      578.8,
+      127
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    private var last: [String: Date] = [:]",
+     "visible_text": "    private var last: [String: Date] = [:]",
+     "state": "full",
+     "bbox": [
+      463.6,
+      133,
+      828.6,
+      151
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    private let window: TimeInterval",
+     "visible_text": "    private let window: TimeInterval",
+     "state": "full",
+     "bbox": [
+      463.6,
+      157,
+      770.9,
+      175
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 7,
+     "text": "    init(window: TimeInterval = 0.75) {",
+     "visible_text": "    init(window: TimeInterval = 0.75) {",
+     "state": "full",
+     "bbox": [
+      463.6,
+      205,
+      799.7,
+      223
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "        self.window = window",
+     "visible_text": "        self.window = window",
+     "state": "full",
+     "bbox": [
+      502,
+      229,
+      694.1,
+      247
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      463.6,
+      253,
+      473.2,
+      271
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 11,
+     "text": "    func allow(_ key: String, now: Date = .now) -> Bool {",
+     "visible_text": "    func allow(_ key: String, now: Date = .now) -> Bool {",
+     "state": "full",
+     "bbox": [
+      463.6,
+      301,
+      972.6,
+      319
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "        if let prev = last[key], now.timeIntervalSince(prev) < window {",
+     "visible_text": "        if let prev = last[key], now.timeIntervalSince(prev) < window {",
+     "state": "full",
+     "bbox": [
+      502,
+      325,
+      1107,
+      343
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "            return false",
+     "visible_text": "            return false",
+     "state": "full",
+     "bbox": [
+      540.4,
+      349,
+      655.6,
+      367
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      502,
+      373,
+      511.6,
+      391
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "        last[key] = now",
+     "visible_text": "        last[key] = now",
+     "state": "full",
+     "bbox": [
+      502,
+      397,
+      646.1,
+      415
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "        return true",
+     "visible_text": "        return true",
+     "state": "full",
+     "bbox": [
+      502,
+      421,
+      607.6,
+      439
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      463.6,
+      445,
+      473.2,
+      463
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      425.2,
+      469,
+      434.8,
+      487
+     ]
+    }
+   ],
+   "text": "import Foundation\n\nactor Throttle {\n    private var last: [String: Date] = [:]\n    private let window: TimeInterval\n\n    init(window: TimeInterval = 0.75) {\n        self.window = window\n    }\n\n    func allow(_ key: String, now: Date = .now) -> Bool {\n        if let prev = last[key], now.timeIntervalSince(prev) < window {\n            return false\n        }\n        last[key] = now\n        return true\n    }\n}",
+   "strict_text": "import Foundation\n\nactor Throttle {\n    private var last: [String: Date] = [:]\n    private let window: TimeInterval\n\n    init(window: TimeInterval = 0.75) {\n        self.window = window\n    }\n\n    func allow(_ key: String, now: Date = .now) -> Bool {\n        if let prev = last[key], now.timeIntervalSince(prev) < window {\n            return false\n        }\n        last[key] = now\n        return true\n    }\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "package.json",
+   "Throttle.swift",
+   "session.ts"
+  ],
+  "active_tabs": [
+   "Throttle.swift"
+  ],
+  "buttons": [],
+  "errors": [
+   "Missing return statement"
+  ],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [
+   {
+    "line": 3,
+    "message": "Missing return statement",
+    "file": "Throttle.swift"
+   }
+  ],
+  "file_path": "Sources/App/Throttle.swift",
+  "start_line": 1
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 13 of the code exactly (without the line number).",
+   "answer": "return false",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 7 of the code exactly (without the line number).",
+   "answer": "init(window: TimeInterval = 0.75) {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "Throttle.swift",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diag",
+   "type": "diagnosis",
+   "question": "What diagnostic message is shown, and on which line? Answer as 'line N: message'.",
+   "answer": "line 3: Missing return statement",
+   "answer_type": "diag",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

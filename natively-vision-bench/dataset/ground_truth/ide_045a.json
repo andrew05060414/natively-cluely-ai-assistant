@@ -1,0 +1,352 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_045a",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_045",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_045a.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "20517e48cb849f388b1377fe96315e099ecca7c6d93e6aa74f19fa094bbd3a8d",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "xcode",
+  "mono_font": "sfmono",
+  "code_px": 13,
+  "ui_font": null,
+  "skin": null,
+  "application": "Visual Studio Code",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    48,
+    0,
+    374,
+    1080
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    374,
+    58,
+    1920,
+    819
+   ],
+   "text": "def parse_version(s: str) -> tuple[int, int, int] | None:\n    m = VERSION.fullmatch(s.strip())\n    if m is None:\n        return None\n    return int(m[1]), int(m[2]), int(m[3])\ndef mask_email(s: str) -> str:\n    user, _, host = s.partition(\"@\")\n    return user[:1] + \"***@\" + host if host else s\nUnused variable 'tmp'",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "python"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    374,
+    819,
+    1920,
+    1056
+   ],
+   "text": "PROBLEMS\nregex.py:17  Unused variable 'tmp'",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    374,
+    0,
+    1920,
+    36
+   ],
+   "text": "Throttle.swift\nmain.go\nregex.py",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    374,
+    1056,
+    1920,
+    1080
+   ],
+   "text": "main\nLn 11, Col 9\nUTF-8\nPython",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "src › utils › regex.py",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "def parse_version(s: str) -> tuple[int, int, int] | None:",
+  "    m = VERSION.fullmatch(s.strip())",
+  "    if m is None:",
+  "        return None",
+  "    return int(m[1]), int(m[2]), int(m[3])",
+  "def mask_email(s: str) -> str:",
+  "    user, _, host = s.partition(\"@\")",
+  "    return user[:1] + \"***@\" + host if host else s",
+  "Unused variable 'tmp'",
+  "PROBLEMS",
+  "regex.py:17  Unused variable 'tmp'",
+  "Throttle.swift",
+  "main.go",
+  "regex.py",
+  "main",
+  "Ln 11, Col 9",
+  "UTF-8",
+  "Python"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "python",
+   "lines": [
+    {
+     "ln": 8,
+     "text": "def parse_version(s: str) -> tuple[int, int, int] | None:",
+     "visible_text": "def parse_version(s: str) -> tuple[int, int, int] | None:",
+     "state": "full",
+     "bbox": [
+      415.6,
+      60,
+      861.8,
+      75
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "    m = VERSION.fullmatch(s.strip())",
+     "visible_text": "    m = VERSION.fullmatch(s.strip())",
+     "state": "full",
+     "bbox": [
+      446.9,
+      79.5,
+      697.4,
+      94.5
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "    if m is None:",
+     "visible_text": "    if m is None:",
+     "state": "full",
+     "bbox": [
+      446.9,
+      99,
+      548.7,
+      114
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "        return None",
+     "visible_text": "        return None",
+     "state": "full",
+     "bbox": [
+      478.2,
+      118.5,
+      564.3,
+      133.5
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "    return int(m[1]), int(m[2]), int(m[3])",
+     "visible_text": "    return int(m[1]), int(m[2]), int(m[3])",
+     "state": "full",
+     "bbox": [
+      446.9,
+      138,
+      744.4,
+      153
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 14,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 15,
+     "text": "def mask_email(s: str) -> str:",
+     "visible_text": "def mask_email(s: str) -> str:",
+     "state": "full",
+     "bbox": [
+      415.6,
+      196.5,
+      650.4,
+      211.5
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "    user, _, host = s.partition(\"@\")",
+     "visible_text": "    user, _, host = s.partition(\"@\")",
+     "state": "full",
+     "bbox": [
+      446.9,
+      216,
+      697.4,
+      231
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "    return user[:1] + \"***@\" + host if host else s",
+     "visible_text": "    return user[:1] + \"***@\" + host if host else s",
+     "state": "full",
+     "bbox": [
+      446.9,
+      235.5,
+      807,
+      250.5
+     ]
+    }
+   ],
+   "text": "def parse_version(s: str) -> tuple[int, int, int] | None:\n    m = VERSION.fullmatch(s.strip())\n    if m is None:\n        return None\n    return int(m[1]), int(m[2]), int(m[3])\n\n\ndef mask_email(s: str) -> str:\n    user, _, host = s.partition(\"@\")\n    return user[:1] + \"***@\" + host if host else s",
+   "strict_text": "def parse_version(s: str) -> tuple[int, int, int] | None:\n    m = VERSION.fullmatch(s.strip())\n    if m is None:\n        return None\n    return int(m[1]), int(m[2]), int(m[3])\n\n\ndef mask_email(s: str) -> str:\n    user, _, host = s.partition(\"@\")\n    return user[:1] + \"***@\" + host if host else s",
+   "visible_line_numbers": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "Throttle.swift",
+   "main.go",
+   "regex.py"
+  ],
+  "active_tabs": [
+   "regex.py"
+  ],
+  "buttons": [],
+  "errors": [
+   "Unused variable 'tmp'"
+  ],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [
+   {
+    "line": 17,
+    "message": "Unused variable 'tmp'",
+    "file": "regex.py"
+   }
+  ],
+  "file_path": "src/utils/regex.py",
+  "start_line": 8
+ },
+ "mutation": null,
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 9 of the code exactly (without the line number).",
+   "answer": "m = VERSION.fullmatch(s.strip())",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 12 of the code exactly (without the line number).",
+   "answer": "return int(m[1]), int(m[2]), int(m[3])",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "regex.py",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diag",
+   "type": "diagnosis",
+   "question": "What diagnostic message is shown, and on which line? Answer as 'line N: message'.",
+   "answer": "line 17: Unused variable 'tmp'",
+   "answer_type": "diag",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

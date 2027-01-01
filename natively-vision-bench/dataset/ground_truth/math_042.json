@@ -1,0 +1,117 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_042",
+ "scenario": "math",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_math_042",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_042.png",
+  "width": 2560,
+  "height": 1440,
+  "sha256": "78935e371bc0e72f2cc46dae76b8716cb0fb27c11883ae8a654473e0a5661222",
+  "viewport": "1440p",
+  "dpr": 1
+ },
+ "screen_type": "math",
+ "screen_subtypes": [
+  "equations"
+ ],
+ "render": {
+  "theme": "sepia",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "equations",
+   "bbox": [
+    0,
+    30,
+    2560,
+    398
+   ],
+   "text": "Formula sheet\n(1)  eiπ + 1 = 0\n(2)  C(n, k) = n!k! (n−k)!\n(3)  σ = √( 1N ∑ (xi − μ)2 )\n(4)  log2(1024) = 10\n(5)  λmax ≥ 0.75 · Δ\n(6)  ∑i=1n i = n(n+1)2",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Formula sheet",
+  "(1)  eiπ + 1 = 0",
+  "(2)  C(n, k) = n!k! (n−k)!",
+  "(3)  σ = √( 1N ∑ (xi − μ)2 )",
+  "(4)  log2(1024) = 10",
+  "(5)  λmax ≥ 0.75 · Δ",
+  "(6)  ∑i=1n i = n(n+1)2"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [
+  {
+   "index": 1,
+   "linear": "e^{iπ} + 1 = 0"
+  },
+  {
+   "index": 2,
+   "linear": "C(n, k) = n! / (k! (n-k)!)"
+  },
+  {
+   "index": 3,
+   "linear": "σ = sqrt((1/N) sum (x_i - μ)^2)"
+  },
+  {
+   "index": 4,
+   "linear": "log_2(1024) = 10"
+  },
+  {
+   "index": 5,
+   "linear": "λ_max ≥ 0.75 · Δ"
+  },
+  {
+   "index": 6,
+   "linear": "sum_{i=1}^{n} i = n(n+1)/2"
+  }
+ ],
+ "extra": {
+  "math_extra": {}
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "eq",
+   "type": "exact_reading",
+   "question": "Write equation (1) in plain text.",
+   "answer": "e^{iπ} + 1 = 0",
+   "answer_type": "math",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

@@ -1,0 +1,370 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_003",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_003",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_003.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "7c1663274278ee3e1037526c34b963c6d1a50e575066dbf54518bae0545c7830",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "solarized",
+  "mono_font": "sfmono",
+  "code_px": 11,
+  "ui_font": "system",
+  "skin": "casetabs",
+  "application": "AlgoLab",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    729,
+    1080
+   ],
+   "text": "2095. Kth Quiet Hour\nHard\nlevels[i] is the noise level during hour i. An hour is quiet when its level is strictly below every level within distance d on both sides (missing neighbours are ignored). Return the index of the k-th quiet hour, counting from 1, or -1 if there are fewer than k.\nExample 1:\nInput: levels = [5,2,6,1,7,3,8], d = 1, k = 2\nOutput: 3\nExample 2:\nInput: levels = [1,1,1], d = 1, k = 1\nOutput: -1\nConstraints:\n1 <= levels.length <= 10^5\n1 <= d <= 50\n1 <= k <= 10^5",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    729,
+    82,
+    1920,
+    687
+   ],
+   "text": "def kth_quiet(levels, d, k):\n    n = len(levels)\n    for i in range(n):\n        lo, hi = max(0, i - d), min(n, i + d + 1)\n        if all(levels[i] < levels[j] for j in range(lo, hi) if j != i):\n            k -= 1\n            if k == 0:\n                return i\n    return -1",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "python"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    729,
+    687,
+    1920,
+    1080
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nlevels =\n[1,1,1]\nd =\n1\nk =\n1\nExpected Output\n-1",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "AlgoLab",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "Python3",
+  "Auto",
+  "2095. Kth Quiet Hour",
+  "Hard",
+  "levels[i] is the noise level during hour i. An hour is quiet when its level is strictly below every level within distance d on both sides (missing neighbours are ignored). Return the index of the k-th quiet hour, counting from 1, or -1 if there are fewer than k.",
+  "Example 1:",
+  "Input: levels = [5,2,6,1,7,3,8], d = 1, k = 2",
+  "Output: 3",
+  "Example 2:",
+  "Input: levels = [1,1,1], d = 1, k = 1",
+  "Output: -1",
+  "Constraints:",
+  "1 <= levels.length <= 10^5",
+  "1 <= d <= 50",
+  "1 <= k <= 10^5",
+  "def kth_quiet(levels, d, k):",
+  "    n = len(levels)",
+  "    for i in range(n):",
+  "        lo, hi = max(0, i - d), min(n, i + d + 1)",
+  "        if all(levels[i] < levels[j] for j in range(lo, hi) if j != i):",
+  "            k -= 1",
+  "            if k == 0:",
+  "                return i",
+  "    return -1",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "levels =",
+  "[1,1,1]",
+  "d =",
+  "1",
+  "k =",
+  "1",
+  "Expected Output",
+  "-1"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "python",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "def kth_quiet(levels, d, k):",
+     "visible_text": "def kth_quiet(levels, d, k):",
+     "state": "full",
+     "bbox": [
+      764.2,
+      89,
+      949.7,
+      102
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    n = len(levels)",
+     "visible_text": "    n = len(levels)",
+     "state": "full",
+     "bbox": [
+      790.7,
+      105.5,
+      890.1,
+      118.5
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    for i in range(n):",
+     "visible_text": "    for i in range(n):",
+     "state": "full",
+     "bbox": [
+      790.7,
+      122,
+      909.9,
+      135
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        lo, hi = max(0, i - d), min(n, i + d + 1)",
+     "visible_text": "        lo, hi = max(0, i - d), min(n, i + d + 1)",
+     "state": "full",
+     "bbox": [
+      817.2,
+      138.5,
+      1088.8,
+      151.5
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        if all(levels[i] < levels[j] for j in range(lo, hi) if j != i):",
+     "visible_text": "        if all(levels[i] < levels[j] for j in range(lo, hi) if j != i):",
+     "state": "full",
+     "bbox": [
+      817.2,
+      155,
+      1234.5,
+      168
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "            k -= 1",
+     "visible_text": "            k -= 1",
+     "state": "full",
+     "bbox": [
+      843.7,
+      171.5,
+      883.4,
+      184.5
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "            if k == 0:",
+     "visible_text": "            if k == 0:",
+     "state": "full",
+     "bbox": [
+      843.7,
+      188,
+      909.9,
+      201
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "                return i",
+     "visible_text": "                return i",
+     "state": "full",
+     "bbox": [
+      870.2,
+      204.5,
+      923.2,
+      217.5
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "    return -1",
+     "visible_text": "    return -1",
+     "state": "full",
+     "bbox": [
+      790.7,
+      221,
+      850.3,
+      234
+     ]
+    }
+   ],
+   "text": "def kth_quiet(levels, d, k):\n    n = len(levels)\n    for i in range(n):\n        lo, hi = max(0, i - d), min(n, i + d + 1)\n        if all(levels[i] < levels[j] for j in range(lo, hi) if j != i):\n            k -= 1\n            if k == 0:\n                return i\n    return -1",
+   "strict_text": "def kth_quiet(levels, d, k):\n    n = len(levels)\n    for i in range(n):\n        lo, hi = max(0, i - d), min(n, i + d + 1)\n        if all(levels[i] < levels[j] for j in range(lo, hi) if j != i):\n            k -= 1\n            if k == 0:\n                return i\n    return -1",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "2095. Kth Quiet Hour",
+  "difficulty": "Hard",
+  "statement": "levels[i] is the noise level during hour i. An hour is quiet when its level is strictly below every level within distance d on both sides (missing neighbours are ignored). Return the index of the k-th quiet hour, counting from 1, or -1 if there are fewer than k.",
+  "constraints": [
+   "1 <= levels.length <= 10^5",
+   "1 <= d <= 50",
+   "1 <= k <= 10^5"
+  ],
+  "examples": [
+   {
+    "input": "levels = [5,2,6,1,7,3,8], d = 1, k = 2",
+    "output": "3"
+   },
+   {
+    "input": "levels = [1,1,1], d = 1, k = 1",
+    "output": "-1"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "levels = [1,1,1], d = 1, k = 1",
+   "expected_output": "-1",
+   "actual_output": null,
+   "status": "unknown",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2"
+  ],
+  "active_tabs": [
+   "Case 2"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "unknown",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": false
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 5 of the code exactly (without the line number).",
+   "answer": "if all(levels[i] < levels[j] for j in range(lo, hi) if j != i):",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 2 of the code exactly (without the line number).",
+   "answer": "n = len(levels)",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "-1",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "not run",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Python3",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "predict",
+   "type": "predict_output",
+   "question": "Using exactly the code shown (including any bugs), what does kth_quiet([1,1,1], 1, 1) return?",
+   "answer": "-1",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

@@ -1,0 +1,433 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_067",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_067",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_067.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "01e7e0c6ae0c8696f54064cdc530738a637fa82738ade384ed7ed3cbee252b96",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "github",
+  "mono_font": "monaco",
+  "code_px": 16,
+  "ui_font": "system",
+  "skin": "casetabs",
+  "application": "AlgoLab",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    729,
+    1080
+   ],
+   "text": "2630. Pair Sum Under Limit\nMedium\nGiven an integer array nums and an integer limit, return the number of index pairs (i, j) with i < j such that nums[i] + nums[j] < limit.\nExample 1:\nInput: nums = [1,5,3,2], limit = 6\nOutput: 3\nExample 2:\nInput: nums = [-1,0,2,3], limit = 2\nOutput: 2\nExample 3:\nInput: nums = [4,4,4], limit = 8\nOutput: 0\nConstraints:\n2 <= nums.length <= 10^5\n-10^9 <= nums[i], limit <= 10^9",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    729,
+    82,
+    1920,
+    687
+   ],
+   "text": "function countPairs(nums: number[], limit: number): number {\n  const a = [...nums].sort((x, y) => x - y);\n  let i = 0, j = a.length - 1, count = 0;\n  while (i < j) {\n    if (a[i] + a[j] < limit) {\n      count += j - i;\n      i++;\n    } else {\n      j--;\n    }\n  }\n  return count;\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "typescript"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    729,
+    687,
+    1920,
+    1080
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nnums =\n[-1,0,2,3]\nlimit =\n2\nExpected Output\n2\nWrong Answer\nOutput\n4",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "AlgoLab",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "TypeScript",
+  "Auto",
+  "2630. Pair Sum Under Limit",
+  "Medium",
+  "Given an integer array nums and an integer limit, return the number of index pairs (i, j) with i < j such that nums[i] + nums[j] < limit.",
+  "Example 1:",
+  "Input: nums = [1,5,3,2], limit = 6",
+  "Output: 3",
+  "Example 2:",
+  "Input: nums = [-1,0,2,3], limit = 2",
+  "Output: 2",
+  "Example 3:",
+  "Input: nums = [4,4,4], limit = 8",
+  "Output: 0",
+  "Constraints:",
+  "2 <= nums.length <= 10^5",
+  "-10^9 <= nums[i], limit <= 10^9",
+  "function countPairs(nums: number[], limit: number): number {",
+  "  const a = [...nums].sort((x, y) => x - y);",
+  "  let i = 0, j = a.length - 1, count = 0;",
+  "  while (i < j) {",
+  "    if (a[i] + a[j] < limit) {",
+  "      count += j - i;",
+  "      i++;",
+  "    } else {",
+  "      j--;",
+  "    }",
+  "  }",
+  "  return count;",
+  "}",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "nums =",
+  "[-1,0,2,3]",
+  "limit =",
+  "2",
+  "Expected Output",
+  "2",
+  "Wrong Answer",
+  "Output",
+  "4"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "typescript",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "function countPairs(nums: number[], limit: number): number {",
+     "visible_text": "function countPairs(nums: number[], limit: number): number {",
+     "state": "full",
+     "bbox": [
+      780.2,
+      90,
+      1356.4,
+      110
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "  const a = [...nums].sort((x, y) => x - y);",
+     "visible_text": "  const a = [...nums].sort((x, y) => x - y);",
+     "state": "full",
+     "bbox": [
+      799.4,
+      114,
+      1202.8,
+      134
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "  let i = 0, j = a.length - 1, count = 0;",
+     "visible_text": "  let i = 0, j = a.length - 1, count = 0;",
+     "state": "full",
+     "bbox": [
+      799.4,
+      138,
+      1174,
+      158
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "  while (i < j) {",
+     "visible_text": "  while (i < j) {",
+     "state": "full",
+     "bbox": [
+      799.4,
+      162,
+      943.5,
+      182
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    if (a[i] + a[j] < limit) {",
+     "visible_text": "    if (a[i] + a[j] < limit) {",
+     "state": "full",
+     "bbox": [
+      818.6,
+      186,
+      1068.4,
+      206
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "      count += j - i;",
+     "visible_text": "      count += j - i;",
+     "state": "full",
+     "bbox": [
+      837.8,
+      210,
+      981.8,
+      230
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "      i++;",
+     "visible_text": "      i++;",
+     "state": "full",
+     "bbox": [
+      837.8,
+      234,
+      876.2,
+      254
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "    } else {",
+     "visible_text": "    } else {",
+     "state": "full",
+     "bbox": [
+      818.6,
+      258,
+      895.4,
+      278
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "      j--;",
+     "visible_text": "      j--;",
+     "state": "full",
+     "bbox": [
+      837.8,
+      282,
+      876.2,
+      302
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      818.6,
+      306,
+      828.2,
+      326
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "  }",
+     "visible_text": "  }",
+     "state": "full",
+     "bbox": [
+      799.4,
+      330,
+      809,
+      350
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "  return count;",
+     "visible_text": "  return count;",
+     "state": "full",
+     "bbox": [
+      799.4,
+      354,
+      924.2,
+      374
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      780.2,
+      378,
+      789.8,
+      398
+     ]
+    }
+   ],
+   "text": "function countPairs(nums: number[], limit: number): number {\n  const a = [...nums].sort((x, y) => x - y);\n  let i = 0, j = a.length - 1, count = 0;\n  while (i < j) {\n    if (a[i] + a[j] < limit) {\n      count += j - i;\n      i++;\n    } else {\n      j--;\n    }\n  }\n  return count;\n}",
+   "strict_text": "function countPairs(nums: number[], limit: number): number {\n  const a = [...nums].sort((x, y) => x - y);\n  let i = 0, j = a.length - 1, count = 0;\n  while (i < j) {\n    if (a[i] + a[j] < limit) {\n      count += j - i;\n      i++;\n    } else {\n      j--;\n    }\n  }\n  return count;\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "2630. Pair Sum Under Limit",
+  "difficulty": "Medium",
+  "statement": "Given an integer array nums and an integer limit, return the number of index pairs (i, j) with i < j such that nums[i] + nums[j] < limit.",
+  "constraints": [
+   "2 <= nums.length <= 10^5",
+   "-10^9 <= nums[i], limit <= 10^9"
+  ],
+  "examples": [
+   {
+    "input": "nums = [1,5,3,2], limit = 6",
+    "output": "3"
+   },
+   {
+    "input": "nums = [-1,0,2,3], limit = 2",
+    "output": "2"
+   },
+   {
+    "input": "nums = [4,4,4], limit = 8",
+    "output": "0"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "nums = [-1,0,2,3], limit = 2",
+   "expected_output": "2",
+   "actual_output": "4",
+   "status": "wrong_answer",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2"
+  ],
+  "active_tabs": [
+   "Case 2"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "wrong_answer",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": false
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 3 of the code exactly (without the line number).",
+   "answer": "let i = 0, j = a.length - 1, count = 0;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 12 of the code exactly (without the line number).",
+   "answer": "return count;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "2",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Wrong Answer",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "actual",
+   "type": "expected_vs_actual",
+   "question": "What actual output did the code produce for the selected case?",
+   "answer": "4",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "TypeScript",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

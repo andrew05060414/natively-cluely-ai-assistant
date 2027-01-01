@@ -1,0 +1,367 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_004",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_004",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_004.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "b4012f185e1f900aa7c1d67c91365a61adaae819c0f3e9128f6b1576f9f49d64",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "darkplus",
+  "mono_font": "courier",
+  "code_px": 14,
+  "ui_font": "helvetica",
+  "skin": "splitpane",
+  "application": "CodeTrail",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    806,
+    1080
+   ],
+   "text": "2623. Second Distinct Peak\nEasy\nReturn the second largest distinct value in scores. If fewer than two distinct values exist, return -1.\nExample 1:\nInput: scores = [4,9,9,2]\nOutput: 4\nExample 2:\nInput: scores = [7,7]\nOutput: -1\nExample 3:\nInput: scores = [0,3,1]\nOutput: 1\nConstraints:\n1 <= scores.length <= 10^5\n0 <= scores[i] <= 10^9",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    806,
+    82,
+    1920,
+    687
+   ],
+   "text": "def second_peak(scores):\n    first = second = -1\n    for v in scores:\n        if v > first:\n            first, second = v, first\n        elif first > v > second:\n            second = v\n    return second",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "python"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    806,
+    687,
+    1920,
+    1080
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\nCase 5\nscores =\n[7,7]\nExpected Output\n-1\nAccepted\nOutput\n-1",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "CodeTrail",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "Python3",
+  "Auto",
+  "2623. Second Distinct Peak",
+  "Easy",
+  "Return the second largest distinct value in scores. If fewer than two distinct values exist, return -1.",
+  "Example 1:",
+  "Input: scores = [4,9,9,2]",
+  "Output: 4",
+  "Example 2:",
+  "Input: scores = [7,7]",
+  "Output: -1",
+  "Example 3:",
+  "Input: scores = [0,3,1]",
+  "Output: 1",
+  "Constraints:",
+  "1 <= scores.length <= 10^5",
+  "0 <= scores[i] <= 10^9",
+  "def second_peak(scores):",
+  "    first = second = -1",
+  "    for v in scores:",
+  "        if v > first:",
+  "            first, second = v, first",
+  "        elif first > v > second:",
+  "            second = v",
+  "    return second",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "Case 5",
+  "scores =",
+  "[7,7]",
+  "Expected Output",
+  "-1",
+  "Accepted",
+  "Output",
+  "-1"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "python",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "def second_peak(scores):",
+     "visible_text": "def second_peak(scores):",
+     "state": "full",
+     "bbox": [
+      850.8,
+      90,
+      1052.5,
+      106
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    first = second = -1",
+     "visible_text": "    first = second = -1",
+     "state": "full",
+     "bbox": [
+      884.4,
+      111,
+      1044.1,
+      127
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    for v in scores:",
+     "visible_text": "    for v in scores:",
+     "state": "full",
+     "bbox": [
+      884.4,
+      132,
+      1018.9,
+      148
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        if v > first:",
+     "visible_text": "        if v > first:",
+     "state": "full",
+     "bbox": [
+      918,
+      153,
+      1027.3,
+      169
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "            first, second = v, first",
+     "visible_text": "            first, second = v, first",
+     "state": "full",
+     "bbox": [
+      951.6,
+      174,
+      1153.3,
+      190
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        elif first > v > second:",
+     "visible_text": "        elif first > v > second:",
+     "state": "full",
+     "bbox": [
+      918,
+      195,
+      1119.7,
+      211
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "            second = v",
+     "visible_text": "            second = v",
+     "state": "full",
+     "bbox": [
+      951.6,
+      216,
+      1035.7,
+      232
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "    return second",
+     "visible_text": "    return second",
+     "state": "full",
+     "bbox": [
+      884.4,
+      237,
+      993.6,
+      253
+     ]
+    }
+   ],
+   "text": "def second_peak(scores):\n    first = second = -1\n    for v in scores:\n        if v > first:\n            first, second = v, first\n        elif first > v > second:\n            second = v\n    return second",
+   "strict_text": "def second_peak(scores):\n    first = second = -1\n    for v in scores:\n        if v > first:\n            first, second = v, first\n        elif first > v > second:\n            second = v\n    return second",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "2623. Second Distinct Peak",
+  "difficulty": "Easy",
+  "statement": "Return the second largest distinct value in scores. If fewer than two distinct values exist, return -1.",
+  "constraints": [
+   "1 <= scores.length <= 10^5",
+   "0 <= scores[i] <= 10^9"
+  ],
+  "examples": [
+   {
+    "input": "scores = [4,9,9,2]",
+    "output": "4"
+   },
+   {
+    "input": "scores = [7,7]",
+    "output": "-1"
+   },
+   {
+    "input": "scores = [0,3,1]",
+    "output": "1"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "scores = [7,7]",
+   "expected_output": "-1",
+   "actual_output": "-1",
+   "status": "accepted",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4",
+   "Case 5"
+  ],
+  "active_tabs": [
+   "Case 2"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "accepted",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 4 of the code exactly (without the line number).",
+   "answer": "if v > first:",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 1 of the code exactly (without the line number).",
+   "answer": "def second_peak(scores):",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "-1",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Accepted",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Python3",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "predict",
+   "type": "predict_output",
+   "question": "Using exactly the code shown (including any bugs), what does second_peak([0,3,1]) return?",
+   "answer": "1",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

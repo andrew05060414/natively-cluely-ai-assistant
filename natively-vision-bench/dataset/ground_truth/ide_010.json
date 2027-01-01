@@ -1,0 +1,578 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_010",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_010",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_010.png",
+  "width": 2940,
+  "height": 1912,
+  "sha256": "f2cb423de23c84a124b6e5ace23dad67c0c90f0b42fe2f9692109df6e9cf39b2",
+  "viewport": "air13-1470x956@2",
+  "dpr": 2
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "xcode",
+  "mono_font": "andale",
+  "code_px": 13,
+  "ui_font": null,
+  "skin": null,
+  "application": "Visual Studio Code",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    96,
+    0,
+    594,
+    1912
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    594,
+    116,
+    2940,
+    1444
+   ],
+   "text": "import { createHash } from \"node:crypto\";\nimport type { Request, Response } from \"express\";\nconst MAX_IDLE_MS = 15 * 60 * 1000;\nexport interface SessionRecord {\n  id: string;\n  userId: number;\nUnused variable 'tmp'\n  lastSeen: number;\n  scopes: string[];\n}\nexport function isExpired(rec: SessionRecord, now = Date.now()): boolean {\n  return now - rec.lastSeen > MAX_IDLE_MS;\n}\nexport async function touchSession(req: Request, res: Response) {\n  const token = req.header(\"x-session\") ?? \"\";\n  const key = createHash(\"sha256\").update(token).digest(\"hex\").slice(0, 16);\n  const rec = await store.get(key);\n  if (!rec || isExpired(rec)) {\n    return res.status(401).json({ error: \"session_expired\" });\n  }\n  rec.lastSeen = Date.now();\n  await store.put(key, rec);\n  return res.json({ ok: true, scopes: rec.scopes });\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "typescript"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    594,
+    1444,
+    2940,
+    1864
+   ],
+   "text": "PROBLEMS\nsession.ts:8  Unused variable 'tmp'",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    594,
+    0,
+    2940,
+    72
+   ],
+   "text": "pipeline.yaml\nsession.ts\npseudocode.txt",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    594,
+    1864,
+    2940,
+    1912
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nTypeScript",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "src › api › session.ts",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "import { createHash } from \"node:crypto\";",
+  "import type { Request, Response } from \"express\";",
+  "const MAX_IDLE_MS = 15 * 60 * 1000;",
+  "export interface SessionRecord {",
+  "  id: string;",
+  "  userId: number;",
+  "Unused variable 'tmp'",
+  "  lastSeen: number;",
+  "  scopes: string[];",
+  "}",
+  "export function isExpired(rec: SessionRecord, now = Date.now()): boolean {",
+  "  return now - rec.lastSeen > MAX_IDLE_MS;",
+  "}",
+  "export async function touchSession(req: Request, res: Response) {",
+  "  const token = req.header(\"x-session\") ?? \"\";",
+  "  const key = createHash(\"sha256\").update(token).digest(\"hex\").slice(0, 16);",
+  "  const rec = await store.get(key);",
+  "  if (!rec || isExpired(rec)) {",
+  "    return res.status(401).json({ error: \"session_expired\" });",
+  "  }",
+  "  rec.lastSeen = Date.now();",
+  "  await store.put(key, rec);",
+  "  return res.json({ ok: true, scopes: rec.scopes });",
+  "}",
+  "PROBLEMS",
+  "session.ts:8  Unused variable 'tmp'",
+  "pipeline.yaml",
+  "session.ts",
+  "pseudocode.txt",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "TypeScript"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "typescript",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "import { createHash } from \"node:crypto\";",
+     "visible_text": "import { createHash } from \"node:crypto\";",
+     "state": "full",
+     "bbox": [
+      677.2,
+      120,
+      1317.1,
+      150
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "import type { Request, Response } from \"express\";",
+     "visible_text": "import type { Request, Response } from \"express\";",
+     "state": "full",
+     "bbox": [
+      677.2,
+      159,
+      1442,
+      189
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 4,
+     "text": "const MAX_IDLE_MS = 15 * 60 * 1000;",
+     "visible_text": "const MAX_IDLE_MS = 15 * 60 * 1000;",
+     "state": "full",
+     "bbox": [
+      677.2,
+      237,
+      1223.6,
+      267
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 6,
+     "text": "export interface SessionRecord {",
+     "visible_text": "export interface SessionRecord {",
+     "state": "full",
+     "bbox": [
+      677.2,
+      315,
+      1176.6,
+      345
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "  id: string;",
+     "visible_text": "  id: string;",
+     "state": "full",
+     "bbox": [
+      708.4,
+      354,
+      880.1,
+      384
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "  userId: number;",
+     "visible_text": "  userId: number;",
+     "state": "full",
+     "bbox": [
+      708.4,
+      393,
+      942.5,
+      423
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "  lastSeen: number;",
+     "visible_text": "  lastSeen: number;",
+     "state": "full",
+     "bbox": [
+      708.4,
+      432,
+      973.7,
+      462
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "  scopes: string[];",
+     "visible_text": "  scopes: string[];",
+     "state": "full",
+     "bbox": [
+      708.4,
+      471,
+      973.8,
+      501
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      677.2,
+      510,
+      692.8,
+      540
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 13,
+     "text": "export function isExpired(rec: SessionRecord, now = Date.now()): boolean {",
+     "visible_text": "export function isExpired(rec: SessionRecord, now = Date.now()): boolean {",
+     "state": "full",
+     "bbox": [
+      677.2,
+      588,
+      1832.2,
+      618
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "  return now - rec.lastSeen > MAX_IDLE_MS;",
+     "visible_text": "  return now - rec.lastSeen > MAX_IDLE_MS;",
+     "state": "full",
+     "bbox": [
+      708.4,
+      627,
+      1332.7,
+      657
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      677.2,
+      666,
+      692.8,
+      696
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 17,
+     "text": "export async function touchSession(req: Request, res: Response) {",
+     "visible_text": "export async function touchSession(req: Request, res: Response) {",
+     "state": "full",
+     "bbox": [
+      677.2,
+      744,
+      1691.7,
+      774
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "  const token = req.header(\"x-session\") ?? \"\";",
+     "visible_text": "  const token = req.header(\"x-session\") ?? \"\";",
+     "state": "full",
+     "bbox": [
+      708.4,
+      783,
+      1395.2,
+      813
+     ]
+    },
+    {
+     "ln": 19,
+     "text": "  const key = createHash(\"sha256\").update(token).digest(\"hex\").slice(0, 16);",
+     "visible_text": "  const key = createHash(\"sha256\").update(token).digest(\"hex\").slice(0, 16);",
+     "state": "full",
+     "bbox": [
+      708.4,
+      822,
+      1863.5,
+      852
+     ]
+    },
+    {
+     "ln": 20,
+     "text": "  const rec = await store.get(key);",
+     "visible_text": "  const rec = await store.get(key);",
+     "state": "full",
+     "bbox": [
+      708.4,
+      861,
+      1223.5,
+      891
+     ]
+    },
+    {
+     "ln": 21,
+     "text": "  if (!rec || isExpired(rec)) {",
+     "visible_text": "  if (!rec || isExpired(rec)) {",
+     "state": "full",
+     "bbox": [
+      708.4,
+      900,
+      1161.1,
+      930
+     ]
+    },
+    {
+     "ln": 22,
+     "text": "    return res.status(401).json({ error: \"session_expired\" });",
+     "visible_text": "    return res.status(401).json({ error: \"session_expired\" });",
+     "state": "full",
+     "bbox": [
+      739.6,
+      939,
+      1644.9,
+      969
+     ]
+    },
+    {
+     "ln": 23,
+     "text": "  }",
+     "visible_text": "  }",
+     "state": "full",
+     "bbox": [
+      708.4,
+      978,
+      724,
+      1008
+     ]
+    },
+    {
+     "ln": 24,
+     "text": "  rec.lastSeen = Date.now();",
+     "visible_text": "  rec.lastSeen = Date.now();",
+     "state": "full",
+     "bbox": [
+      708.4,
+      1017,
+      1114.3,
+      1047
+     ]
+    },
+    {
+     "ln": 25,
+     "text": "  await store.put(key, rec);",
+     "visible_text": "  await store.put(key, rec);",
+     "state": "full",
+     "bbox": [
+      708.4,
+      1056,
+      1114.3,
+      1086
+     ]
+    },
+    {
+     "ln": 26,
+     "text": "  return res.json({ ok: true, scopes: rec.scopes });",
+     "visible_text": "  return res.json({ ok: true, scopes: rec.scopes });",
+     "state": "full",
+     "bbox": [
+      708.4,
+      1095,
+      1488.9,
+      1125
+     ]
+    },
+    {
+     "ln": 27,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      677.2,
+      1134,
+      692.8,
+      1164
+     ]
+    }
+   ],
+   "text": "import { createHash } from \"node:crypto\";\nimport type { Request, Response } from \"express\";\n\nconst MAX_IDLE_MS = 15 * 60 * 1000;\n\nexport interface SessionRecord {\n  id: string;\n  userId: number;\n  lastSeen: number;\n  scopes: string[];\n}\n\nexport function isExpired(rec: SessionRecord, now = Date.now()): boolean {\n  return now - rec.lastSeen > MAX_IDLE_MS;\n}\n\nexport async function touchSession(req: Request, res: Response) {\n  const token = req.header(\"x-session\") ?? \"\";\n  const key = createHash(\"sha256\").update(token).digest(\"hex\").slice(0, 16);\n  const rec = await store.get(key);\n  if (!rec || isExpired(rec)) {\n    return res.status(401).json({ error: \"session_expired\" });\n  }\n  rec.lastSeen = Date.now();\n  await store.put(key, rec);\n  return res.json({ ok: true, scopes: rec.scopes });\n}",
+   "strict_text": "import { createHash } from \"node:crypto\";\nimport type { Request, Response } from \"express\";\n\nconst MAX_IDLE_MS = 15 * 60 * 1000;\n\nexport interface SessionRecord {\n  id: string;\n  userId: number;\n  lastSeen: number;\n  scopes: string[];\n}\n\nexport function isExpired(rec: SessionRecord, now = Date.now()): boolean {\n  return now - rec.lastSeen > MAX_IDLE_MS;\n}\n\nexport async function touchSession(req: Request, res: Response) {\n  const token = req.header(\"x-session\") ?? \"\";\n  const key = createHash(\"sha256\").update(token).digest(\"hex\").slice(0, 16);\n  const rec = await store.get(key);\n  if (!rec || isExpired(rec)) {\n    return res.status(401).json({ error: \"session_expired\" });\n  }\n  rec.lastSeen = Date.now();\n  await store.put(key, rec);\n  return res.json({ ok: true, scopes: rec.scopes });\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "pipeline.yaml",
+   "session.ts",
+   "pseudocode.txt"
+  ],
+  "active_tabs": [
+   "session.ts"
+  ],
+  "buttons": [],
+  "errors": [
+   "Unused variable 'tmp'"
+  ],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [
+   {
+    "line": 8,
+    "message": "Unused variable 'tmp'",
+    "file": "session.ts"
+   }
+  ],
+  "file_path": "src/api/session.ts",
+  "start_line": 1
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 8 of the code exactly (without the line number).",
+   "answer": "userId: number;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 13 of the code exactly (without the line number).",
+   "answer": "export function isExpired(rec: SessionRecord, now = Date.now()): boolean {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "session.ts",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diag",
+   "type": "diagnosis",
+   "question": "What diagnostic message is shown, and on which line? Answer as 'line N: message'.",
+   "answer": "line 8: Unused variable 'tmp'",
+   "answer_type": "diag",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

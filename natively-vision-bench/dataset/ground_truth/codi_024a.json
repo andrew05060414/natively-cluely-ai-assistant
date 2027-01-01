@@ -1,0 +1,336 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_024a",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_024",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_024a.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "5ca912d383a68932beafbf578fb287c6e9246f812ced2398622bb8c361ac77bf",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "darkplus",
+  "mono_font": "andale",
+  "code_px": 14,
+  "ui_font": "system",
+  "skin": "splitpane",
+  "application": "CodeTrail",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    806,
+    1080
+   ],
+   "text": "128. Bitmask Toggles\nMedium\nStart with mask = 0. For each operation x in ops, toggle bit x of mask (0-indexed). After all operations, return the number of set bits in mask XOR seed.\nExample 1:\nInput: ops = [0,1,1,3], seed = 5\nOutput: 2\nExample 2:\nInput: ops = [2,2], seed = 0\nOutput: 0\nConstraints:\n1 <= ops.length <= 10^5\n0 <= ops[i] < 31\n0 <= seed < 2^31",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    806,
+    82,
+    1920,
+    687
+   ],
+   "text": "int toggles(const vector<int>& ops, unsigned seed) {\n    unsigned mask = 0;\n    for (int x : ops) {\n        mask ^= (1u << x);\n    }\n    return __builtin_popcount(mask ^ seed);\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "cpp"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    806,
+    687,
+    1920,
+    1080
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nops =\n[0,1,1,3]\nseed =\n5\nExpected Output\n2\nRuntime Error\nIndexError: list index out of range",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "CodeTrail",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "C++",
+  "Auto",
+  "128. Bitmask Toggles",
+  "Medium",
+  "Start with mask = 0. For each operation x in ops, toggle bit x of mask (0-indexed). After all operations, return the number of set bits in mask XOR seed.",
+  "Example 1:",
+  "Input: ops = [0,1,1,3], seed = 5",
+  "Output: 2",
+  "Example 2:",
+  "Input: ops = [2,2], seed = 0",
+  "Output: 0",
+  "Constraints:",
+  "1 <= ops.length <= 10^5",
+  "0 <= ops[i] < 31",
+  "0 <= seed < 2^31",
+  "int toggles(const vector<int>& ops, unsigned seed) {",
+  "    unsigned mask = 0;",
+  "    for (int x : ops) {",
+  "        mask ^= (1u << x);",
+  "    }",
+  "    return __builtin_popcount(mask ^ seed);",
+  "}",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "ops =",
+  "[0,1,1,3]",
+  "seed =",
+  "5",
+  "Expected Output",
+  "2",
+  "Runtime Error",
+  "IndexError: list index out of range"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "cpp",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "int toggles(const vector<int>& ops, unsigned seed) {",
+     "visible_text": "int toggles(const vector<int>& ops, unsigned seed) {",
+     "state": "full",
+     "bbox": [
+      850.8,
+      90,
+      1287.8,
+      106
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    unsigned mask = 0;",
+     "visible_text": "    unsigned mask = 0;",
+     "state": "full",
+     "bbox": [
+      884.4,
+      111,
+      1035.7,
+      127
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    for (int x : ops) {",
+     "visible_text": "    for (int x : ops) {",
+     "state": "full",
+     "bbox": [
+      884.4,
+      132,
+      1044.1,
+      148
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        mask ^= (1u << x);",
+     "visible_text": "        mask ^= (1u << x);",
+     "state": "full",
+     "bbox": [
+      918,
+      153,
+      1069.3,
+      169
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      884.4,
+      174,
+      892.8,
+      190
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "    return __builtin_popcount(mask ^ seed);",
+     "visible_text": "    return __builtin_popcount(mask ^ seed);",
+     "state": "full",
+     "bbox": [
+      884.4,
+      195,
+      1212.1,
+      211
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      850.8,
+      216,
+      859.2,
+      232
+     ]
+    }
+   ],
+   "text": "int toggles(const vector<int>& ops, unsigned seed) {\n    unsigned mask = 0;\n    for (int x : ops) {\n        mask ^= (1u << x);\n    }\n    return __builtin_popcount(mask ^ seed);\n}",
+   "strict_text": "int toggles(const vector<int>& ops, unsigned seed) {\n    unsigned mask = 0;\n    for (int x : ops) {\n        mask ^= (1u << x);\n    }\n    return __builtin_popcount(mask ^ seed);\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "128. Bitmask Toggles",
+  "difficulty": "Medium",
+  "statement": "Start with mask = 0. For each operation x in ops, toggle bit x of mask (0-indexed). After all operations, return the number of set bits in mask XOR seed.",
+  "constraints": [
+   "1 <= ops.length <= 10^5",
+   "0 <= ops[i] < 31",
+   "0 <= seed < 2^31"
+  ],
+  "examples": [
+   {
+    "input": "ops = [0,1,1,3], seed = 5",
+    "output": "2"
+   },
+   {
+    "input": "ops = [2,2], seed = 0",
+    "output": "0"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "ops = [0,1,1,3], seed = 5",
+   "expected_output": "2",
+   "actual_output": null,
+   "status": "runtime_error",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3"
+  ],
+  "active_tabs": [
+   "Case 1"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "runtime_error",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": null,
+ "pair_kind": "digit",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 2 of the code exactly (without the line number).",
+   "answer": "unsigned mask = 0;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 4 of the code exactly (without the line number).",
+   "answer": "mask ^= (1u << x);",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "2",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Runtime Error",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "C++",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

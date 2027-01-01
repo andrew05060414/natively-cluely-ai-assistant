@@ -1,0 +1,116 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "apps_006",
+ "scenario": "apps",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_apps_006",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "apps_006.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "bd1b051e1701bc2b44a85f3952fb12333ba045ed64ccb8fcae34e956dfb5af2d",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "chat",
+ "screen_subtypes": [
+  "chat"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Team chat",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "navigation",
+   "bbox": [
+    0,
+    0,
+    230,
+    1080
+   ],
+   "text": "# general\n# deploys\n# incidents\n# random\nPriya\nMarco",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "chat",
+   "bbox": [
+    230,
+    0,
+    1920,
+    1080
+   ],
+   "text": "# deploys\nPriya\ndid the deploy to staging finish?\nMarco\nyes, 14:02 — tag 9c1e7a2\nPriya\nseeing 401s on /session after 15 min idle, expected?\nMarco\nthat's MAX_IDLE_MS = 15 * 60 * 1000, so yes\nAna\ncan we bump it to 30 for the beta?",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "# general",
+  "# deploys",
+  "# incidents",
+  "# random",
+  "Priya",
+  "Marco",
+  "# deploys",
+  "Priya",
+  "did the deploy to staging finish?",
+  "Marco",
+  "yes, 14:02 — tag 9c1e7a2",
+  "Priya",
+  "seeing 401s on /session after 15 min idle, expected?",
+  "Marco",
+  "that's MAX_IDLE_MS = 15 * 60 * 1000, so yes",
+  "Ana",
+  "can we bump it to 30 for the beta?"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "app_extra": {}
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "who_said",
+   "type": "field",
+   "question": "Who wrote the message 'can we bump it to 30 for the beta?'?",
+   "answer": "Ana",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_013",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_013",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_013.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "b7bfc0d59be089241ee38077b022abcab9d350cea9d55b127e91ee5cb2bf0efd",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal",
+  "stack_trace"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": null,
+  "mono_font": "courier",
+  "code_px": 15,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    2,
+    62,
+    2878,
+    1798
+   ],
+   "text": "2026-11-16T11:11:21.668Z ERROR [http] POST /v1/orders 500 1325ms err=\"deadline exceeded\"\n2026-11-14T11:11:23.516Z DEBUG [cache] hit ratio=0.248 keys=749\n2026-11-12T11:11:30.486Z DEBUG [cache] hit ratio=0.289 keys=55\ndev@buildbox ~/ledger % java -cp build com.acme.grid.Main\nException in thread \"main\" java.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 5\n\tat com.acme.grid.Board.cellAt(Board.java:57)\n\tat com.acme.grid.Board.neighbours(Board.java:103)\n\tat com.acme.grid.Life.step(Life.java:29)\n\tat com.acme.grid.Main.main(Main.java:14)",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 160×50",
+  "2026-11-16T11:11:21.668Z ERROR [http] POST /v1/orders 500 1325ms err=\"deadline exceeded\"",
+  "2026-11-14T11:11:23.516Z DEBUG [cache] hit ratio=0.248 keys=749",
+  "2026-11-12T11:11:30.486Z DEBUG [cache] hit ratio=0.289 keys=55",
+  "dev@buildbox ~/ledger % java -cp build com.acme.grid.Main",
+  "Exception in thread \"main\" java.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 5",
+  "\tat com.acme.grid.Board.cellAt(Board.java:57)",
+  "\tat com.acme.grid.Board.neighbours(Board.java:103)",
+  "\tat com.acme.grid.Life.step(Life.java:29)",
+  "\tat com.acme.grid.Main.main(Main.java:14)"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "java_trace"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_java_trace",
+   "type": "diagnosis",
+   "question": "What exception is thrown and at which file:line is the top frame?",
+   "answer": "ArrayIndexOutOfBoundsException at Board.java:57",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "ArrayIndexOutOfBoundsException",
+    "at",
+    "Board.java:57"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

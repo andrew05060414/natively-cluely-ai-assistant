@@ -1,0 +1,107 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "docu_040",
+ "scenario": "documents",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_docu_040",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "docu_040.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "c8465dfdf3296309ca31f1a2af004dfaf30b6f80527dbdfde0148aed6634d516",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "document",
+ "screen_subtypes": [
+  "multicolumn"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Docs",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "document_body",
+   "bbox": [
+    140,
+    246,
+    2740,
+    1746
+   ],
+   "text": "1. A token\nA token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.\nBloom filters answer set membership with no false negatives and a tunable false positive rate. With m bits, n items and k hash functions the false positive rate is about (1 - e^(-kn/m))^k.\n2. Write-ahead logging\nWrite-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Design review: ingest tier",
+  "Updated 16 Nov 2026 · 8 min read",
+  "1. A token",
+  "A token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.",
+  "Bloom filters answer set membership with no false negatives and a tunable false positive rate. With m bits, n items and k hash functions the false positive rate is about (1 - e^(-kn/m))^k.",
+  "2. Write-ahead logging",
+  "Write-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back."
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "document": {
+   "title": "Design review: ingest tier",
+   "paragraphs": [
+    "A token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.",
+    "Bloom filters answer set membership with no false negatives and a tunable false positive rate. With m bits, n items and k hash functions the false positive rate is about (1 - e^(-kn/m))^k.",
+    "Write-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back."
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "doc_title",
+   "type": "field",
+   "question": "What is the document title?",
+   "answer": "Design review: ingest tier",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "first_sentence",
+   "type": "exact_reading",
+   "question": "Quote the first sentence of paragraph 1 of the body text.",
+   "answer": "A token bucket refills at a fixed rate up to a maximum capacity.",
+   "answer_type": "prose",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

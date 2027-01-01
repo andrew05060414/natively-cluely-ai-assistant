@@ -1,0 +1,529 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_034",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_034",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_034.png",
+  "width": 3840,
+  "height": 2160,
+  "sha256": "22613e82678a37d37b402fe256016310b9e138ee267217e6ae0f2621820c6ab4",
+  "viewport": "4k",
+  "dpr": 2
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "darkplus",
+  "mono_font": "courier",
+  "code_px": 13,
+  "ui_font": "system",
+  "skin": "threecol",
+  "application": "SignalCode",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    88,
+    1152,
+    2160
+   ],
+   "text": "2736. Longest Calm Stretch\nMedium\nYou are given an integer array temps and an integer k. A stretch is calm when the difference between its highest and lowest reading is at most k. Return the length of the longest calm contiguous stretch.\nExample 1:\nInput: temps = [3,7,5,6,12,11], k = 2\nOutput: 3\nExample 2:\nInput: temps = [1,1,1], k = 0\nOutput: 3\nExample 3:\nInput: temps = [-2,4,-1,0,9], k = 3\nOutput: 2\nConstraints:\n1 <= temps.length <= 10^5\n-10^4 <= temps[i] <= 10^4\n0 <= k <= 10^4",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    1152,
+    164,
+    2920,
+    2160
+   ],
+   "text": "class Solution {\npublic:\n    int longestCalm(vector<int>& temps, int k) {\n        deque<int> hi, lo;\n        int best = 0, left = 0;\n        for (int right = 0; right < (int)temps.size(); ++right) {\n            while (!hi.empty() && temps[hi.back()] <= temps[right]) hi.pop_back();\n            while (!lo.empty() && temps[lo.back()] >= temps[right]) lo.pop_back();\n            hi.push_back(right);\n            lo.push_back(right);\n            while (temps[hi.front()] - temps[lo.front()] > k) {\n                ++left;\n                if (hi.front() < left) hi.pop_front();\n                if (lo.front() < left) lo.pop_front();\n            }\n            best = max(best, right - left + 1);\n        }\n        return best;\n    }\n};",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "cpp"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    2920,
+    88,
+    3840,
+    2160
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\ntemps =\n[3,7,5,6,12,11]\nk =\n2\nExpected Output\n3\nAccepted\nOutput\n3",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "SignalCode",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "C++",
+  "Auto",
+  "2736. Longest Calm Stretch",
+  "Medium",
+  "You are given an integer array temps and an integer k. A stretch is calm when the difference between its highest and lowest reading is at most k. Return the length of the longest calm contiguous stretch.",
+  "Example 1:",
+  "Input: temps = [3,7,5,6,12,11], k = 2",
+  "Output: 3",
+  "Example 2:",
+  "Input: temps = [1,1,1], k = 0",
+  "Output: 3",
+  "Example 3:",
+  "Input: temps = [-2,4,-1,0,9], k = 3",
+  "Output: 2",
+  "Constraints:",
+  "1 <= temps.length <= 10^5",
+  "-10^4 <= temps[i] <= 10^4",
+  "0 <= k <= 10^4",
+  "class Solution {",
+  "public:",
+  "    int longestCalm(vector<int>& temps, int k) {",
+  "        deque<int> hi, lo;",
+  "        int best = 0, left = 0;",
+  "        for (int right = 0; right < (int)temps.size(); ++right) {",
+  "            while (!hi.empty() && temps[hi.back()] <= temps[right]) hi.pop_back();",
+  "            while (!lo.empty() && temps[lo.back()] >= temps[right]) lo.pop_back();",
+  "            hi.push_back(right);",
+  "            lo.push_back(right);",
+  "            while (temps[hi.front()] - temps[lo.front()] > k) {",
+  "                ++left;",
+  "                if (hi.front() < left) hi.pop_front();",
+  "                if (lo.front() < left) lo.pop_front();",
+  "            }",
+  "            best = max(best, right - left + 1);",
+  "        }",
+  "        return best;",
+  "    }",
+  "};",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "temps =",
+  "[3,7,5,6,12,11]",
+  "k =",
+  "2",
+  "Expected Output",
+  "3",
+  "Accepted",
+  "Output",
+  "3"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "cpp",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "class Solution {",
+     "visible_text": "class Solution {",
+     "state": "full",
+     "bbox": [
+      1235.2,
+      180,
+      1484.9,
+      210
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "public:",
+     "visible_text": "public:",
+     "state": "full",
+     "bbox": [
+      1235.2,
+      219,
+      1344.4,
+      249
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    int longestCalm(vector<int>& temps, int k) {",
+     "visible_text": "    int longestCalm(vector<int>& temps, int k) {",
+     "state": "full",
+     "bbox": [
+      1297.6,
+      258,
+      1984.4,
+      288
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        deque<int> hi, lo;",
+     "visible_text": "        deque<int> hi, lo;",
+     "state": "full",
+     "bbox": [
+      1360,
+      297,
+      1641,
+      327
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        int best = 0, left = 0;",
+     "visible_text": "        int best = 0, left = 0;",
+     "state": "full",
+     "bbox": [
+      1360,
+      336,
+      1719.1,
+      366
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        for (int right = 0; right < (int)temps.size(); ++right) {",
+     "visible_text": "        for (int right = 0; right < (int)temps.size(); ++right) {",
+     "state": "full",
+     "bbox": [
+      1360,
+      375,
+      2249.9,
+      405
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "            while (!hi.empty() && temps[hi.back()] <= temps[right]) hi.pop_back();",
+     "visible_text": "            while (!hi.empty() && temps[hi.back()] <= temps[right]) hi.pop_back();",
+     "state": "full",
+     "bbox": [
+      1422.4,
+      414,
+      2515.3,
+      444
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "            while (!lo.empty() && temps[lo.back()] >= temps[right]) lo.pop_back();",
+     "visible_text": "            while (!lo.empty() && temps[lo.back()] >= temps[right]) lo.pop_back();",
+     "state": "full",
+     "bbox": [
+      1422.4,
+      453,
+      2515.3,
+      483
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "            hi.push_back(right);",
+     "visible_text": "            hi.push_back(right);",
+     "state": "full",
+     "bbox": [
+      1422.4,
+      492,
+      1734.6,
+      522
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "            lo.push_back(right);",
+     "visible_text": "            lo.push_back(right);",
+     "state": "full",
+     "bbox": [
+      1422.4,
+      531,
+      1734.6,
+      561
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "            while (temps[hi.front()] - temps[lo.front()] > k) {",
+     "visible_text": "            while (temps[hi.front()] - temps[lo.front()] > k) {",
+     "state": "full",
+     "bbox": [
+      1422.4,
+      570,
+      2218.7,
+      600
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "                ++left;",
+     "visible_text": "                ++left;",
+     "state": "full",
+     "bbox": [
+      1484.8,
+      609,
+      1594.2,
+      639
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "                if (hi.front() < left) hi.pop_front();",
+     "visible_text": "                if (hi.front() < left) hi.pop_front();",
+     "state": "full",
+     "bbox": [
+      1484.8,
+      648,
+      2078.1,
+      678
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "                if (lo.front() < left) lo.pop_front();",
+     "visible_text": "                if (lo.front() < left) lo.pop_front();",
+     "state": "full",
+     "bbox": [
+      1484.8,
+      687,
+      2078.1,
+      717
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "            }",
+     "visible_text": "            }",
+     "state": "full",
+     "bbox": [
+      1422.4,
+      726,
+      1438.1,
+      756
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "            best = max(best, right - left + 1);",
+     "visible_text": "            best = max(best, right - left + 1);",
+     "state": "full",
+     "bbox": [
+      1422.4,
+      765,
+      1968.8,
+      795
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      1360,
+      804,
+      1375.7,
+      834
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "        return best;",
+     "visible_text": "        return best;",
+     "state": "full",
+     "bbox": [
+      1360,
+      843,
+      1547.3,
+      873
+     ]
+    },
+    {
+     "ln": 19,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      1297.6,
+      882,
+      1313.3,
+      912
+     ]
+    },
+    {
+     "ln": 20,
+     "text": "};",
+     "visible_text": "};",
+     "state": "full",
+     "bbox": [
+      1235.2,
+      921,
+      1266.4,
+      951
+     ]
+    }
+   ],
+   "text": "class Solution {\npublic:\n    int longestCalm(vector<int>& temps, int k) {\n        deque<int> hi, lo;\n        int best = 0, left = 0;\n        for (int right = 0; right < (int)temps.size(); ++right) {\n            while (!hi.empty() && temps[hi.back()] <= temps[right]) hi.pop_back();\n            while (!lo.empty() && temps[lo.back()] >= temps[right]) lo.pop_back();\n            hi.push_back(right);\n            lo.push_back(right);\n            while (temps[hi.front()] - temps[lo.front()] > k) {\n                ++left;\n                if (hi.front() < left) hi.pop_front();\n                if (lo.front() < left) lo.pop_front();\n            }\n            best = max(best, right - left + 1);\n        }\n        return best;\n    }\n};",
+   "strict_text": "class Solution {\npublic:\n    int longestCalm(vector<int>& temps, int k) {\n        deque<int> hi, lo;\n        int best = 0, left = 0;\n        for (int right = 0; right < (int)temps.size(); ++right) {\n            while (!hi.empty() && temps[hi.back()] <= temps[right]) hi.pop_back();\n            while (!lo.empty() && temps[lo.back()] >= temps[right]) lo.pop_back();\n            hi.push_back(right);\n            lo.push_back(right);\n            while (temps[hi.front()] - temps[lo.front()] > k) {\n                ++left;\n                if (hi.front() < left) hi.pop_front();\n                if (lo.front() < left) lo.pop_front();\n            }\n            best = max(best, right - left + 1);\n        }\n        return best;\n    }\n};",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "2736. Longest Calm Stretch",
+  "difficulty": "Medium",
+  "statement": "You are given an integer array temps and an integer k. A stretch is calm when the difference between its highest and lowest reading is at most k. Return the length of the longest calm contiguous stretch.",
+  "constraints": [
+   "1 <= temps.length <= 10^5",
+   "-10^4 <= temps[i] <= 10^4",
+   "0 <= k <= 10^4"
+  ],
+  "examples": [
+   {
+    "input": "temps = [3,7,5,6,12,11], k = 2",
+    "output": "3"
+   },
+   {
+    "input": "temps = [1,1,1], k = 0",
+    "output": "3"
+   },
+   {
+    "input": "temps = [-2,4,-1,0,9], k = 3",
+    "output": "2"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "temps = [3,7,5,6,12,11], k = 2",
+   "expected_output": "3",
+   "actual_output": "3",
+   "status": "accepted",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4"
+  ],
+  "active_tabs": [
+   "Case 1"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "accepted",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 4 of the code exactly (without the line number).",
+   "answer": "deque<int> hi, lo;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 9 of the code exactly (without the line number).",
+   "answer": "hi.push_back(right);",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "3",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Accepted",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "C++",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

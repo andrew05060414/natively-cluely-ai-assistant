@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://natively.local/schemas/extraction-1.0.json",
+  "title": "Natively screenshot extraction record",
+  "type": "object",
+  "required": ["schema_version", "screen_type"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "image": {"type": "object", "properties": {"id": {"type": "string"}, "width": {"type": "integer"}, "height": {"type": "integer"}}},
+    "screen_type": {"enum": ["coding_challenge", "ide", "code_diff", "terminal", "diagram", "math", "document", "slide", "table", "spreadsheet", "dashboard", "chat", "meeting", "settings", "multi_window", "empty", "unknown"]},
+    "screen_subtypes": {"type": "array", "items": {"type": "string"}},
+    "regions": {"type": "array", "items": {"type": "object", "properties": {
+      "id": {"type": "string"}, "type": {"type": "string"},
+      "bbox": {"oneOf": [{"type": "null"}, {"type": "array", "items": {"type": "number"}, "minItems": 4, "maxItems": 4}]},
+      "text": {"type": ["string", "null"]}, "reading_order": {"type": ["integer", "null"]},
+      "confidence": {"type": ["number", "null"]}, "clipped": {"type": ["boolean", "null"]}}}},
+    "problem": {"type": ["object", "null"], "properties": {
+      "title": {"type": ["string", "null"]}, "difficulty": {"type": ["string", "null"]}, "statement": {"type": ["string", "null"]},
+      "constraints": {"type": "array", "items": {"type": "string"}}, "input_spec": {"type": ["string", "null"]}, "output_spec": {"type": ["string", "null"]},
+      "examples": {"type": "array", "items": {"type": "object", "properties": {"input": {"type": ["string", "null"]}, "output": {"type": ["string", "null"]}, "explanation": {"type": ["string", "null"]}}}}}},
+    "code_blocks": {"type": "array", "items": {"type": "object", "properties": {
+      "region_id": {"type": ["string", "null"]}, "language": {"type": ["string", "null"]}, "text": {"type": "string"},
+      "visible_line_numbers": {"type": "array", "items": {"type": "integer"}}, "incomplete": {"type": ["boolean", "null"]}}, "required": ["text"]}},
+    "test_cases": {"type": "array", "items": {"type": "object", "properties": {
+      "input": {"type": ["string", "null"]}, "expected_output": {"type": ["string", "null"]}, "actual_output": {"type": ["string", "null"]},
+      "status": {"type": ["string", "null"]}, "selected": {"type": ["boolean", "null"]}}}},
+    "ui": {"type": "object", "properties": {"application": {"type": ["string", "null"]}, "active_tabs": {"type": "array"}, "visible_tabs": {"type": "array"},
+      "buttons": {"type": "array"}, "errors": {"type": "array"}, "execution_status": {"type": ["string", "null"]}}},
+    "diagrams": {"type": "array", "items": {"type": "object", "properties": {"nodes": {"type": "array"}, "edges": {"type": "array"}, "labels": {"type": "array"}}}},
+    "tables": {"type": "array"},
+    "equations": {"type": "array"},
+    "uncertainties": {"type": "array"},
+    "limitations": {"type": "array"},
+    "provenance": {"type": "object", "description": "per-field source: model id/runtime, region ids, 'visual' vs 'inferred'"}
+  }
+}

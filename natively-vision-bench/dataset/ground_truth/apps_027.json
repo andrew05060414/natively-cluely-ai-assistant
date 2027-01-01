@@ -1,0 +1,122 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "apps_027",
+ "scenario": "apps",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_apps_027",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "apps_027.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "d638aa1b9cce111774dd17ac208e5ff37557110e4a83db6a2af7297ce071e24d",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "meeting",
+ "screen_subtypes": [
+  "meeting",
+  "captions"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Video meeting",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "video_grid",
+   "bbox": [
+    40,
+    40,
+    2840,
+    1620
+   ],
+   "text": "Ana K.\nPriya S.\nMarco D.\n",
+   "reading_order": 0,
+   "clipped": true,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "captions",
+   "bbox": null,
+   "text": "Interviewer: Can you walk me through how you'd shard the messages table?",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r3",
+   "type": "controls",
+   "bbox": [
+    0,
+    1732,
+    2880,
+    1768
+   ],
+   "text": "Mute\nStop video\nShare\nLeave",
+   "reading_order": 2,
+   "clipped": true,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Ana K.",
+  "Priya S.",
+  "Marco D.",
+  "Interviewer: Can you walk me through how you'd shard the messages table?",
+  "Mute",
+  "Stop video",
+  "Share",
+  "Leave"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [
+   "Mute",
+   "Stop video",
+   "Share",
+   "Leave"
+  ],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "app_extra": {}
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "caption",
+   "type": "exact_reading",
+   "question": "What does the live caption say? Quote it.",
+   "answer": "Interviewer: Can you walk me through how you'd shard the messages table?",
+   "answer_type": "prose",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

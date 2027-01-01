@@ -1,0 +1,440 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_077a",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_077",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_077a.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "08ac9222e81bb11bba8357b067627980b3ae4551d30046cf69278ab76bf50f4a",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": "darkplus",
+  "mono_font": "monaco",
+  "code_px": 14,
+  "ui_font": "avenir",
+  "skin": "stacked",
+  "application": "HackPrep",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    88,
+    2880,
+    806
+   ],
+   "text": "280. Pair Sum Under Limit\nMedium\nGiven an integer array nums and an integer limit, return the number of index pairs (i, j) with i < j such that nums[i] + nums[j] < limit.\nExample 1:\nInput: nums = [1,5,3,2], limit = 6\nOutput: 3\nExample 2:\nInput: nums = [-1,0,2,3], limit = 2\nOutput: 2\nExample 3:\nInput: nums = [4,4,4], limit = 8\nOutput: 0\nConstraints:\n2 <= nums.length <= 10^5\n-10^9 <= nums[i], limit <= 10^9",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    0,
+    882,
+    2880,
+    1498
+   ],
+   "text": "int countPairs(int* nums, int numsSize, int limit) {\n    qsort(nums, numsSize, sizeof(int), cmp);\n    int i = 0, j = numsSize - 1;\n    long long count = 0;\n    while (i < j) {\n        if ((long long)nums[i] + nums[j] < limit) {\n            count += j - i;\n            i++;\n        } else {\n            j--;\n        }\n    }\n    return (int)count;\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "c"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    0,
+    1498,
+    2880,
+    1800
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nnums =\n[1,5,3,2]\nlimit =\n6\nExpected Output\n3\nRuntime Error\nIndexError: list index out of range",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "HackPrep",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "C",
+  "Auto",
+  "Run",
+  "Submit",
+  "280. Pair Sum Under Limit",
+  "Medium",
+  "Given an integer array nums and an integer limit, return the number of index pairs (i, j) with i < j such that nums[i] + nums[j] < limit.",
+  "Example 1:",
+  "Input: nums = [1,5,3,2], limit = 6",
+  "Output: 3",
+  "Example 2:",
+  "Input: nums = [-1,0,2,3], limit = 2",
+  "Output: 2",
+  "Example 3:",
+  "Input: nums = [4,4,4], limit = 8",
+  "Output: 0",
+  "Constraints:",
+  "2 <= nums.length <= 10^5",
+  "-10^9 <= nums[i], limit <= 10^9",
+  "int countPairs(int* nums, int numsSize, int limit) {",
+  "    qsort(nums, numsSize, sizeof(int), cmp);",
+  "    int i = 0, j = numsSize - 1;",
+  "    long long count = 0;",
+  "    while (i < j) {",
+  "        if ((long long)nums[i] + nums[j] < limit) {",
+  "            count += j - i;",
+  "            i++;",
+  "        } else {",
+  "            j--;",
+  "        }",
+  "    }",
+  "    return (int)count;",
+  "}",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "nums =",
+  "[1,5,3,2]",
+  "limit =",
+  "6",
+  "Expected Output",
+  "3",
+  "Runtime Error",
+  "IndexError: list index out of range"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "c",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "int countPairs(int* nums, int numsSize, int limit) {",
+     "visible_text": "int countPairs(int* nums, int numsSize, int limit) {",
+     "state": "full",
+     "bbox": [
+      89.6,
+      896,
+      963.6,
+      932
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    qsort(nums, numsSize, sizeof(int), cmp);",
+     "visible_text": "    qsort(nums, numsSize, sizeof(int), cmp);",
+     "state": "full",
+     "bbox": [
+      156.8,
+      938,
+      829.1,
+      974
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    int i = 0, j = numsSize - 1;",
+     "visible_text": "    int i = 0, j = numsSize - 1;",
+     "state": "full",
+     "bbox": [
+      156.8,
+      980,
+      627.5,
+      1016
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    long long count = 0;",
+     "visible_text": "    long long count = 0;",
+     "state": "full",
+     "bbox": [
+      156.8,
+      1022,
+      492.9,
+      1058
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    while (i < j) {",
+     "visible_text": "    while (i < j) {",
+     "state": "full",
+     "bbox": [
+      156.8,
+      1064,
+      409,
+      1100
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        if ((long long)nums[i] + nums[j] < limit) {",
+     "visible_text": "        if ((long long)nums[i] + nums[j] < limit) {",
+     "state": "full",
+     "bbox": [
+      224,
+      1106,
+      946.8,
+      1142
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "            count += j - i;",
+     "visible_text": "            count += j - i;",
+     "state": "full",
+     "bbox": [
+      291.2,
+      1148,
+      543.4,
+      1184
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "            i++;",
+     "visible_text": "            i++;",
+     "state": "full",
+     "bbox": [
+      291.2,
+      1190,
+      358.5,
+      1226
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "        } else {",
+     "visible_text": "        } else {",
+     "state": "full",
+     "bbox": [
+      224,
+      1232,
+      358.5,
+      1268
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "            j--;",
+     "visible_text": "            j--;",
+     "state": "full",
+     "bbox": [
+      291.2,
+      1274,
+      358.5,
+      1310
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      224,
+      1316,
+      240.8,
+      1352
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      156.8,
+      1358,
+      173.6,
+      1394
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "    return (int)count;",
+     "visible_text": "    return (int)count;",
+     "state": "full",
+     "bbox": [
+      156.8,
+      1400,
+      459.4,
+      1436
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      89.6,
+      1442,
+      106.4,
+      1478
+     ]
+    }
+   ],
+   "text": "int countPairs(int* nums, int numsSize, int limit) {\n    qsort(nums, numsSize, sizeof(int), cmp);\n    int i = 0, j = numsSize - 1;\n    long long count = 0;\n    while (i < j) {\n        if ((long long)nums[i] + nums[j] < limit) {\n            count += j - i;\n            i++;\n        } else {\n            j--;\n        }\n    }\n    return (int)count;\n}",
+   "strict_text": "int countPairs(int* nums, int numsSize, int limit) {\n    qsort(nums, numsSize, sizeof(int), cmp);\n    int i = 0, j = numsSize - 1;\n    long long count = 0;\n    while (i < j) {\n        if ((long long)nums[i] + nums[j] < limit) {\n            count += j - i;\n            i++;\n        } else {\n            j--;\n        }\n    }\n    return (int)count;\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "280. Pair Sum Under Limit",
+  "difficulty": "Medium",
+  "statement": "Given an integer array nums and an integer limit, return the number of index pairs (i, j) with i < j such that nums[i] + nums[j] < limit.",
+  "constraints": [
+   "2 <= nums.length <= 10^5",
+   "-10^9 <= nums[i], limit <= 10^9"
+  ],
+  "examples": [
+   {
+    "input": "nums = [1,5,3,2], limit = 6",
+    "output": "3"
+   },
+   {
+    "input": "nums = [-1,0,2,3], limit = 2",
+    "output": "2"
+   },
+   {
+    "input": "nums = [4,4,4], limit = 8",
+    "output": "0"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "nums = [1,5,3,2], limit = 6",
+   "expected_output": "3",
+   "actual_output": null,
+   "status": "runtime_error",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3"
+  ],
+  "active_tabs": [
+   "Case 1"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "runtime_error",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": false
+ },
+ "mutation": null,
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 4 of the code exactly (without the line number).",
+   "answer": "long long count = 0;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 7 of the code exactly (without the line number).",
+   "answer": "count += j - i;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "3",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Runtime Error",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "C",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

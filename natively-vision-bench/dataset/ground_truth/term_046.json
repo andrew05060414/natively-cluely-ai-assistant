@@ -1,0 +1,112 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_046",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_046",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_046.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "cc262003980c083f218157a2b74871a24dee8d28766bf30c1259b8f554983a4f",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": "courier",
+  "code_px": 15,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    25,
+    55,
+    1895,
+    1055
+   ],
+   "text": "2026-11-21T05:54:41.386Z ERROR [http] POST /v1/orders 500 1203ms err=\"deadline exceeded\"\n2026-11-19T05:54:46.253Z DEBUG [cache] hit ratio=0.961 keys=520\n2026-11-16T05:54:51.337Z DEBUG [cache] hit ratio=0.373 keys=677\n2026-11-15T05:54:58.033Z ERROR [worker] job j-7222 failed: timeout after 60s\ndev@buildbox ~/ledger % make\n[ 50%] Building C object CMakeFiles/lexer.dir/src/parser/lexer.c.o\n/src/parser/lexer.c:24:13: error: use of undeclared identifier 'TOK_STR'\n   24 |     t.kind = TOK_STR;\n      |              ^\n/src/parser/lexer.c:31:30: warning: comparison of integers of different signs: 'int' and 'size_t' [-Wsign-compare]\n   31 |     for (int i = 0; i < strlen(t.start); i++) {\n      |                     ~ ^ ~~~~~~~~~~~~~~~\n1 warning and 1 error generated.\nmake[2]: *** [CMakeFiles/lexer.dir/build.make:76: lexer.o] Error 1",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 213×60",
+  "2026-11-21T05:54:41.386Z ERROR [http] POST /v1/orders 500 1203ms err=\"deadline exceeded\"",
+  "2026-11-19T05:54:46.253Z DEBUG [cache] hit ratio=0.961 keys=520",
+  "2026-11-16T05:54:51.337Z DEBUG [cache] hit ratio=0.373 keys=677",
+  "2026-11-15T05:54:58.033Z ERROR [worker] job j-7222 failed: timeout after 60s",
+  "dev@buildbox ~/ledger % make",
+  "[ 50%] Building C object CMakeFiles/lexer.dir/src/parser/lexer.c.o",
+  "/src/parser/lexer.c:24:13: error: use of undeclared identifier 'TOK_STR'",
+  "   24 |     t.kind = TOK_STR;",
+  "      |              ^",
+  "/src/parser/lexer.c:31:30: warning: comparison of integers of different signs: 'int' and 'size_t' [-Wsign-compare]",
+  "   31 |     for (int i = 0; i < strlen(t.start); i++) {",
+  "      |                     ~ ^ ~~~~~~~~~~~~~~~",
+  "1 warning and 1 error generated.",
+  "make[2]: *** [CMakeFiles/lexer.dir/build.make:76: lexer.o] Error 1"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "cmake"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_cmake",
+   "type": "diagnosis",
+   "question": "What error does the compiler report and on which line?",
+   "answer": "use of undeclared identifier 'TOK_STR' on line 24",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "use",
+    "of",
+    "undeclared",
+    "identifier",
+    "'TOK_STR'",
+    "on",
+    "line",
+    "24"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "docu_028",
+ "scenario": "documents",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_docu_028",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "docu_028.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "f5dcb3db6f8b637abc72d99c37bc7bab734237c10f40bb935cec51c8c23ae4d4",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "document",
+ "screen_subtypes": [
+  "multicolumn"
+ ],
+ "render": {
+  "theme": "sepia",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Docs",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "document_body",
+   "bbox": [
+    140,
+    246,
+    2740,
+    1746
+   ],
+   "text": "1. A token\nA token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.\nConsistent hashing assigns each key to the first node clockwise on a ring of hash values. When a node joins, only the keys between it and its predecessor move, which keeps rebalancing cheap compared with modulo hashing.\n2. Bloom filters\nBloom filters answer set membership with no false negatives and a tunable false positive rate. With m bits, n items and k hash functions the false positive rate is about (1 - e^(-kn/m))^k.\nTwo-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes. Its weakness is blocking: if the coordinator fails after prepare, participants must wait while holding locks.\n3. Read replicas\nRead replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.\nIdempotency keys let clients retry a request safely. The server stores the first response for each key and returns it again for duplicates instead of repeating the side effect.",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Reading list summary",
+  "Updated 22 Nov 2026 · 9 min read",
+  "1. A token",
+  "A token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.",
+  "Consistent hashing assigns each key to the first node clockwise on a ring of hash values. When a node joins, only the keys between it and its predecessor move, which keeps rebalancing cheap compared with modulo hashing.",
+  "2. Bloom filters",
+  "Bloom filters answer set membership with no false negatives and a tunable false positive rate. With m bits, n items and k hash functions the false positive rate is about (1 - e^(-kn/m))^k.",
+  "Two-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes. Its weakness is blocking: if the coordinator fails after prepare, participants must wait while holding locks.",
+  "3. Read replicas",
+  "Read replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.",
+  "Idempotency keys let clients retry a request safely. The server stores the first response for each key and returns it again for duplicates instead of repeating the side effect."
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "document": {
+   "title": "Reading list summary",
+   "paragraphs": [
+    "A token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.",
+    "Consistent hashing assigns each key to the first node clockwise on a ring of hash values. When a node joins, only the keys between it and its predecessor move, which keeps rebalancing cheap compared with modulo hashing.",
+    "Bloom filters answer set membership with no false negatives and a tunable false positive rate. With m bits, n items and k hash functions the false positive rate is about (1 - e^(-kn/m))^k.",
+    "Two-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes. Its weakness is blocking: if the coordinator fails after prepare, participants must wait while holding locks.",
+    "Read replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.",
+    "Idempotency keys let clients retry a request safely. The server stores the first response for each key and returns it again for duplicates instead of repeating the side effect."
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "doc_title",
+   "type": "field",
+   "question": "What is the document title?",
+   "answer": "Reading list summary",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "first_sentence",
+   "type": "exact_reading",
+   "question": "Quote the first sentence of paragraph 2 of the body text.",
+   "answer": "Consistent hashing assigns each key to the first node clockwise on a ring of hash values.",
+   "answer_type": "prose",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

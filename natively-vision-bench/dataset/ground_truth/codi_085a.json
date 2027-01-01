@@ -1,0 +1,466 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_085a",
+ "scenario": "coding_challenge",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_codi_085",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_085a.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "1d91e8dfbc56ca7d488a038afd175a026e1f34dec3421602bbd9c4328d0bdb21",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "github",
+  "mono_font": "courier",
+  "code_px": 14,
+  "ui_font": "helvetica",
+  "skin": "stacked",
+  "application": "HackPrep",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    1920,
+    479
+   ],
+   "text": "2857. Rotate Ledger\nEasy\nRotate the array entries to the right by k positions in place and return the rotated array. k may be larger than the length of the array.\nExample 1:\nInput: entries = [1,2,3,4,5], k = 2\nOutput: [4,5,1,2,3]\nExample 2:\nInput: entries = [9,8], k = 5\nOutput: [8,9]\nConstraints:\n1 <= entries.length <= 10^5\n0 <= k <= 10^9",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    0,
+    517,
+    1920,
+    889
+   ],
+   "text": "class Solution {\n    public void rotate(int[] entries, int k) {\n        int n = entries.length;\n        k %= n;\n        reverse(entries, 0, n - 1);\n        reverse(entries, 0, k - 1);\n        reverse(entries, k, n - 1);\n    }\n    private void reverse(int[] a, int i, int j) {\n        while (i < j) {\n            int t = a[i];\n            a[i++] = a[j];\n            a[j--] = t;\n        }\n    }\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "java"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    0,
+    889,
+    1920,
+    1080
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nentries =\n[9,8]\nk =\n5\nExpected Output\n[8,9]",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "HackPrep",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "Java",
+  "Auto",
+  "2857. Rotate Ledger",
+  "Easy",
+  "Rotate the array entries to the right by k positions in place and return the rotated array. k may be larger than the length of the array.",
+  "Example 1:",
+  "Input: entries = [1,2,3,4,5], k = 2",
+  "Output: [4,5,1,2,3]",
+  "Example 2:",
+  "Input: entries = [9,8], k = 5",
+  "Output: [8,9]",
+  "Constraints:",
+  "1 <= entries.length <= 10^5",
+  "0 <= k <= 10^9",
+  "class Solution {",
+  "    public void rotate(int[] entries, int k) {",
+  "        int n = entries.length;",
+  "        k %= n;",
+  "        reverse(entries, 0, n - 1);",
+  "        reverse(entries, 0, k - 1);",
+  "        reverse(entries, k, n - 1);",
+  "    }",
+  "    private void reverse(int[] a, int i, int j) {",
+  "        while (i < j) {",
+  "            int t = a[i];",
+  "            a[i++] = a[j];",
+  "            a[j--] = t;",
+  "        }",
+  "    }",
+  "}",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "entries =",
+  "[9,8]",
+  "k =",
+  "5",
+  "Expected Output",
+  "[8,9]"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "java",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "class Solution {",
+     "visible_text": "class Solution {",
+     "state": "full",
+     "bbox": [
+      44.8,
+      525,
+      179.3,
+      541
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    public void rotate(int[] entries, int k) {",
+     "visible_text": "    public void rotate(int[] entries, int k) {",
+     "state": "full",
+     "bbox": [
+      78.4,
+      546,
+      431.4,
+      562
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "        int n = entries.length;",
+     "visible_text": "        int n = entries.length;",
+     "state": "full",
+     "bbox": [
+      112,
+      567,
+      305.3,
+      583
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        k %= n;",
+     "visible_text": "        k %= n;",
+     "state": "full",
+     "bbox": [
+      112,
+      588,
+      170.8,
+      604
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        reverse(entries, 0, n - 1);",
+     "visible_text": "        reverse(entries, 0, n - 1);",
+     "state": "full",
+     "bbox": [
+      112,
+      609,
+      338.9,
+      625
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        reverse(entries, 0, k - 1);",
+     "visible_text": "        reverse(entries, 0, k - 1);",
+     "state": "full",
+     "bbox": [
+      112,
+      630,
+      338.9,
+      646
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "        reverse(entries, k, n - 1);",
+     "visible_text": "        reverse(entries, k, n - 1);",
+     "state": "full",
+     "bbox": [
+      112,
+      651,
+      338.9,
+      667
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      78.4,
+      672,
+      86.8,
+      688
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 10,
+     "text": "    private void reverse(int[] a, int i, int j) {",
+     "visible_text": "    private void reverse(int[] a, int i, int j) {",
+     "state": "full",
+     "bbox": [
+      78.4,
+      714,
+      456.6,
+      730
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "        while (i < j) {",
+     "visible_text": "        while (i < j) {",
+     "state": "full",
+     "bbox": [
+      112,
+      735,
+      238.1,
+      751
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "            int t = a[i];",
+     "visible_text": "            int t = a[i];",
+     "state": "full",
+     "bbox": [
+      145.6,
+      756,
+      254.9,
+      772
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "            a[i++] = a[j];",
+     "visible_text": "            a[i++] = a[j];",
+     "state": "full",
+     "bbox": [
+      145.6,
+      777,
+      263.3,
+      793
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "            a[j--] = t;",
+     "visible_text": "            a[j--] = t;",
+     "state": "full",
+     "bbox": [
+      145.6,
+      798,
+      238.1,
+      814
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      112,
+      819,
+      120.4,
+      835
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      78.4,
+      840,
+      86.8,
+      856
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      44.8,
+      861,
+      53.2,
+      877
+     ]
+    }
+   ],
+   "text": "class Solution {\n    public void rotate(int[] entries, int k) {\n        int n = entries.length;\n        k %= n;\n        reverse(entries, 0, n - 1);\n        reverse(entries, 0, k - 1);\n        reverse(entries, k, n - 1);\n    }\n\n    private void reverse(int[] a, int i, int j) {\n        while (i < j) {\n            int t = a[i];\n            a[i++] = a[j];\n            a[j--] = t;\n        }\n    }\n}",
+   "strict_text": "class Solution {\n    public void rotate(int[] entries, int k) {\n        int n = entries.length;\n        k %= n;\n        reverse(entries, 0, n - 1);\n        reverse(entries, 0, k - 1);\n        reverse(entries, k, n - 1);\n    }\n\n    private void reverse(int[] a, int i, int j) {\n        while (i < j) {\n            int t = a[i];\n            a[i++] = a[j];\n            a[j--] = t;\n        }\n    }\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "2857. Rotate Ledger",
+  "difficulty": "Easy",
+  "statement": "Rotate the array entries to the right by k positions in place and return the rotated array. k may be larger than the length of the array.",
+  "constraints": [
+   "1 <= entries.length <= 10^5",
+   "0 <= k <= 10^9"
+  ],
+  "examples": [
+   {
+    "input": "entries = [1,2,3,4,5], k = 2",
+    "output": "[4,5,1,2,3]"
+   },
+   {
+    "input": "entries = [9,8], k = 5",
+    "output": "[8,9]"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "entries = [9,8], k = 5",
+   "expected_output": "[8,9]",
+   "actual_output": null,
+   "status": "unknown",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2"
+  ],
+  "active_tabs": [
+   "Case 2"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "unknown",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": false
+ },
+ "mutation": null,
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 12 of the code exactly (without the line number).",
+   "answer": "int t = a[i];",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 6 of the code exactly (without the line number).",
+   "answer": "reverse(entries, 0, k - 1);",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "[8,9]",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "not run",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Java",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

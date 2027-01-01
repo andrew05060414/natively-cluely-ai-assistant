@@ -1,0 +1,191 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "syst_027",
+ "scenario": "system_design",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_syst_027",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "syst_027.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "b8d375a16d317e78d2ab3168efeab75a56bb426a8eedbce631430b7b7bab6ea8",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "diagram",
+ "screen_subtypes": [
+  "sequence_diagram"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Diagram editor",
+  "hand_drawn": true
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "diagram",
+   "bbox": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "text": "Browser\nApp Server\nAuth Server\nResource API\n1. GET /login\n2. 302 to /authorize\n3. GET /authorize\n4. 302 ?code=...\n5. GET /callback?code\n6. POST /token\n7. access_token\n8. GET /me (Bearer)",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Browser",
+  "App Server",
+  "Auth Server",
+  "Resource API",
+  "1. GET /login",
+  "2. 302 to /authorize",
+  "3. GET /authorize",
+  "4. 302 ?code=...",
+  "5. GET /callback?code",
+  "6. POST /token",
+  "7. access_token",
+  "8. GET /me (Bearer)"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [
+  {
+   "kind": "sequence",
+   "nodes": [
+    {
+     "label": "Browser",
+     "shape": "lifeline"
+    },
+    {
+     "label": "App Server",
+     "shape": "lifeline"
+    },
+    {
+     "label": "Auth Server",
+     "shape": "lifeline"
+    },
+    {
+     "label": "Resource API",
+     "shape": "lifeline"
+    }
+   ],
+   "edges": [
+    {
+     "from": "Browser",
+     "to": "App Server",
+     "label": "1. GET /login",
+     "order": 1
+    },
+    {
+     "from": "App Server",
+     "to": "Browser",
+     "label": "2. 302 to /authorize",
+     "order": 2
+    },
+    {
+     "from": "Browser",
+     "to": "Auth Server",
+     "label": "3. GET /authorize",
+     "order": 3
+    },
+    {
+     "from": "Auth Server",
+     "to": "Browser",
+     "label": "4. 302 ?code=...",
+     "order": 4
+    },
+    {
+     "from": "Browser",
+     "to": "App Server",
+     "label": "5. GET /callback?code",
+     "order": 5
+    },
+    {
+     "from": "App Server",
+     "to": "Auth Server",
+     "label": "6. POST /token",
+     "order": 6
+    },
+    {
+     "from": "Auth Server",
+     "to": "App Server",
+     "label": "7. access_token",
+     "order": 7
+    },
+    {
+     "from": "App Server",
+     "to": "Resource API",
+     "label": "8. GET /me (Bearer)",
+     "order": 8
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "edge_dir",
+   "type": "graph_relationship",
+   "question": "In the diagram, is there an arrow pointing from 'App Server' to 'Browser'? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_dir2",
+   "type": "graph_relationship",
+   "question": "Is there an arrow pointing from 'Browser' to 'App Server'? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "out_edges",
+   "type": "graph_relationship",
+   "question": "List every node that 'App Server' has an outgoing arrow to.",
+   "answer": "Auth Server, Browser, Resource API",
+   "answer_type": "set",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_label",
+   "type": "graph_relationship",
+   "question": "What is the label on the arrow from 'Browser' to 'App Server'?",
+   "answer": "1. GET /login",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

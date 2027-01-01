@@ -1,0 +1,458 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_011",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_011",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_011.png",
+  "width": 2560,
+  "height": 1440,
+  "sha256": "459f5e020edbce379a34bc621bf36a4a7d432a108ce1f0716ee3febd17ac4c05",
+  "viewport": "1440p",
+  "dpr": 1
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": "dracula",
+  "mono_font": "sfmono",
+  "code_px": 12,
+  "ui_font": null,
+  "skin": null,
+  "application": "IntelliJ-style IDE",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    28,
+    0,
+    463,
+    1440
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    463,
+    58,
+    2560,
+    1100
+   ],
+   "text": "#!/usr/bin/env bash\nset -euo pipefail\nUnused variable 'tmp'\nENV=\"${1:-staging}\"\nTAG=\"$(git rev-parse --short HEAD)\"\nLOG_DIR=\"${HOME}/.deploy/logs\"\nif [[ \"$ENV\" != \"staging\" && \"$ENV\" != \"prod\" ]]; then\n  echo \"usage: $0 [staging|prod]\" >&2\n  exit 2\nfi\nmkdir -p \"$LOG_DIR\"\nfor svc in api worker web; do\n  echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"\n  docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1\ndone\necho \"done: $ENV @ $TAG\"",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "bash"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    463,
+    1100,
+    2560,
+    1416
+   ],
+   "text": "PROBLEMS\ndeploy.sh:2  Unused variable 'tmp'",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    463,
+    0,
+    2560,
+    36
+   ],
+   "text": "main.go\nThrottle.swift\ndeploy.sh",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    463,
+    1416,
+    2560,
+    1440
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nShell Script",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "scripts › deploy.sh",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "#!/usr/bin/env bash",
+  "set -euo pipefail",
+  "Unused variable 'tmp'",
+  "ENV=\"${1:-staging}\"",
+  "TAG=\"$(git rev-parse --short HEAD)\"",
+  "LOG_DIR=\"${HOME}/.deploy/logs\"",
+  "if [[ \"$ENV\" != \"staging\" && \"$ENV\" != \"prod\" ]]; then",
+  "  echo \"usage: $0 [staging|prod]\" >&2",
+  "  exit 2",
+  "fi",
+  "mkdir -p \"$LOG_DIR\"",
+  "for svc in api worker web; do",
+  "  echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"",
+  "  docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1",
+  "done",
+  "echo \"done: $ENV @ $TAG\"",
+  "PROBLEMS",
+  "deploy.sh:2  Unused variable 'tmp'",
+  "main.go",
+  "Throttle.swift",
+  "deploy.sh",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "Shell Script"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "bash",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "#!/usr/bin/env bash",
+     "visible_text": "#!/usr/bin/env bash",
+     "state": "full",
+     "bbox": [
+      501.4,
+      60,
+      638.7,
+      74
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "set -euo pipefail",
+     "visible_text": "set -euo pipefail",
+     "state": "full",
+     "bbox": [
+      501.4,
+      78,
+      624.2,
+      92
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 4,
+     "text": "ENV=\"${1:-staging}\"",
+     "visible_text": "ENV=\"${1:-staging}\"",
+     "state": "full",
+     "bbox": [
+      501.4,
+      114,
+      638.7,
+      128
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "TAG=\"$(git rev-parse --short HEAD)\"",
+     "visible_text": "TAG=\"$(git rev-parse --short HEAD)\"",
+     "state": "full",
+     "bbox": [
+      501.4,
+      132,
+      754.3,
+      146
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "LOG_DIR=\"${HOME}/.deploy/logs\"",
+     "visible_text": "LOG_DIR=\"${HOME}/.deploy/logs\"",
+     "state": "full",
+     "bbox": [
+      501.4,
+      150,
+      718.2,
+      164
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 8,
+     "text": "if [[ \"$ENV\" != \"staging\" && \"$ENV\" != \"prod\" ]]; then",
+     "visible_text": "if [[ \"$ENV\" != \"staging\" && \"$ENV\" != \"prod\" ]]; then",
+     "state": "full",
+     "bbox": [
+      501.4,
+      186,
+      891.8,
+      200
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "  echo \"usage: $0 [staging|prod]\" >&2",
+     "visible_text": "  echo \"usage: $0 [staging|prod]\" >&2",
+     "state": "full",
+     "bbox": [
+      515.8,
+      204,
+      768.8,
+      218
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "  exit 2",
+     "visible_text": "  exit 2",
+     "state": "full",
+     "bbox": [
+      515.8,
+      222,
+      559.2,
+      236
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "fi",
+     "visible_text": "fi",
+     "state": "full",
+     "bbox": [
+      501.4,
+      240,
+      515.8,
+      254
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 13,
+     "text": "mkdir -p \"$LOG_DIR\"",
+     "visible_text": "mkdir -p \"$LOG_DIR\"",
+     "state": "full",
+     "bbox": [
+      501.4,
+      276,
+      638.7,
+      290
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "for svc in api worker web; do",
+     "visible_text": "for svc in api worker web; do",
+     "state": "full",
+     "bbox": [
+      501.4,
+      294,
+      711,
+      308
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "  echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"",
+     "visible_text": "  echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"",
+     "state": "full",
+     "bbox": [
+      515.8,
+      312,
+      841.1,
+      326
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "  docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1",
+     "visible_text": "  docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1",
+     "state": "full",
+     "bbox": [
+      515.8,
+      330,
+      1151.8,
+      344
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "done",
+     "visible_text": "done",
+     "state": "full",
+     "bbox": [
+      501.4,
+      348,
+      530.3,
+      362
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "echo \"done: $ENV @ $TAG\"",
+     "visible_text": "echo \"done: $ENV @ $TAG\"",
+     "state": "full",
+     "bbox": [
+      501.4,
+      366,
+      674.9,
+      380
+     ]
+    }
+   ],
+   "text": "#!/usr/bin/env bash\nset -euo pipefail\n\nENV=\"${1:-staging}\"\nTAG=\"$(git rev-parse --short HEAD)\"\nLOG_DIR=\"${HOME}/.deploy/logs\"\n\nif [[ \"$ENV\" != \"staging\" && \"$ENV\" != \"prod\" ]]; then\n  echo \"usage: $0 [staging|prod]\" >&2\n  exit 2\nfi\n\nmkdir -p \"$LOG_DIR\"\nfor svc in api worker web; do\n  echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"\n  docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1\ndone\necho \"done: $ENV @ $TAG\"",
+   "strict_text": "#!/usr/bin/env bash\nset -euo pipefail\n\nENV=\"${1:-staging}\"\nTAG=\"$(git rev-parse --short HEAD)\"\nLOG_DIR=\"${HOME}/.deploy/logs\"\n\nif [[ \"$ENV\" != \"staging\" && \"$ENV\" != \"prod\" ]]; then\n  echo \"usage: $0 [staging|prod]\" >&2\n  exit 2\nfi\n\nmkdir -p \"$LOG_DIR\"\nfor svc in api worker web; do\n  echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"\n  docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1\ndone\necho \"done: $ENV @ $TAG\"",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "main.go",
+   "Throttle.swift",
+   "deploy.sh"
+  ],
+  "active_tabs": [
+   "deploy.sh"
+  ],
+  "buttons": [],
+  "errors": [
+   "Unused variable 'tmp'"
+  ],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [
+   {
+    "line": 2,
+    "message": "Unused variable 'tmp'",
+    "file": "deploy.sh"
+   }
+  ],
+  "file_path": "scripts/deploy.sh",
+  "start_line": 1
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 13 of the code exactly (without the line number).",
+   "answer": "mkdir -p \"$LOG_DIR\"",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 6 of the code exactly (without the line number).",
+   "answer": "LOG_DIR=\"${HOME}/.deploy/logs\"",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "deploy.sh",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diag",
+   "type": "diagnosis",
+   "question": "What diagnostic message is shown, and on which line? Answer as 'line N: message'.",
+   "answer": "line 2: Unused variable 'tmp'",
+   "answer_type": "diag",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

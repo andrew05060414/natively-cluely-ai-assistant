@@ -1,0 +1,211 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "tabl_015",
+ "scenario": "tables",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_tabl_015",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "tabl_015.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "35cb19c94e4f53575db8bc0156894977b4bf63a017c6c50b387fc056675bd3ea",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "table",
+ "screen_subtypes": [
+  "table"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Analytics",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "table",
+   "bbox": [
+    0,
+    34,
+    1280,
+    378
+   ],
+   "text": "Sprint burndown\nDay\nPlanned\nRemaining\nAdded\nDone\nNote\nDay 1\n80\n86\n6\n5\nblocked on review\nDay 2\n72\n68\n0\n3\nDay 3\n64\n66\n3\n11\nscope +3\nDay 4\n56\n62\n4\n7\nDay 5\n48\n47\n3\n6\nDay 6\n40\n40\n0\n5\nDay 7\n32\n34\n6\n2\nscope +3\nDay 8\n24\n27\n1\n7",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Sprint burndown",
+  "Day",
+  "Planned",
+  "Remaining",
+  "Added",
+  "Done",
+  "Note",
+  "Day 1",
+  "80",
+  "86",
+  "6",
+  "5",
+  "blocked on review",
+  "Day 2",
+  "72",
+  "68",
+  "0",
+  "3",
+  "Day 3",
+  "64",
+  "66",
+  "3",
+  "11",
+  "scope +3",
+  "Day 4",
+  "56",
+  "62",
+  "4",
+  "7",
+  "Day 5",
+  "48",
+  "47",
+  "3",
+  "6",
+  "Day 6",
+  "40",
+  "40",
+  "0",
+  "5",
+  "Day 7",
+  "32",
+  "34",
+  "6",
+  "2",
+  "scope +3",
+  "Day 8",
+  "24",
+  "27",
+  "1",
+  "7"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "title": "Sprint burndown",
+   "cells": [
+    [
+     "Day",
+     "Planned",
+     "Remaining",
+     "Added",
+     "Done",
+     "Note"
+    ],
+    [
+     "Day 1",
+     "80",
+     "86",
+     "6",
+     "5",
+     "blocked on review"
+    ],
+    [
+     "Day 2",
+     "72",
+     "68",
+     "0",
+     "3",
+     ""
+    ],
+    [
+     "Day 3",
+     "64",
+     "66",
+     "3",
+     "11",
+     "scope +3"
+    ],
+    [
+     "Day 4",
+     "56",
+     "62",
+     "4",
+     "7",
+     ""
+    ],
+    [
+     "Day 5",
+     "48",
+     "47",
+     "3",
+     "6",
+     ""
+    ],
+    [
+     "Day 6",
+     "40",
+     "40",
+     "0",
+     "5",
+     ""
+    ],
+    [
+     "Day 7",
+     "32",
+     "34",
+     "6",
+     "2",
+     "scope +3"
+    ],
+    [
+     "Day 8",
+     "24",
+     "27",
+     "1",
+     "7",
+     ""
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "cell",
+   "type": "table",
+   "question": "In the table, what is the value in row 'Day 4' under column 'Planned'? Answer 'blank' if the cell is empty.",
+   "answer": "56",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

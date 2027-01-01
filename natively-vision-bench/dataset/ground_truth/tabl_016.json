@@ -1,0 +1,188 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "tabl_016",
+ "scenario": "tables",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_tabl_016",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "tabl_016.png",
+  "width": 3840,
+  "height": 2160,
+  "sha256": "c326e36f1f13a2d16fda0084622370a559902831f71d7c270890f337948bc424",
+  "viewport": "4k",
+  "dpr": 2
+ },
+ "screen_type": "table",
+ "screen_subtypes": [
+  "table"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Analytics",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "table",
+   "bbox": [
+    0,
+    68,
+    3840,
+    582
+   ],
+   "text": "Service latency (ms)\nEndpoint\np50\np90\np99\nErrors\nΔ vs last wk\n/v1/items\n94\n188\n1034\n12\n-10%\n/v1/orders\n23\n46\n138\n22\n+1%\n/v1/session\n9\n27\n108\n87\n+13%\n/v1/search\n116\n232\n1276\n117\n-34%\n/healthz\n8\n24\n80\n174\n+20%\n/v1/export\n28\n84\n196\n36\n-32%",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Service latency (ms)",
+  "Endpoint",
+  "p50",
+  "p90",
+  "p99",
+  "Errors",
+  "Δ vs last wk",
+  "/v1/items",
+  "94",
+  "188",
+  "1034",
+  "12",
+  "-10%",
+  "/v1/orders",
+  "23",
+  "46",
+  "138",
+  "22",
+  "+1%",
+  "/v1/session",
+  "9",
+  "27",
+  "108",
+  "87",
+  "+13%",
+  "/v1/search",
+  "116",
+  "232",
+  "1276",
+  "117",
+  "-34%",
+  "/healthz",
+  "8",
+  "24",
+  "80",
+  "174",
+  "+20%",
+  "/v1/export",
+  "28",
+  "84",
+  "196",
+  "36",
+  "-32%"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "title": "Service latency (ms)",
+   "cells": [
+    [
+     "Endpoint",
+     "p50",
+     "p90",
+     "p99",
+     "Errors",
+     "Δ vs last wk"
+    ],
+    [
+     "/v1/items",
+     "94",
+     "188",
+     "1034",
+     "12",
+     "-10%"
+    ],
+    [
+     "/v1/orders",
+     "23",
+     "46",
+     "138",
+     "22",
+     "+1%"
+    ],
+    [
+     "/v1/session",
+     "9",
+     "27",
+     "108",
+     "87",
+     "+13%"
+    ],
+    [
+     "/v1/search",
+     "116",
+     "232",
+     "1276",
+     "117",
+     "-34%"
+    ],
+    [
+     "/healthz",
+     "8",
+     "24",
+     "80",
+     "174",
+     "+20%"
+    ],
+    [
+     "/v1/export",
+     "28",
+     "84",
+     "196",
+     "36",
+     "-32%"
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "cell",
+   "type": "table",
+   "question": "In the table, what is the value in row '/v1/orders' under column 'Δ vs last wk'? Answer 'blank' if the cell is empty.",
+   "answer": "+1%",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

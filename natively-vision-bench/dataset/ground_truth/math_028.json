@@ -1,0 +1,172 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_028",
+ "scenario": "math",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_math_028",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_028.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "14fc96a48074578adcdc3eefce82b927245d20fdc6745dd26cd2e57495e3e17e",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "table",
+ "screen_subtypes": [
+  "complexity"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "table",
+   "bbox": [
+    0,
+    60,
+    2880,
+    596
+   ],
+   "text": "Complexity cheat sheet\nAlgorithm\nTime\nSpace\nBinary search\nO(log n)\nO(1)\nQuicksort (avg)\nO(n log n)\nO(log n)\nFloyd–Warshall\nO(V^3)\nO(V^2)\nUnion-Find (α)\nO(α(n))\nO(n)\nCounting sort\nO(n + k)\nO(k)",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Complexity cheat sheet",
+  "Algorithm",
+  "Time",
+  "Space",
+  "Binary search",
+  "O(log n)",
+  "O(1)",
+  "Quicksort (avg)",
+  "O(n log n)",
+  "O(log n)",
+  "Floyd–Warshall",
+  "O(V^3)",
+  "O(V^2)",
+  "Union-Find (α)",
+  "O(α(n))",
+  "O(n)",
+  "Counting sort",
+  "O(n + k)",
+  "O(k)"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "cells": [
+    [
+     "Algorithm",
+     "Time",
+     "Space"
+    ],
+    [
+     "Binary search",
+     "O(log n)",
+     "O(1)"
+    ],
+    [
+     "Quicksort (avg)",
+     "O(n log n)",
+     "O(log n)"
+    ],
+    [
+     "Floyd–Warshall",
+     "O(V^3)",
+     "O(V^2)"
+    ],
+    [
+     "Union-Find (α)",
+     "O(α(n))",
+     "O(n)"
+    ],
+    [
+     "Counting sort",
+     "O(n + k)",
+     "O(k)"
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {
+  "math_extra": {
+   "table": [
+    [
+     "Algorithm",
+     "Time",
+     "Space"
+    ],
+    [
+     "Binary search",
+     "O(log n)",
+     "O(1)"
+    ],
+    [
+     "Quicksort (avg)",
+     "O(n log n)",
+     "O(log n)"
+    ],
+    [
+     "Floyd–Warshall",
+     "O(V^3)",
+     "O(V^2)"
+    ],
+    [
+     "Union-Find (α)",
+     "O(α(n))",
+     "O(n)"
+    ],
+    [
+     "Counting sort",
+     "O(n + k)",
+     "O(k)"
+    ]
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "cx",
+   "type": "table",
+   "question": "What time complexity is listed for Quicksort (avg)?",
+   "answer": "O(n log n)",
+   "answer_type": "math",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

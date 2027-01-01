@@ -1,0 +1,105 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "docu_025",
+ "scenario": "documents",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_docu_025",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "docu_025.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "8bbd45fdc03dc71cd5b92313e5eafef9fde9f63a59d82a268c0b13cec5bcaf65",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "slide",
+ "screen_subtypes": [
+  "slide"
+ ],
+ "render": {
+  "theme": "sepia",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Slides",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "slide",
+   "bbox": [
+    0,
+    0,
+    2880,
+    1800
+   ],
+   "text": "Designing the ingest tier\n• Write-ahead logging records every change before it is applied to the data files.\n• Idempotency keys let clients retry a request safely.\n• Backpressure lets a slow consumer signal an upstream producer to reduce its rate.\nPlatform Eng · 29/2",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Designing the ingest tier",
+  "• Write-ahead logging records every change before it is applied to the data files.",
+  "• Idempotency keys let clients retry a request safely.",
+  "• Backpressure lets a slow consumer signal an upstream producer to reduce its rate.",
+  "Platform Eng · 29/2"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "document": {
+   "title": "Designing the ingest tier",
+   "bullets": [
+    "Write-ahead logging records every change before it is applied to the data files.",
+    "Idempotency keys let clients retry a request safely.",
+    "Backpressure lets a slow consumer signal an upstream producer to reduce its rate."
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "slide_title",
+   "type": "field",
+   "question": "What is the slide title?",
+   "answer": "Designing the ingest tier",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "bullets",
+   "type": "count",
+   "question": "How many bullet points are on the slide?",
+   "answer": "3",
+   "answer_type": "number",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

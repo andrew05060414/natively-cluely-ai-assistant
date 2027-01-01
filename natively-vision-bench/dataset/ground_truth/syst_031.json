@@ -1,0 +1,188 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "syst_031",
+ "scenario": "system_design",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_syst_031",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "syst_031.png",
+  "width": 2560,
+  "height": 1440,
+  "sha256": "f656bfe17271f066ab4ec6c8b6907b8ea4d6ec921c8475e42bcb1bfa87ac40aa",
+  "viewport": "1440p",
+  "dpr": 1
+ },
+ "screen_type": "diagram",
+ "screen_subtypes": [
+  "system_design"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Diagram editor",
+  "hand_drawn": false
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "diagram",
+   "bbox": [
+    0,
+    0,
+    2560,
+    1440
+   ],
+   "text": "POST /charge\nscore\nauthorize\ndebit/credit\nevent\nPOST callback\nCheckout\nPayments API\nFraud Check\nLedger\nCard Network\nWebhook Relay\nMerchant",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "POST /charge",
+  "score",
+  "authorize",
+  "debit/credit",
+  "event",
+  "POST callback",
+  "Checkout",
+  "Payments API",
+  "Fraud Check",
+  "Ledger",
+  "Card Network",
+  "Webhook Relay",
+  "Merchant"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [
+  {
+   "kind": "system",
+   "nodes": [
+    {
+     "label": "Checkout",
+     "shape": "box"
+    },
+    {
+     "label": "Payments API",
+     "shape": "box"
+    },
+    {
+     "label": "Fraud Check",
+     "shape": "box"
+    },
+    {
+     "label": "Ledger",
+     "shape": "box"
+    },
+    {
+     "label": "Card Network",
+     "shape": "box"
+    },
+    {
+     "label": "Webhook Relay",
+     "shape": "box"
+    },
+    {
+     "label": "Merchant",
+     "shape": "box"
+    }
+   ],
+   "edges": [
+    {
+     "from": "Checkout",
+     "to": "Payments API",
+     "label": "POST /charge"
+    },
+    {
+     "from": "Payments API",
+     "to": "Fraud Check",
+     "label": "score"
+    },
+    {
+     "from": "Payments API",
+     "to": "Card Network",
+     "label": "authorize"
+    },
+    {
+     "from": "Payments API",
+     "to": "Ledger",
+     "label": "debit/credit"
+    },
+    {
+     "from": "Ledger",
+     "to": "Webhook Relay",
+     "label": "event"
+    },
+    {
+     "from": "Webhook Relay",
+     "to": "Merchant",
+     "label": "POST callback"
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "edge_dir",
+   "type": "graph_relationship",
+   "question": "In the diagram, is there an arrow pointing from 'Webhook Relay' to 'Ledger'? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_dir2",
+   "type": "graph_relationship",
+   "question": "Is there an arrow pointing from 'Webhook Relay' to 'Merchant'? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "out_edges",
+   "type": "graph_relationship",
+   "question": "List every node that 'Webhook Relay' has an outgoing arrow to.",
+   "answer": "Merchant",
+   "answer_type": "set",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_label",
+   "type": "graph_relationship",
+   "question": "What is the label on the arrow from 'Webhook Relay' to 'Merchant'?",
+   "answer": "POST callback",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

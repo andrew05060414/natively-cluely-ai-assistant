@@ -1,0 +1,496 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_069",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_069",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_069.png",
+  "width": 2560,
+  "height": 1080,
+  "sha256": "f409b7b2493442d51f887492cb8c1fe415618b7d1ccd239d35965e10d435a3f4",
+  "viewport": "ultrawide",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": "dracula",
+  "mono_font": "ptmono",
+  "code_px": 14,
+  "ui_font": "avenir",
+  "skin": "stacked",
+  "application": "HackPrep",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    2560,
+    479
+   ],
+   "text": "182. Bracket Depth Report\nEasy\nGiven a string s made of the characters '(', ')', '[' and ']', return the maximum nesting depth if the brackets are balanced and correctly matched. Otherwise return -1.\nExample 1:\nInput: s = \"([()])\"\nOutput: 3\nExample 2:\nInput: s = \"(]\"\nOutput: -1\nExample 3:\nInput: s = \"[][]((()))\"\nOutput: 3\nConstraints:\n1 <= s.length <= 10^4\ns contains only ()[]",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    0,
+    517,
+    2560,
+    889
+   ],
+   "text": "class Solution {\n    public int bracketDepth(String s) {\n        Deque<Character> stack = new ArrayDeque<>();\n        int best = 0;\n        for (char ch : s.toCharArray()) {\n            if (ch == '(' || ch == '[') {\n                stack.push(ch);\n                best = Math.max(best, stack.size());\n            } else {\n                char want = (ch == ')') ? '(' : '[';\n                if (stack.isEmpty() || stack.peek() != want) {\n                    return -1;\n                }\n                stack.pop();\n            }\n        }\n        return stack.isEmpty() ? best : -1;\n",
+   "reading_order": 1,
+   "clipped": true,
+   "lang": "java"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    0,
+    889,
+    2560,
+    1080
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\nCase 5\ns =\n\"[][]((()))\"\nExpected Output\n3",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "HackPrep",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Java",
+  "Auto",
+  "Run",
+  "Submit",
+  "182. Bracket Depth Report",
+  "Easy",
+  "Given a string s made of the characters '(', ')', '[' and ']', return the maximum nesting depth if the brackets are balanced and correctly matched. Otherwise return -1.",
+  "Example 1:",
+  "Input: s = \"([()])\"",
+  "Output: 3",
+  "Example 2:",
+  "Input: s = \"(]\"",
+  "Output: -1",
+  "Example 3:",
+  "Input: s = \"[][]((()))\"",
+  "Output: 3",
+  "Constraints:",
+  "1 <= s.length <= 10^4",
+  "s contains only ()[]",
+  "class Solution {",
+  "    public int bracketDepth(String s) {",
+  "        Deque<Character> stack = new ArrayDeque<>();",
+  "        int best = 0;",
+  "        for (char ch : s.toCharArray()) {",
+  "            if (ch == '(' || ch == '[') {",
+  "                stack.push(ch);",
+  "                best = Math.max(best, stack.size());",
+  "            } else {",
+  "                char want = (ch == ')') ? '(' : '[';",
+  "                if (stack.isEmpty() || stack.peek() != want) {",
+  "                    return -1;",
+  "                }",
+  "                stack.pop();",
+  "            }",
+  "        }",
+  "        return stack.isEmpty() ? best : -1;",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "Case 5",
+  "s =",
+  "\"[][]((()))\"",
+  "Expected Output",
+  "3"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "java",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "class Solution {",
+     "visible_text": "class Solution {",
+     "state": "full",
+     "bbox": [
+      44.8,
+      526,
+      179.2,
+      541
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    public int bracketDepth(String s) {",
+     "visible_text": "    public int bracketDepth(String s) {",
+     "state": "full",
+     "bbox": [
+      78.4,
+      547,
+      372.5,
+      562
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "        Deque<Character> stack = new ArrayDeque<>();",
+     "visible_text": "        Deque<Character> stack = new ArrayDeque<>();",
+     "state": "full",
+     "bbox": [
+      112,
+      568,
+      481.7,
+      583
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        int best = 0;",
+     "visible_text": "        int best = 0;",
+     "state": "full",
+     "bbox": [
+      112,
+      589,
+      221.2,
+      604
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        for (char ch : s.toCharArray()) {",
+     "visible_text": "        for (char ch : s.toCharArray()) {",
+     "state": "full",
+     "bbox": [
+      112,
+      610,
+      389.3,
+      625
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "            if (ch == '(' || ch == '[') {",
+     "visible_text": "            if (ch == '(' || ch == '[') {",
+     "state": "full",
+     "bbox": [
+      145.6,
+      631,
+      389.3,
+      646
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "                stack.push(ch);",
+     "visible_text": "                stack.push(ch);",
+     "state": "full",
+     "bbox": [
+      179.2,
+      652,
+      305.3,
+      667
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "                best = Math.max(best, stack.size());",
+     "visible_text": "                best = Math.max(best, stack.size());",
+     "state": "full",
+     "bbox": [
+      179.2,
+      673,
+      481.7,
+      688
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "            } else {",
+     "visible_text": "            } else {",
+     "state": "full",
+     "bbox": [
+      145.6,
+      694,
+      212.8,
+      709
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "                char want = (ch == ')') ? '(' : '[';",
+     "visible_text": "                char want = (ch == ')') ? '(' : '[';",
+     "state": "full",
+     "bbox": [
+      179.2,
+      715,
+      481.7,
+      730
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "                if (stack.isEmpty() || stack.peek() != want) {",
+     "visible_text": "                if (stack.isEmpty() || stack.peek() != want) {",
+     "state": "full",
+     "bbox": [
+      179.2,
+      736,
+      565.8,
+      751
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "                    return -1;",
+     "visible_text": "                    return -1;",
+     "state": "full",
+     "bbox": [
+      212.8,
+      757,
+      296.8,
+      772
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "                }",
+     "visible_text": "                }",
+     "state": "full",
+     "bbox": [
+      179.2,
+      778,
+      187.6,
+      793
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "                stack.pop();",
+     "visible_text": "                stack.pop();",
+     "state": "full",
+     "bbox": [
+      179.2,
+      799,
+      280,
+      814
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "            }",
+     "visible_text": "            }",
+     "state": "full",
+     "bbox": [
+      145.6,
+      820,
+      154,
+      835
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      112,
+      841,
+      120.4,
+      856
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "        return stack.isEmpty() ? best : -1;",
+     "visible_text": "        return stack.isEmpty() ? best : -1;",
+     "state": "full",
+     "bbox": [
+      112,
+      862,
+      406.1,
+      877
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "    }",
+     "visible_text": "",
+     "state": "partial",
+     "bbox": [
+      78.4,
+      883,
+      86.8,
+      898
+     ]
+    }
+   ],
+   "text": "class Solution {\n    public int bracketDepth(String s) {\n        Deque<Character> stack = new ArrayDeque<>();\n        int best = 0;\n        for (char ch : s.toCharArray()) {\n            if (ch == '(' || ch == '[') {\n                stack.push(ch);\n                best = Math.max(best, stack.size());\n            } else {\n                char want = (ch == ')') ? '(' : '[';\n                if (stack.isEmpty() || stack.peek() != want) {\n                    return -1;\n                }\n                stack.pop();\n            }\n        }\n        return stack.isEmpty() ? best : -1;\n    }",
+   "strict_text": "class Solution {\n    public int bracketDepth(String s) {\n        Deque<Character> stack = new ArrayDeque<>();\n        int best = 0;\n        for (char ch : s.toCharArray()) {\n            if (ch == '(' || ch == '[') {\n                stack.push(ch);\n                best = Math.max(best, stack.size());\n            } else {\n                char want = (ch == ')') ? '(' : '[';\n                if (stack.isEmpty() || stack.peek() != want) {\n                    return -1;\n                }\n                stack.pop();\n            }\n        }\n        return stack.isEmpty() ? best : -1;",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "incomplete": true,
+   "n_hidden_lines_after": 1,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [
+    18
+   ],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "182. Bracket Depth Report",
+  "difficulty": "Easy",
+  "statement": "Given a string s made of the characters '(', ')', '[' and ']', return the maximum nesting depth if the brackets are balanced and correctly matched. Otherwise return -1.",
+  "constraints": [
+   "1 <= s.length <= 10^4",
+   "s contains only ()[]"
+  ],
+  "examples": [
+   {
+    "input": "s = \"([()])\"",
+    "output": "3"
+   },
+   {
+    "input": "s = \"(]\"",
+    "output": "-1"
+   },
+   {
+    "input": "s = \"[][]((()))\"",
+    "output": "3"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "s = \"[][]((()))\"",
+   "expected_output": "3",
+   "actual_output": null,
+   "status": "unknown",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4",
+   "Case 5"
+  ],
+  "active_tabs": [
+   "Case 3"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "unknown",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 3 of the code exactly (without the line number).",
+   "answer": "Deque<Character> stack = new ArrayDeque<>();",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 11 of the code exactly (without the line number).",
+   "answer": "if (stack.isEmpty() || stack.peek() != want) {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "3",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "not run",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Java",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

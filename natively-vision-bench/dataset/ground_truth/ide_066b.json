@@ -1,0 +1,386 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_066b",
+ "scenario": "ide",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_ide_066",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_066b.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "d691bdeb07019b0fa2f606afdbe4162250c746ba8d33e5df80cdce52b967928c",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "solarized",
+  "mono_font": "andale",
+  "code_px": 16,
+  "ui_font": null,
+  "skin": null,
+  "application": "IntelliJ-style IDE",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    28,
+    0,
+    245,
+    720
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    245,
+    58,
+    1280,
+    538
+   ],
+   "text": "    FOR EACH job IN jobs DO\n        t <- MIN(job.deadline, slots)\n        WHILE t >= 2 AND t IN taken DO\n            t <- t - 1\n        END WHILE\n        IF t >= 1 THEN\n            ADD t TO taken\n            OUTPUT job.id, t\nUnused variable 'tmp'\n        END IF\n    END FOR\nEND PROCEDURE",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "pseudocode"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    245,
+    538,
+    1280,
+    696
+   ],
+   "text": "PROBLEMS\npseudocode.txt:11  Unused variable 'tmp'",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    245,
+    0,
+    1280,
+    36
+   ],
+   "text": "pseudocode.txt\nRateLimiter.java\nmain.go",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    245,
+    696,
+    1280,
+    720
+   ],
+   "text": "main\nLn 7, Col 9\nUTF-8\nPlain Text",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "docs › pseudocode.txt",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "    FOR EACH job IN jobs DO",
+  "        t <- MIN(job.deadline, slots)",
+  "        WHILE t >= 2 AND t IN taken DO",
+  "            t <- t - 1",
+  "        END WHILE",
+  "        IF t >= 1 THEN",
+  "            ADD t TO taken",
+  "            OUTPUT job.id, t",
+  "Unused variable 'tmp'",
+  "        END IF",
+  "    END FOR",
+  "END PROCEDURE",
+  "PROBLEMS",
+  "pseudocode.txt:11  Unused variable 'tmp'",
+  "pseudocode.txt",
+  "RateLimiter.java",
+  "main.go",
+  "main",
+  "Ln 7, Col 9",
+  "UTF-8",
+  "Plain Text"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "pseudocode",
+   "lines": [
+    {
+     "ln": 4,
+     "text": "    FOR EACH job IN jobs DO",
+     "visible_text": "    FOR EACH job IN jobs DO",
+     "state": "full",
+     "bbox": [
+      334.6,
+      61,
+      555.4,
+      79
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        t <- MIN(job.deadline, slots)",
+     "visible_text": "        t <- MIN(job.deadline, slots)",
+     "state": "full",
+     "bbox": [
+      373,
+      85,
+      651.5,
+      103
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        WHILE t >= 2 AND t IN taken DO",
+     "visible_text": "        WHILE t >= 2 AND t IN taken DO",
+     "state": "full",
+     "bbox": [
+      373,
+      109,
+      661,
+      127
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "            t <- t - 1",
+     "visible_text": "            t <- t - 1",
+     "state": "full",
+     "bbox": [
+      411.4,
+      133,
+      507.4,
+      151
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "        END WHILE",
+     "visible_text": "        END WHILE",
+     "state": "full",
+     "bbox": [
+      373,
+      157,
+      459.4,
+      175
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "        IF t >= 1 THEN",
+     "visible_text": "        IF t >= 1 THEN",
+     "state": "full",
+     "bbox": [
+      373,
+      181,
+      507.4,
+      199
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "            ADD t TO taken",
+     "visible_text": "            ADD t TO taken",
+     "state": "full",
+     "bbox": [
+      411.4,
+      205,
+      545.8,
+      223
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "            OUTPUT job.id, t",
+     "visible_text": "            OUTPUT job.id, t",
+     "state": "full",
+     "bbox": [
+      411.4,
+      229,
+      565,
+      247
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "        END IF",
+     "visible_text": "        END IF",
+     "state": "full",
+     "bbox": [
+      373,
+      253,
+      430.6,
+      271
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "    END FOR",
+     "visible_text": "    END FOR",
+     "state": "full",
+     "bbox": [
+      334.6,
+      277,
+      401.8,
+      295
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "END PROCEDURE",
+     "visible_text": "END PROCEDURE",
+     "state": "full",
+     "bbox": [
+      296.2,
+      301,
+      421,
+      319
+     ]
+    }
+   ],
+   "text": "    FOR EACH job IN jobs DO\n        t <- MIN(job.deadline, slots)\n        WHILE t >= 2 AND t IN taken DO\n            t <- t - 1\n        END WHILE\n        IF t >= 1 THEN\n            ADD t TO taken\n            OUTPUT job.id, t\n        END IF\n    END FOR\nEND PROCEDURE",
+   "strict_text": "    FOR EACH job IN jobs DO\n        t <- MIN(job.deadline, slots)\n        WHILE t >= 2 AND t IN taken DO\n            t <- t - 1\n        END WHILE\n        IF t >= 1 THEN\n            ADD t TO taken\n            OUTPUT job.id, t\n        END IF\n    END FOR\nEND PROCEDURE",
+   "visible_line_numbers": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "pseudocode.txt",
+   "RateLimiter.java",
+   "main.go"
+  ],
+  "active_tabs": [
+   "pseudocode.txt"
+  ],
+  "buttons": [],
+  "errors": [
+   "Unused variable 'tmp'"
+  ],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [
+   {
+    "line": 11,
+    "message": "Unused variable 'tmp'",
+    "file": "pseudocode.txt"
+   }
+  ],
+  "file_path": "docs/pseudocode.txt",
+  "start_line": 4
+ },
+ "mutation": {
+  "kind": "digit",
+  "line": 6,
+  "from": "1",
+  "to": "2",
+  "offset": 85
+ },
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 10 of the code exactly (without the line number).",
+   "answer": "ADD t TO taken",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 5 of the code exactly (without the line number).",
+   "answer": "t <- MIN(job.deadline, slots)",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "pseudocode.txt",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diag",
+   "type": "diagnosis",
+   "question": "What diagnostic message is shown, and on which line? Answer as 'line N: message'.",
+   "answer": "line 11: Unused variable 'tmp'",
+   "answer_type": "diag",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

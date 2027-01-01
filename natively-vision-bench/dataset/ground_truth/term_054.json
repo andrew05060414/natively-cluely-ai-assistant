@@ -1,0 +1,108 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_054",
+ "scenario": "terminal",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_term_054",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_054.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "a548313060394498bd5ef272191d7e89e452d6f1319b38dabb69df3ae43d0663",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": null,
+  "mono_font": "ptmono",
+  "code_px": 14,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    50,
+    110,
+    2830,
+    1750
+   ],
+   "text": "ci@runner-7:/workspace$ npx jest src/__tests__/session.test.ts\n FAIL  src/__tests__/session.test.ts\n  ● touchSession › rejects expired sessions\n    expect(received).toBe(expected) // Object.is equality\n    Expected: 401\n    Received: 200\n      41 |     const res = await call(app, { lastSeen: Date.now() - 16 * 60 * 1000 });\n    > 42 |     expect(res.status).toBe(401);\n         |                        ^\nTests:       1 failed, 11 passed, 12 total\nTime:        1.87 s\nci@runner-7:/workspace$ ",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 160×50",
+  "ci@runner-7:/workspace$ npx jest src/__tests__/session.test.ts",
+  " FAIL  src/__tests__/session.test.ts",
+  "  ● touchSession › rejects expired sessions",
+  "    expect(received).toBe(expected) // Object.is equality",
+  "    Expected: 401",
+  "    Received: 200",
+  "      41 |     const res = await call(app, { lastSeen: Date.now() - 16 * 60 * 1000 });",
+  "    > 42 |     expect(res.status).toBe(401);",
+  "         |                        ^",
+  "Tests:       1 failed, 11 passed, 12 total",
+  "Time:        1.87 s",
+  "ci@runner-7:/workspace$ "
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "jest"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_jest",
+   "type": "diagnosis",
+   "question": "What status code was expected and what was received?",
+   "answer": "Expected 401, received 200",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "Expected",
+    "401",
+    "received",
+    "200"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

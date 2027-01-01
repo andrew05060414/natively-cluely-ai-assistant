@@ -1,0 +1,111 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "docu_018",
+ "scenario": "documents",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_docu_018",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "docu_018.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "3d279dd3b6dc5e4ee06f33e9b7d9d0dea9bb080808c914a6bbfc80ba26bc9d39",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "document",
+ "screen_subtypes": [
+  "article"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Docs",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "document_body",
+   "bbox": [
+    70,
+    131,
+    1850,
+    1061
+   ],
+   "text": "1. Read replicas\nRead replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.\nA token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.\n2. Write-ahead logging\nWrite-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.\nBackpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out.",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Onboarding: storage basics",
+  "Updated 26 Nov 2026 · 10 min read",
+  "1. Read replicas",
+  "Read replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.",
+  "A token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.",
+  "2. Write-ahead logging",
+  "Write-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.",
+  "Backpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out."
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "document": {
+   "title": "Onboarding: storage basics",
+   "paragraphs": [
+    "Read replicas scale read traffic but introduce replication lag. Reads that must observe the user's own writes should be routed to the primary or pinned to a replica that has caught up.",
+    "A token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.",
+    "Write-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.",
+    "Backpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out."
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "doc_title",
+   "type": "field",
+   "question": "What is the document title?",
+   "answer": "Onboarding: storage basics",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "first_sentence",
+   "type": "exact_reading",
+   "question": "Quote the first sentence of paragraph 2 of the body text.",
+   "answer": "A token bucket refills at a fixed rate up to a maximum capacity.",
+   "answer_type": "prose",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_025",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_025",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_025.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "e3213c90c505f28abcda3514ac029121fbda033b5f428ff86d1563e4db509668",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "solarized",
+  "mono_font": "andale",
+  "code_px": 15,
+  "ui_font": "helvetica",
+  "skin": "stacked",
+  "application": "HackPrep",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    1920,
+    479
+   ],
+   "text": "1517. Run-Length Pack\nEasy\nCompress the string word by replacing each maximal run of a repeated character with the character followed by the run length. Return the packed string.\nExample 1:\nInput: word = \"aaabcc\"\nOutput: \"a3b1c2\"\nExample 2:\nInput: word = \"z\"\nOutput: \"z1\"\nExample 3:\nInput: word = \"abba\"\nOutput: \"a1b2a1\"\nConstraints:\n1 <= word.length <= 2 * 10^5\nword consists of lowercase English letters",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    0,
+    517,
+    1920,
+    889
+   ],
+   "text": "def pack(word: str) -> str:\n    out, i = [], 0\n    while i < len(word):\n        j = i\n        while j < len(word) and word[j] == word[i]:\n            j += 1\n        out.append(f\"{word[i]}{j - i}\")\n        i = j\n    return \"\".join(out)",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "python"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    0,
+    889,
+    1920,
+    1080
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nword =\n\"z\"\nExpected Output\n\"z1\"\nWrong Answer\nOutput\n\"1z\"",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "HackPrep",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "Python3",
+  "Auto",
+  "1517. Run-Length Pack",
+  "Easy",
+  "Compress the string word by replacing each maximal run of a repeated character with the character followed by the run length. Return the packed string.",
+  "Example 1:",
+  "Input: word = \"aaabcc\"",
+  "Output: \"a3b1c2\"",
+  "Example 2:",
+  "Input: word = \"z\"",
+  "Output: \"z1\"",
+  "Example 3:",
+  "Input: word = \"abba\"",
+  "Output: \"a1b2a1\"",
+  "Constraints:",
+  "1 <= word.length <= 2 * 10^5",
+  "word consists of lowercase English letters",
+  "def pack(word: str) -> str:",
+  "    out, i = [], 0",
+  "    while i < len(word):",
+  "        j = i",
+  "        while j < len(word) and word[j] == word[i]:",
+  "            j += 1",
+  "        out.append(f\"{word[i]}{j - i}\")",
+  "        i = j",
+  "    return \"\".join(out)",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "word =",
+  "\"z\"",
+  "Expected Output",
+  "\"z1\"",
+  "Wrong Answer",
+  "Output",
+  "\"1z\""
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "python",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "def pack(word: str) -> str:",
+     "visible_text": "def pack(word: str) -> str:",
+     "state": "full",
+     "bbox": [
+      48,
+      525,
+      291.2,
+      542
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    out, i = [], 0",
+     "visible_text": "    out, i = [], 0",
+     "state": "full",
+     "bbox": [
+      84,
+      547.5,
+      210.2,
+      564.5
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    while i < len(word):",
+     "visible_text": "    while i < len(word):",
+     "state": "full",
+     "bbox": [
+      84,
+      570,
+      264.2,
+      587
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        j = i",
+     "visible_text": "        j = i",
+     "state": "full",
+     "bbox": [
+      120,
+      592.5,
+      165,
+      609.5
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        while j < len(word) and word[j] == word[i]:",
+     "visible_text": "        while j < len(word) and word[j] == word[i]:",
+     "state": "full",
+     "bbox": [
+      120,
+      615,
+      507.3,
+      632
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "            j += 1",
+     "visible_text": "            j += 1",
+     "state": "full",
+     "bbox": [
+      156,
+      637.5,
+      210.1,
+      654.5
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "        out.append(f\"{word[i]}{j - i}\")",
+     "visible_text": "        out.append(f\"{word[i]}{j - i}\")",
+     "state": "full",
+     "bbox": [
+      120,
+      660,
+      399.3,
+      677
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "        i = j",
+     "visible_text": "        i = j",
+     "state": "full",
+     "bbox": [
+      120,
+      682.5,
+      165,
+      699.5
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "    return \"\".join(out)",
+     "visible_text": "    return \"\".join(out)",
+     "state": "full",
+     "bbox": [
+      84,
+      705,
+      255.2,
+      722
+     ]
+    }
+   ],
+   "text": "def pack(word: str) -> str:\n    out, i = [], 0\n    while i < len(word):\n        j = i\n        while j < len(word) and word[j] == word[i]:\n            j += 1\n        out.append(f\"{word[i]}{j - i}\")\n        i = j\n    return \"\".join(out)",
+   "strict_text": "def pack(word: str) -> str:\n    out, i = [], 0\n    while i < len(word):\n        j = i\n        while j < len(word) and word[j] == word[i]:\n            j += 1\n        out.append(f\"{word[i]}{j - i}\")\n        i = j\n    return \"\".join(out)",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "1517. Run-Length Pack",
+  "difficulty": "Easy",
+  "statement": "Compress the string word by replacing each maximal run of a repeated character with the character followed by the run length. Return the packed string.",
+  "constraints": [
+   "1 <= word.length <= 2 * 10^5",
+   "word consists of lowercase English letters"
+  ],
+  "examples": [
+   {
+    "input": "word = \"aaabcc\"",
+    "output": "\"a3b1c2\""
+   },
+   {
+    "input": "word = \"z\"",
+    "output": "\"z1\""
+   },
+   {
+    "input": "word = \"abba\"",
+    "output": "\"a1b2a1\""
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "word = \"z\"",
+   "expected_output": "\"z1\"",
+   "actual_output": "\"1z\"",
+   "status": "wrong_answer",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3"
+  ],
+  "active_tabs": [
+   "Case 2"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "wrong_answer",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": false
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 9 of the code exactly (without the line number).",
+   "answer": "return \"\".join(out)",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 3 of the code exactly (without the line number).",
+   "answer": "while i < len(word):",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "\"z1\"",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Wrong Answer",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "actual",
+   "type": "expected_vs_actual",
+   "question": "What actual output did the code produce for the selected case?",
+   "answer": "\"1z\"",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Python3",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "predict",
+   "type": "predict_output",
+   "question": "Using exactly the code shown (including any bugs), what does pack(\"abba\") return?",
+   "answer": "\"a1b2a1\"",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

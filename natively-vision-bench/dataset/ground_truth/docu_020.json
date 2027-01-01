@@ -1,0 +1,107 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "docu_020",
+ "scenario": "documents",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_docu_020",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "docu_020.png",
+  "width": 2940,
+  "height": 1912,
+  "sha256": "886570a1345dca8fa48a0a2d19c6fd4c0814c7c4ea775c65c73e3f13534dd8b8",
+  "viewport": "air13-1470x956@2",
+  "dpr": 2
+ },
+ "screen_type": "document",
+ "screen_subtypes": [
+  "article"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Docs",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "document_body",
+   "bbox": [
+    140,
+    246,
+    2800,
+    1858
+   ],
+   "text": "1. Bloom filters\nBloom filters answer set membership with no false negatives and a tunable false positive rate. With m bits, n items and k hash functions the false positive rate is about (1 - e^(-kn/m))^k.\nConsistent hashing assigns each key to the first node clockwise on a ring of hash values. When a node joins, only the keys between it and its predecessor move, which keeps rebalancing cheap compared with modulo hashing.\n2. Write-ahead logging\nWrite-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Reading list summary",
+  "Updated 2 Nov 2026 · 8 min read",
+  "1. Bloom filters",
+  "Bloom filters answer set membership with no false negatives and a tunable false positive rate. With m bits, n items and k hash functions the false positive rate is about (1 - e^(-kn/m))^k.",
+  "Consistent hashing assigns each key to the first node clockwise on a ring of hash values. When a node joins, only the keys between it and its predecessor move, which keeps rebalancing cheap compared with modulo hashing.",
+  "2. Write-ahead logging",
+  "Write-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back."
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "document": {
+   "title": "Reading list summary",
+   "paragraphs": [
+    "Bloom filters answer set membership with no false negatives and a tunable false positive rate. With m bits, n items and k hash functions the false positive rate is about (1 - e^(-kn/m))^k.",
+    "Consistent hashing assigns each key to the first node clockwise on a ring of hash values. When a node joins, only the keys between it and its predecessor move, which keeps rebalancing cheap compared with modulo hashing.",
+    "Write-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back."
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "doc_title",
+   "type": "field",
+   "question": "What is the document title?",
+   "answer": "Reading list summary",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "first_sentence",
+   "type": "exact_reading",
+   "question": "Quote the first sentence of paragraph 1 of the body text.",
+   "answer": "Bloom filters answer set membership with no false negatives and a tunable false positive rate.",
+   "answer_type": "prose",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

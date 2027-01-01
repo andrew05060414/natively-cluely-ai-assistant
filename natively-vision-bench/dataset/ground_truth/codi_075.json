@@ -1,0 +1,308 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_075",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_codi_075",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_075.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "f9ac66a2e200ffdb10216daf7f098d9a0c16f0551964730781034f72b549038f",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "dracula",
+  "mono_font": "sfmono",
+  "code_px": 18,
+  "ui_font": "avenir",
+  "skin": "casetabs",
+  "application": "AlgoLab",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    88,
+    1094,
+    1800
+   ],
+   "text": "1699. Rotate Ledger\nEasy\nRotate the array entries to the right by k positions in place and return the rotated array. k may be larger than the length of the array.\nExample 1:\nInput: entries = [1,2,3,4,5], k = 2\nOutput: [4,5,1,2,3]\nExample 2:\nInput: entries = [9,8], k = 5\nOutput: [8,9]\nConstraints:\n1 <= entries.length <= 10^5\n0 <= k <= 10^9",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    1094,
+    164,
+    2880,
+    1150
+   ],
+   "text": "def rotate(entries, k):\n    n = len(entries)\n    k %= n\n    return entries[n - k:] + entries[:n - k]",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "python"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    1094,
+    1150,
+    2880,
+    1800
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nentries =\n[9,8]\nk =\n5\nExpected Output\n[8,9]\nWrong Answer\nOutput",
+   "reading_order": 2,
+   "clipped": true,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "AlgoLab",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Python3",
+  "Auto",
+  "Run",
+  "Submit",
+  "1699. Rotate Ledger",
+  "Easy",
+  "Rotate the array entries to the right by k positions in place and return the rotated array. k may be larger than the length of the array.",
+  "Example 1:",
+  "Input: entries = [1,2,3,4,5], k = 2",
+  "Output: [4,5,1,2,3]",
+  "Example 2:",
+  "Input: entries = [9,8], k = 5",
+  "Output: [8,9]",
+  "Constraints:",
+  "1 <= entries.length <= 10^5",
+  "0 <= k <= 10^9",
+  "def rotate(entries, k):",
+  "    n = len(entries)",
+  "    k %= n",
+  "    return entries[n - k:] + entries[:n - k]",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "entries =",
+  "[9,8]",
+  "k =",
+  "5",
+  "Expected Output",
+  "[8,9]",
+  "Wrong Answer",
+  "Output"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "python",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "def rotate(entries, k):",
+     "visible_text": "def rotate(entries, k):",
+     "state": "full",
+     "bbox": [
+      1209.2,
+      182,
+      1707.8,
+      224
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    n = len(entries)",
+     "visible_text": "    n = len(entries)",
+     "state": "full",
+     "bbox": [
+      1295.9,
+      236,
+      1642.8,
+      278
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    k %= n",
+     "visible_text": "    k %= n",
+     "state": "full",
+     "bbox": [
+      1295.9,
+      290,
+      1426,
+      332
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    return entries[n - k:] + entries[:n - k]",
+     "visible_text": "    return entries[n - k:] + entries[:n - k]",
+     "state": "full",
+     "bbox": [
+      1295.9,
+      344,
+      2163.2,
+      386
+     ]
+    }
+   ],
+   "text": "def rotate(entries, k):\n    n = len(entries)\n    k %= n\n    return entries[n - k:] + entries[:n - k]",
+   "strict_text": "def rotate(entries, k):\n    n = len(entries)\n    k %= n\n    return entries[n - k:] + entries[:n - k]",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "1699. Rotate Ledger",
+  "difficulty": "Easy",
+  "statement": "Rotate the array entries to the right by k positions in place and return the rotated array. k may be larger than the length of the array.",
+  "constraints": [
+   "1 <= entries.length <= 10^5",
+   "0 <= k <= 10^9"
+  ],
+  "examples": [
+   {
+    "input": "entries = [1,2,3,4,5], k = 2",
+    "output": "[4,5,1,2,3]"
+   },
+   {
+    "input": "entries = [9,8], k = 5",
+    "output": "[8,9]"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "entries = [9,8], k = 5",
+   "expected_output": "[8,9]",
+   "actual_output": null,
+   "status": "wrong_answer",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2"
+  ],
+  "active_tabs": [
+   "Case 2"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "wrong_answer",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": false
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 1 of the code exactly (without the line number).",
+   "answer": "def rotate(entries, k):",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 2 of the code exactly (without the line number).",
+   "answer": "n = len(entries)",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "[8,9]",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Wrong Answer",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "actual",
+   "type": "expected_vs_actual",
+   "question": "What actual output did the code produce for the selected case?",
+   "answer": "]9,8[",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Python3",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "predict",
+   "type": "predict_output",
+   "question": "Using exactly the code shown (including any bugs), what does rotate([9,8], 5) return?",
+   "answer": "[8,9]",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

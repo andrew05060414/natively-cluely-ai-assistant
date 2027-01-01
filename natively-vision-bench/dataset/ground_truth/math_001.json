@@ -1,0 +1,120 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_001",
+ "scenario": "math",
+ "split": "dev",
+ "sets": [
+  "smoke",
+  "screening"
+ ],
+ "group": "g_math_001",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_001.png",
+  "width": 2940,
+  "height": 1912,
+  "sha256": "50d45471e96e8cd9472533ad2b7864ff2a712a389a7e40c25d6fce4d6d632e19",
+  "viewport": "air13-1470x956@2",
+  "dpr": 2
+ },
+ "screen_type": "math",
+ "screen_subtypes": [
+  "array"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "array_diagram",
+   "bbox": [
+    0,
+    60,
+    2940,
+    502
+   ],
+   "text": "Two-pointer walkthrough\n45\n91\n75\n16\n42\n39\n-1\n21\n-12\n0\n1\n2\n3\n4\n5\n6\n7\n8\nleft = 0, right = 8, target = 33",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Two-pointer walkthrough",
+  "45",
+  "91",
+  "75",
+  "16",
+  "42",
+  "39",
+  "-1",
+  "21",
+  "-12",
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "left = 0, right = 8, target = 33"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "math_extra": {
+   "array": [
+    45,
+    91,
+    75,
+    16,
+    42,
+    39,
+    -1,
+    21,
+    -12
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "arr",
+   "type": "exact_reading",
+   "question": "What value is stored at index 8 of the array?",
+   "answer": "-12",
+   "answer_type": "number",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

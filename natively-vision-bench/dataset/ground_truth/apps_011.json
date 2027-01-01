@@ -1,0 +1,123 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "apps_011",
+ "scenario": "apps",
+ "split": "dev",
+ "sets": [
+  "smoke",
+  "screening"
+ ],
+ "group": "g_apps_011",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "apps_011.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "d3fefba6fe2495dbe625f644d3a6765186d657271b580ac8950199a51a5ffc03",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "chat",
+ "screen_subtypes": [
+  "chat"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Team chat",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "navigation",
+   "bbox": [
+    0,
+    0,
+    230,
+    1080
+   ],
+   "text": "# general\n# deploys\n# incidents\n# random\nPriya\nMarco",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "chat",
+   "bbox": [
+    230,
+    0,
+    1920,
+    1080
+   ],
+   "text": "# deploys\nPriya\ndid the deploy to staging finish?\nMarco\nyes, 14:02 — tag 9c1e7a2\nPriya\nseeing 401s on /session after 15 min idle, expected?\nMarco\nthat's MAX_IDLE_MS = 15 * 60 * 1000, so yes\nAna\ncan we bump it to 30 for the beta?\nMarco\nsure, PR incoming\nPriya\nalso p99 on /v1/orders is 1,240ms today vs 610ms yesterday",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "# general",
+  "# deploys",
+  "# incidents",
+  "# random",
+  "Priya",
+  "Marco",
+  "# deploys",
+  "Priya",
+  "did the deploy to staging finish?",
+  "Marco",
+  "yes, 14:02 — tag 9c1e7a2",
+  "Priya",
+  "seeing 401s on /session after 15 min idle, expected?",
+  "Marco",
+  "that's MAX_IDLE_MS = 15 * 60 * 1000, so yes",
+  "Ana",
+  "can we bump it to 30 for the beta?",
+  "Marco",
+  "sure, PR incoming",
+  "Priya",
+  "also p99 on /v1/orders is 1,240ms today vs 610ms yesterday"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "app_extra": {}
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "who_said",
+   "type": "field",
+   "question": "Who wrote the message 'yes, 14:02 — tag 9c1e7a2'?",
+   "answer": "Marco",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

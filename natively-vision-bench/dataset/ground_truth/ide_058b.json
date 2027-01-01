@@ -1,0 +1,435 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_058b",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_058",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_058b.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "aa6de6d9c34d3f5e19f2975f9b7f585515ad88b5730ba97a426200d6ba16a523",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "code_diff",
+ "screen_subtypes": [
+  "code_diff",
+  "tabs"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "solarized",
+  "mono_font": "sfmono",
+  "code_px": 13,
+  "ui_font": null,
+  "skin": null,
+  "application": "Code review",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    48,
+    0,
+    374,
+    1080
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    374,
+    58,
+    1920,
+    819
+   ],
+   "text": "-ENV=\"${1:-staging}\"\n+ENV=\"${2:-staging}\"\n TAG=\"$(git rev-parse --short HEAD)\"\n LOG_DIR=\"${HOME}/.deploy/logs\"\n if [[ \"$ENV\" != \"staging\" || \"$ENV\" != \"prod\" ]]; then\n   echo \"usage: $0 [staging|prod]\" >&2\n   exit 2\n fi\n mkdir -p \"$LOG_DIR\"\n for svc in api worker web; do\n   echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"\n   docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1\n done\n echo \"done: $ENV @ $TAG\"",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "bash"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    374,
+    819,
+    1920,
+    1056
+   ],
+   "text": "TERMINAL\n$ git log --oneline -6\n9c1e7a2 (HEAD -> main) fix: clamp discount to 0..100\n4b8d0f3 test: cover rounding at half-cent boundary\ne72a915 feat(api): touchSession returns scopes",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    374,
+    0,
+    1920,
+    36
+   ],
+   "text": "cache.rs\ndeploy.sh\nbilling.py",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    374,
+    1056,
+    1920,
+    1080
+   ],
+   "text": "main\nLn 6, Col 9\nUTF-8\nShell Script",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "scripts › deploy.sh",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "-ENV=\"${1:-staging}\"",
+  "+ENV=\"${2:-staging}\"",
+  " TAG=\"$(git rev-parse --short HEAD)\"",
+  " LOG_DIR=\"${HOME}/.deploy/logs\"",
+  " if [[ \"$ENV\" != \"staging\" || \"$ENV\" != \"prod\" ]]; then",
+  "   echo \"usage: $0 [staging|prod]\" >&2",
+  "   exit 2",
+  " fi",
+  " mkdir -p \"$LOG_DIR\"",
+  " for svc in api worker web; do",
+  "   echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"",
+  "   docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1",
+  " done",
+  " echo \"done: $ENV @ $TAG\"",
+  "TERMINAL",
+  "$ git log --oneline -6",
+  "9c1e7a2 (HEAD -> main) fix: clamp discount to 0..100",
+  "4b8d0f3 test: cover rounding at half-cent boundary",
+  "e72a915 feat(api): touchSession returns scopes",
+  "cache.rs",
+  "deploy.sh",
+  "billing.py",
+  "main",
+  "Ln 6, Col 9",
+  "UTF-8",
+  "Shell Script"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "bash",
+   "lines": [
+    {
+     "ln": 4,
+     "text": "-ENV=\"${1:-staging}\"",
+     "visible_text": "-ENV=\"${1:-staging}\"",
+     "state": "full",
+     "bbox": [
+      415.6,
+      79.5,
+      572.2,
+      94.5
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "+ENV=\"${2:-staging}\"",
+     "visible_text": "+ENV=\"${2:-staging}\"",
+     "state": "full",
+     "bbox": [
+      415.6,
+      99,
+      572.2,
+      114
+     ]
+    },
+    {
+     "ln": 6,
+     "text": " TAG=\"$(git rev-parse --short HEAD)\"",
+     "visible_text": " TAG=\"$(git rev-parse --short HEAD)\"",
+     "state": "full",
+     "bbox": [
+      423.4,
+      118.5,
+      697.4,
+      133.5
+     ]
+    },
+    {
+     "ln": 7,
+     "text": " LOG_DIR=\"${HOME}/.deploy/logs\"",
+     "visible_text": " LOG_DIR=\"${HOME}/.deploy/logs\"",
+     "state": "full",
+     "bbox": [
+      423.4,
+      138,
+      658.3,
+      153
+     ]
+    },
+    {
+     "ln": 8,
+     "text": " ",
+     "visible_text": " ",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 9,
+     "text": " if [[ \"$ENV\" != \"staging\" || \"$ENV\" != \"prod\" ]]; then",
+     "visible_text": " if [[ \"$ENV\" != \"staging\" || \"$ENV\" != \"prod\" ]]; then",
+     "state": "full",
+     "bbox": [
+      423.4,
+      177,
+      846.1,
+      192
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "   echo \"usage: $0 [staging|prod]\" >&2",
+     "visible_text": "   echo \"usage: $0 [staging|prod]\" >&2",
+     "state": "full",
+     "bbox": [
+      439.1,
+      196.5,
+      713,
+      211.5
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "   exit 2",
+     "visible_text": "   exit 2",
+     "state": "full",
+     "bbox": [
+      439.1,
+      216,
+      486,
+      231
+     ]
+    },
+    {
+     "ln": 12,
+     "text": " fi",
+     "visible_text": " fi",
+     "state": "full",
+     "bbox": [
+      423.4,
+      235.5,
+      439.1,
+      250.5
+     ]
+    },
+    {
+     "ln": 13,
+     "text": " ",
+     "visible_text": " ",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 14,
+     "text": " mkdir -p \"$LOG_DIR\"",
+     "visible_text": " mkdir -p \"$LOG_DIR\"",
+     "state": "full",
+     "bbox": [
+      423.4,
+      274.5,
+      572.2,
+      289.5
+     ]
+    },
+    {
+     "ln": 15,
+     "text": " for svc in api worker web; do",
+     "visible_text": " for svc in api worker web; do",
+     "state": "full",
+     "bbox": [
+      423.4,
+      294,
+      650.4,
+      309
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "   echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"",
+     "visible_text": "   echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"",
+     "state": "full",
+     "bbox": [
+      439.1,
+      313.5,
+      791.3,
+      328.5
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "   docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1",
+     "visible_text": "   docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1",
+     "state": "full",
+     "bbox": [
+      439.1,
+      333,
+      1127.9,
+      348
+     ]
+    },
+    {
+     "ln": 18,
+     "text": " done",
+     "visible_text": " done",
+     "state": "full",
+     "bbox": [
+      423.4,
+      352.5,
+      454.7,
+      367.5
+     ]
+    },
+    {
+     "ln": 19,
+     "text": " echo \"done: $ENV @ $TAG\"",
+     "visible_text": " echo \"done: $ENV @ $TAG\"",
+     "state": "full",
+     "bbox": [
+      423.4,
+      372,
+      611.3,
+      387
+     ]
+    }
+   ],
+   "text": "-ENV=\"${1:-staging}\"\n+ENV=\"${2:-staging}\"\n TAG=\"$(git rev-parse --short HEAD)\"\n LOG_DIR=\"${HOME}/.deploy/logs\"\n \n if [[ \"$ENV\" != \"staging\" || \"$ENV\" != \"prod\" ]]; then\n   echo \"usage: $0 [staging|prod]\" >&2\n   exit 2\n fi\n \n mkdir -p \"$LOG_DIR\"\n for svc in api worker web; do\n   echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"\n   docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1\n done\n echo \"done: $ENV @ $TAG\"",
+   "strict_text": "-ENV=\"${1:-staging}\"\n+ENV=\"${2:-staging}\"\n TAG=\"$(git rev-parse --short HEAD)\"\n LOG_DIR=\"${HOME}/.deploy/logs\"\n \n if [[ \"$ENV\" != \"staging\" || \"$ENV\" != \"prod\" ]]; then\n   echo \"usage: $0 [staging|prod]\" >&2\n   exit 2\n fi\n \n mkdir -p \"$LOG_DIR\"\n for svc in api worker web; do\n   echo \"[$(date +%H:%M:%S)] building $svc:$TAG\"\n   docker build -t \"registry.local/$svc:$TAG\" \"./services/$svc\" >> \"$LOG_DIR/$svc.log\" 2>&1\n done\n echo \"done: $ENV @ $TAG\"",
+   "visible_line_numbers": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "incomplete": true,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 1,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "cache.rs",
+   "deploy.sh",
+   "billing.py"
+  ],
+  "active_tabs": [
+   "deploy.sh"
+  ],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [],
+  "file_path": "scripts/deploy.sh",
+  "start_line": 3
+ },
+ "mutation": {
+  "kind": "diff",
+  "line": 4,
+  "old": "ENV=\"${1:-staging}\"",
+  "new": "ENV=\"${2:-staging}\""
+ },
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 7 of the code exactly (without the line number).",
+   "answer": "LOG_DIR=\"${HOME}/.deploy/logs\"",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 14 of the code exactly (without the line number).",
+   "answer": "mkdir -p \"$LOG_DIR\"",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "deploy.sh",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diff_change",
+   "type": "diagnosis",
+   "question": "In the diff, what is the full text of the added (+) line?",
+   "answer": "ENV=\"${2:-staging}\"",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

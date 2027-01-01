@@ -1,0 +1,201 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "syst_022",
+ "scenario": "system_design",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_syst_022",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "syst_022.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "ffcf74047e515f5967b4811cb99869183517d832b143c4a6bcc7ff10d2637dcf",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "diagram",
+ "screen_subtypes": [
+  "system_design"
+ ],
+ "render": {
+  "theme": "sepia",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Diagram editor",
+  "hand_drawn": false
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "diagram",
+   "bbox": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "text": "HTTPS\nPUT\nenqueue\nwrite\ninsert\norigin pull\nMobile App\nAPI Gateway\nUpload Service\nObject Store\nThumbnail Worker\nQueue\nMetadata DB\nCDN",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "HTTPS",
+  "PUT",
+  "enqueue",
+  "write",
+  "insert",
+  "origin pull",
+  "Mobile App",
+  "API Gateway",
+  "Upload Service",
+  "Object Store",
+  "Thumbnail Worker",
+  "Queue",
+  "Metadata DB",
+  "CDN"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [
+  {
+   "kind": "system",
+   "nodes": [
+    {
+     "label": "Mobile App",
+     "shape": "box"
+    },
+    {
+     "label": "API Gateway",
+     "shape": "box"
+    },
+    {
+     "label": "Upload Service",
+     "shape": "box"
+    },
+    {
+     "label": "Object Store",
+     "shape": "box"
+    },
+    {
+     "label": "Thumbnail Worker",
+     "shape": "box"
+    },
+    {
+     "label": "Queue",
+     "shape": "box"
+    },
+    {
+     "label": "Metadata DB",
+     "shape": "box"
+    },
+    {
+     "label": "CDN",
+     "shape": "box"
+    }
+   ],
+   "edges": [
+    {
+     "from": "Mobile App",
+     "to": "API Gateway",
+     "label": "HTTPS"
+    },
+    {
+     "from": "API Gateway",
+     "to": "Upload Service",
+     "label": "gRPC"
+    },
+    {
+     "from": "Upload Service",
+     "to": "Object Store",
+     "label": "PUT"
+    },
+    {
+     "from": "Upload Service",
+     "to": "Queue",
+     "label": "enqueue"
+    },
+    {
+     "from": "Queue",
+     "to": "Thumbnail Worker",
+     "label": "consume"
+    },
+    {
+     "from": "Thumbnail Worker",
+     "to": "Object Store",
+     "label": "write"
+    },
+    {
+     "from": "Upload Service",
+     "to": "Metadata DB",
+     "label": "insert"
+    },
+    {
+     "from": "CDN",
+     "to": "Object Store",
+     "label": "origin pull"
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "edge_dir",
+   "type": "graph_relationship",
+   "question": "In the diagram, is there an arrow pointing from 'Upload Service' to 'API Gateway'? Answer yes or no.",
+   "answer": "no",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_dir2",
+   "type": "graph_relationship",
+   "question": "Is there an arrow pointing from 'CDN' to 'Object Store'? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "out_edges",
+   "type": "graph_relationship",
+   "question": "List every node that 'API Gateway' has an outgoing arrow to.",
+   "answer": "Upload Service",
+   "answer_type": "set",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_label",
+   "type": "graph_relationship",
+   "question": "What is the label on the arrow from 'CDN' to 'Object Store'?",
+   "answer": "origin pull",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

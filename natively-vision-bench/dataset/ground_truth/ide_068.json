@@ -1,0 +1,517 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_068",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_ide_068",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_068.png",
+  "width": 3840,
+  "height": 2160,
+  "sha256": "4ceb968a931a795a797389ec65d1023a0f6eceef24e8e48c428a5455f3ffc11e",
+  "viewport": "4k",
+  "dpr": 2
+ },
+ "screen_type": "code_diff",
+ "screen_subtypes": [
+  "code_diff",
+  "tabs"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": "dracula",
+  "mono_font": "menlo",
+  "code_px": 15,
+  "ui_font": null,
+  "skin": null,
+  "application": "Code review",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    96,
+    0,
+    748,
+    2160
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    748,
+    116,
+    3840,
+    1638
+   ],
+   "text": "   id: string;\n   userId: number;\n   lastSeen: number;\n   scopes: string[];\n }\n export function isExpired(rec: SessionRecord, now = Date.now()): boolean {\n   return now - rec.lastSeen > MAX_IDLE_MS;\n }\n export async function touchSession(req: Request, res: Response) {\n   const token = req.header(\"x-session\") ?? \"\";\n   const key = createHash(\"sha256\").update(token).digest(\"hex\").slice(0, 16);\n   const rec = await store.get(key);\n   if (!rec || isExpired(rec)) {\n     return res.status(401).json({ error: \"session_expired\" });\n   }\n   rec.lastSeen = Date.now();\n   await store.put(key, rec);\n-  return res.json({ ok: true, scopes: rec.scopes });\n+  return res.json({ ok: true, scopes: rec.scopes });  // updated\n }",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "typescript"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    748,
+    1638,
+    3840,
+    2112
+   ],
+   "text": "PROBLEMS\nNo problems have been detected in the workspace.",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    748,
+    0,
+    3840,
+    72
+   ],
+   "text": "Throttle.swift\nmain.go\nsession.ts",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    748,
+    2112,
+    3840,
+    2160
+   ],
+   "text": "main\nLn 10, Col 9\nUTF-8\nTypeScript",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "src › api › session.ts",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "   id: string;",
+  "   userId: number;",
+  "   lastSeen: number;",
+  "   scopes: string[];",
+  " }",
+  " export function isExpired(rec: SessionRecord, now = Date.now()): boolean {",
+  "   return now - rec.lastSeen > MAX_IDLE_MS;",
+  " }",
+  " export async function touchSession(req: Request, res: Response) {",
+  "   const token = req.header(\"x-session\") ?? \"\";",
+  "   const key = createHash(\"sha256\").update(token).digest(\"hex\").slice(0, 16);",
+  "   const rec = await store.get(key);",
+  "   if (!rec || isExpired(rec)) {",
+  "     return res.status(401).json({ error: \"session_expired\" });",
+  "   }",
+  "   rec.lastSeen = Date.now();",
+  "   await store.put(key, rec);",
+  "-  return res.json({ ok: true, scopes: rec.scopes });",
+  "+  return res.json({ ok: true, scopes: rec.scopes });  // updated",
+  " }",
+  "PROBLEMS",
+  "No problems have been detected in the workspace.",
+  "Throttle.swift",
+  "main.go",
+  "session.ts",
+  "main",
+  "Ln 10, Col 9",
+  "UTF-8",
+  "TypeScript"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "typescript",
+   "lines": [
+    {
+     "ln": 7,
+     "text": "   id: string;",
+     "visible_text": "   id: string;",
+     "state": "full",
+     "bbox": [
+      898.2,
+      120,
+      1096.9,
+      156
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "   userId: number;",
+     "visible_text": "   userId: number;",
+     "state": "full",
+     "bbox": [
+      898.2,
+      165,
+      1169.1,
+      201
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "   lastSeen: number;",
+     "visible_text": "   lastSeen: number;",
+     "state": "full",
+     "bbox": [
+      898.2,
+      210,
+      1205.3,
+      246
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "   scopes: string[];",
+     "visible_text": "   scopes: string[];",
+     "state": "full",
+     "bbox": [
+      898.2,
+      255,
+      1205.3,
+      291
+     ]
+    },
+    {
+     "ln": 11,
+     "text": " }",
+     "visible_text": " }",
+     "state": "full",
+     "bbox": [
+      862.1,
+      300,
+      880.1,
+      336
+     ]
+    },
+    {
+     "ln": 12,
+     "text": " ",
+     "visible_text": " ",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 13,
+     "text": " export function isExpired(rec: SessionRecord, now = Date.now()): boolean {",
+     "visible_text": " export function isExpired(rec: SessionRecord, now = Date.now()): boolean {",
+     "state": "full",
+     "bbox": [
+      862.1,
+      390,
+      2198.7,
+      426
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "   return now - rec.lastSeen > MAX_IDLE_MS;",
+     "visible_text": "   return now - rec.lastSeen > MAX_IDLE_MS;",
+     "state": "full",
+     "bbox": [
+      898.2,
+      435,
+      1620.7,
+      471
+     ]
+    },
+    {
+     "ln": 15,
+     "text": " }",
+     "visible_text": " }",
+     "state": "full",
+     "bbox": [
+      862.1,
+      480,
+      880.1,
+      516
+     ]
+    },
+    {
+     "ln": 16,
+     "text": " ",
+     "visible_text": " ",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 17,
+     "text": " export async function touchSession(req: Request, res: Response) {",
+     "visible_text": " export async function touchSession(req: Request, res: Response) {",
+     "state": "full",
+     "bbox": [
+      862.1,
+      570,
+      2036.1,
+      606
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "   const token = req.header(\"x-session\") ?? \"\";",
+     "visible_text": "   const token = req.header(\"x-session\") ?? \"\";",
+     "state": "full",
+     "bbox": [
+      898.2,
+      615,
+      1692.9,
+      651
+     ]
+    },
+    {
+     "ln": 19,
+     "text": "   const key = createHash(\"sha256\").update(token).digest(\"hex\").slice(0, 16);",
+     "visible_text": "   const key = createHash(\"sha256\").update(token).digest(\"hex\").slice(0, 16);",
+     "state": "full",
+     "bbox": [
+      898.2,
+      660,
+      2234.8,
+      696
+     ]
+    },
+    {
+     "ln": 20,
+     "text": "   const rec = await store.get(key);",
+     "visible_text": "   const rec = await store.get(key);",
+     "state": "full",
+     "bbox": [
+      898.2,
+      705,
+      1494.3,
+      741
+     ]
+    },
+    {
+     "ln": 21,
+     "text": "   if (!rec || isExpired(rec)) {",
+     "visible_text": "   if (!rec || isExpired(rec)) {",
+     "state": "full",
+     "bbox": [
+      898.2,
+      750,
+      1422,
+      786
+     ]
+    },
+    {
+     "ln": 22,
+     "text": "     return res.status(401).json({ error: \"session_expired\" });",
+     "visible_text": "     return res.status(401).json({ error: \"session_expired\" });",
+     "state": "full",
+     "bbox": [
+      934.3,
+      795,
+      1981.9,
+      831
+     ]
+    },
+    {
+     "ln": 23,
+     "text": "   }",
+     "visible_text": "   }",
+     "state": "full",
+     "bbox": [
+      898.2,
+      840,
+      916.3,
+      876
+     ]
+    },
+    {
+     "ln": 24,
+     "text": "   rec.lastSeen = Date.now();",
+     "visible_text": "   rec.lastSeen = Date.now();",
+     "state": "full",
+     "bbox": [
+      898.2,
+      885,
+      1367.8,
+      921
+     ]
+    },
+    {
+     "ln": 25,
+     "text": "   await store.put(key, rec);",
+     "visible_text": "   await store.put(key, rec);",
+     "state": "full",
+     "bbox": [
+      898.2,
+      930,
+      1367.8,
+      966
+     ]
+    },
+    {
+     "ln": 26,
+     "text": "-  return res.json({ ok: true, scopes: rec.scopes });",
+     "visible_text": "-  return res.json({ ok: true, scopes: rec.scopes });",
+     "state": "full",
+     "bbox": [
+      844,
+      975,
+      1801.3,
+      1011
+     ]
+    },
+    {
+     "ln": 27,
+     "text": "+  return res.json({ ok: true, scopes: rec.scopes });  // updated",
+     "visible_text": "+  return res.json({ ok: true, scopes: rec.scopes });  // updated",
+     "state": "full",
+     "bbox": [
+      844,
+      1020,
+      2018.1,
+      1056
+     ]
+    },
+    {
+     "ln": 28,
+     "text": " }",
+     "visible_text": " }",
+     "state": "full",
+     "bbox": [
+      862.1,
+      1065,
+      880.1,
+      1101
+     ]
+    }
+   ],
+   "text": "   id: string;\n   userId: number;\n   lastSeen: number;\n   scopes: string[];\n }\n \n export function isExpired(rec: SessionRecord, now = Date.now()): boolean {\n   return now - rec.lastSeen > MAX_IDLE_MS;\n }\n \n export async function touchSession(req: Request, res: Response) {\n   const token = req.header(\"x-session\") ?? \"\";\n   const key = createHash(\"sha256\").update(token).digest(\"hex\").slice(0, 16);\n   const rec = await store.get(key);\n   if (!rec || isExpired(rec)) {\n     return res.status(401).json({ error: \"session_expired\" });\n   }\n   rec.lastSeen = Date.now();\n   await store.put(key, rec);\n-  return res.json({ ok: true, scopes: rec.scopes });\n+  return res.json({ ok: true, scopes: rec.scopes });  // updated\n }",
+   "strict_text": "   id: string;\n   userId: number;\n   lastSeen: number;\n   scopes: string[];\n }\n \n export function isExpired(rec: SessionRecord, now = Date.now()): boolean {\n   return now - rec.lastSeen > MAX_IDLE_MS;\n }\n \n export async function touchSession(req: Request, res: Response) {\n   const token = req.header(\"x-session\") ?? \"\";\n   const key = createHash(\"sha256\").update(token).digest(\"hex\").slice(0, 16);\n   const rec = await store.get(key);\n   if (!rec || isExpired(rec)) {\n     return res.status(401).json({ error: \"session_expired\" });\n   }\n   rec.lastSeen = Date.now();\n   await store.put(key, rec);\n-  return res.json({ ok: true, scopes: rec.scopes });\n+  return res.json({ ok: true, scopes: rec.scopes });  // updated\n }",
+   "visible_line_numbers": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "Throttle.swift",
+   "main.go",
+   "session.ts"
+  ],
+  "active_tabs": [
+   "session.ts"
+  ],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [],
+  "file_path": "src/api/session.ts",
+  "start_line": 7
+ },
+ "mutation": {
+  "kind": "diff",
+  "line": 26,
+  "old": "  return res.json({ ok: true, scopes: rec.scopes });",
+  "new": "  return res.json({ ok: true, scopes: rec.scopes });  // updated"
+ },
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 18 of the code exactly (without the line number).",
+   "answer": "const token = req.header(\"x-session\") ?? \"\";",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 8 of the code exactly (without the line number).",
+   "answer": "userId: number;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "session.ts",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diff_change",
+   "type": "diagnosis",
+   "question": "In the diff, what is the full text of the added (+) line?",
+   "answer": "return res.json({ ok: true, scopes: rec.scopes });  // updated",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

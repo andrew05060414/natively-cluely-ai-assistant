@@ -1,0 +1,14 @@
+.data
+.venv*/
+runs/
+dataset/images
+dataset/user_images/*
+!dataset/user_images/README.md
+*.gguf
+*.safetensors
+*.onnx
+.env
+__pycache__/
+*.pyc
+reports/assets/
+dataset/sequences

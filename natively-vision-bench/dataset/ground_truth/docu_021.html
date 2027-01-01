@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; }
+.code .crow { display: flex; white-space: pre; align-items: baseline; min-height: 1.5em; }
+.code .gt-gutter { display: inline-block; min-width: 3.2em; padding-right: 1.2em; text-align: right; flex: none; user-select: none; }
+.code .gt-code { white-space: pre; flex: none; }
+.code .squiggle { text-decoration: underline wavy #f14c4c; text-decoration-skip-ink: none; text-underline-offset: 3px; }
+.code .diag-msg { margin-left: 2.5em; font-style: italic; opacity: .85; color: #f14c4c; white-space: pre; flex: none; }
+.cursor::after { content: ''; display: inline-block; width: 2px; height: 1.1em; background: currentColor; vertical-align: text-bottom; }
+
+body { background:#fbf6ec; color:#3b3226; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.st { font-size:52px; font-weight:750; margin:70px 90px 30px; } .bl { font-size:24px; margin:16px 90px 16px 130px; line-height:1.4; } .ft { position:absolute; bottom:24px; left:90px; font-size:14px; color:#7a6a52; }</style></head><body><div class="gt-region " data-rid="r1" data-rtype="slide" data-order="0" style="position:absolute;inset:0"><div class="gt st" data-kind="title" data-field="title" style="">Designing the ingest tier</div><div class="gt bl" data-kind="bullet" style="">• Consistent hashing assigns each key to the first node clockwise on a ring of hash values.</div><div class="gt bl" data-kind="bullet" style="">• Idempotency keys let clients retry a request safely.</div><div class="gt bl" data-kind="bullet" style="">• Read replicas scale read traffic but introduce replication lag.</div><div class="gt bl" data-kind="bullet" style="">• Write-ahead logging records every change before it is applied to the data files.</div><div class="gt bl" data-kind="bullet" style="">• Bloom filters answer set membership with no false negatives and a tunable false positive rate.</div><div class="gt ft" data-kind="footer" style="">Platform Eng · 15/2</div></div></body></html>

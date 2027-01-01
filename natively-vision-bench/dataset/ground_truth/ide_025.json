@@ -1,0 +1,408 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_025",
+ "scenario": "ide",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_ide_025",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_025.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "6618a4ff9529026f48beecd6b6554644299e818394280933037259555dce12b0",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "dracula",
+  "mono_font": "andale",
+  "code_px": 12,
+  "ui_font": null,
+  "skin": null,
+  "application": "Visual Studio Code",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    48,
+    0,
+    374,
+    1080
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    374,
+    58,
+    1920,
+    819
+   ],
+   "text": "PROCEDURE SchedulePrinter(jobs, slots)\n    SORT jobs BY deadline ASCENDING\n    taken <- EMPTY SET\n    FOR EACH job IN jobs DO\n        t <- MIN(job.deadline, slots)\n        WHILE t >= 1 AND t IN taken DO\n            t <- t - 1\n        END WHILE\n        IF t >= 1 THEN\n            ADD t TO taken\n            OUTPUT job.id, t\n        END IF\n    END FOR\nEND PROCEDURE",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "pseudocode"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    374,
+    819,
+    1920,
+    1056
+   ],
+   "text": "TERMINAL\n$ git log --oneline -6\n9c1e7a2 (HEAD -> main) fix: clamp discount to 0..100\n4b8d0f3 test: cover rounding at half-cent boundary\ne72a915 feat(api): touchSession returns scopes",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    374,
+    0,
+    1920,
+    36
+   ],
+   "text": "Throttle.swift\npseudocode.txt\npipeline.yaml",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    374,
+    1056,
+    1920,
+    1080
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nPlain Text",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "docs › pseudocode.txt",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "PROCEDURE SchedulePrinter(jobs, slots)",
+  "    SORT jobs BY deadline ASCENDING",
+  "    taken <- EMPTY SET",
+  "    FOR EACH job IN jobs DO",
+  "        t <- MIN(job.deadline, slots)",
+  "        WHILE t >= 1 AND t IN taken DO",
+  "            t <- t - 1",
+  "        END WHILE",
+  "        IF t >= 1 THEN",
+  "            ADD t TO taken",
+  "            OUTPUT job.id, t",
+  "        END IF",
+  "    END FOR",
+  "END PROCEDURE",
+  "TERMINAL",
+  "$ git log --oneline -6",
+  "9c1e7a2 (HEAD -> main) fix: clamp discount to 0..100",
+  "4b8d0f3 test: cover rounding at half-cent boundary",
+  "e72a915 feat(api): touchSession returns scopes",
+  "Throttle.swift",
+  "pseudocode.txt",
+  "pipeline.yaml",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "Plain Text"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "pseudocode",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "PROCEDURE SchedulePrinter(jobs, slots)",
+     "visible_text": "PROCEDURE SchedulePrinter(jobs, slots)",
+     "state": "full",
+     "bbox": [
+      412.4,
+      60,
+      686,
+      74
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    SORT jobs BY deadline ASCENDING",
+     "visible_text": "    SORT jobs BY deadline ASCENDING",
+     "state": "full",
+     "bbox": [
+      441.2,
+      78,
+      664.4,
+      92
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    taken <- EMPTY SET",
+     "visible_text": "    taken <- EMPTY SET",
+     "state": "full",
+     "bbox": [
+      441.2,
+      96,
+      570.8,
+      110
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    FOR EACH job IN jobs DO",
+     "visible_text": "    FOR EACH job IN jobs DO",
+     "state": "full",
+     "bbox": [
+      441.2,
+      114,
+      606.8,
+      128
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        t <- MIN(job.deadline, slots)",
+     "visible_text": "        t <- MIN(job.deadline, slots)",
+     "state": "full",
+     "bbox": [
+      470,
+      132,
+      678.8,
+      146
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        WHILE t >= 1 AND t IN taken DO",
+     "visible_text": "        WHILE t >= 1 AND t IN taken DO",
+     "state": "full",
+     "bbox": [
+      470,
+      150,
+      686,
+      164
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "            t <- t - 1",
+     "visible_text": "            t <- t - 1",
+     "state": "full",
+     "bbox": [
+      498.8,
+      168,
+      570.8,
+      182
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "        END WHILE",
+     "visible_text": "        END WHILE",
+     "state": "full",
+     "bbox": [
+      470,
+      186,
+      534.8,
+      200
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "        IF t >= 1 THEN",
+     "visible_text": "        IF t >= 1 THEN",
+     "state": "full",
+     "bbox": [
+      470,
+      204,
+      570.8,
+      218
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "            ADD t TO taken",
+     "visible_text": "            ADD t TO taken",
+     "state": "full",
+     "bbox": [
+      498.8,
+      222,
+      599.6,
+      236
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "            OUTPUT job.id, t",
+     "visible_text": "            OUTPUT job.id, t",
+     "state": "full",
+     "bbox": [
+      498.8,
+      240,
+      614,
+      254
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "        END IF",
+     "visible_text": "        END IF",
+     "state": "full",
+     "bbox": [
+      470,
+      258,
+      513.2,
+      272
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "    END FOR",
+     "visible_text": "    END FOR",
+     "state": "full",
+     "bbox": [
+      441.2,
+      276,
+      491.6,
+      290
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "END PROCEDURE",
+     "visible_text": "END PROCEDURE",
+     "state": "full",
+     "bbox": [
+      412.4,
+      294,
+      506,
+      308
+     ]
+    }
+   ],
+   "text": "PROCEDURE SchedulePrinter(jobs, slots)\n    SORT jobs BY deadline ASCENDING\n    taken <- EMPTY SET\n    FOR EACH job IN jobs DO\n        t <- MIN(job.deadline, slots)\n        WHILE t >= 1 AND t IN taken DO\n            t <- t - 1\n        END WHILE\n        IF t >= 1 THEN\n            ADD t TO taken\n            OUTPUT job.id, t\n        END IF\n    END FOR\nEND PROCEDURE",
+   "strict_text": "PROCEDURE SchedulePrinter(jobs, slots)\n    SORT jobs BY deadline ASCENDING\n    taken <- EMPTY SET\n    FOR EACH job IN jobs DO\n        t <- MIN(job.deadline, slots)\n        WHILE t >= 1 AND t IN taken DO\n            t <- t - 1\n        END WHILE\n        IF t >= 1 THEN\n            ADD t TO taken\n            OUTPUT job.id, t\n        END IF\n    END FOR\nEND PROCEDURE",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "Throttle.swift",
+   "pseudocode.txt",
+   "pipeline.yaml"
+  ],
+  "active_tabs": [
+   "pseudocode.txt"
+  ],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [],
+  "file_path": "docs/pseudocode.txt",
+  "start_line": 1
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 7 of the code exactly (without the line number).",
+   "answer": "t <- t - 1",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 10 of the code exactly (without the line number).",
+   "answer": "ADD t TO taken",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "pseudocode.txt",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

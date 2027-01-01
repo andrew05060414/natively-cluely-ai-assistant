@@ -1,0 +1,447 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_034a",
+ "scenario": "ide",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_ide_034",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_034a.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "9a7a040454494ca178d45cd05bb8cb55acdfad234675a9b862aaef8a7c9c2e17",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "xcode",
+  "mono_font": "menlo",
+  "code_px": 16,
+  "ui_font": null,
+  "skin": null,
+  "application": "Visual Studio Code",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    48,
+    0,
+    374,
+    1080
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    374,
+    58,
+    1920,
+    819
+   ],
+   "text": "version: 2\nstages:\n  - name: lint\n    image: node:22-alpine\n    run: npm run lint -- --max-warnings=0\n  - name: test\n    image: python:3.12-slim\n    env:\n      PYTHONHASHSEED: \"0\"\n      COVERAGE_MIN: 87.5\n    run: |\n      pip install -r requirements.txt\n      pytest -q --maxfail=1\n  - name: deploy\n    when: branch == \"main\"\n    needs: [lint, test]\n    retries: 3",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "yaml"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    374,
+    819,
+    1920,
+    1056
+   ],
+   "text": "PROBLEMS\nNo problems have been detected in the workspace.",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    374,
+    0,
+    1920,
+    36
+   ],
+   "text": "pipeline.yaml\nbilling.py\ncache.rs",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    374,
+    1056,
+    1920,
+    1080
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nYAML",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "config › pipeline.yaml",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "version: 2",
+  "stages:",
+  "  - name: lint",
+  "    image: node:22-alpine",
+  "    run: npm run lint -- --max-warnings=0",
+  "  - name: test",
+  "    image: python:3.12-slim",
+  "    env:",
+  "      PYTHONHASHSEED: \"0\"",
+  "      COVERAGE_MIN: 87.5",
+  "    run: |",
+  "      pip install -r requirements.txt",
+  "      pytest -q --maxfail=1",
+  "  - name: deploy",
+  "    when: branch == \"main\"",
+  "    needs: [lint, test]",
+  "    retries: 3",
+  "PROBLEMS",
+  "No problems have been detected in the workspace.",
+  "pipeline.yaml",
+  "billing.py",
+  "cache.rs",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "YAML"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "yaml",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "version: 2",
+     "visible_text": "version: 2",
+     "state": "full",
+     "bbox": [
+      425.2,
+      60,
+      521.5,
+      79
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "stages:",
+     "visible_text": "stages:",
+     "state": "full",
+     "bbox": [
+      425.2,
+      84,
+      492.6,
+      103
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "  - name: lint",
+     "visible_text": "  - name: lint",
+     "state": "full",
+     "bbox": [
+      444.5,
+      108,
+      560.1,
+      127
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    image: node:22-alpine",
+     "visible_text": "    image: node:22-alpine",
+     "state": "full",
+     "bbox": [
+      463.7,
+      132,
+      666,
+      151
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    run: npm run lint -- --max-warnings=0",
+     "visible_text": "    run: npm run lint -- --max-warnings=0",
+     "state": "full",
+     "bbox": [
+      463.7,
+      156,
+      820.2,
+      175
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "  - name: test",
+     "visible_text": "  - name: test",
+     "state": "full",
+     "bbox": [
+      444.5,
+      180,
+      560.1,
+      199
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "    image: python:3.12-slim",
+     "visible_text": "    image: python:3.12-slim",
+     "state": "full",
+     "bbox": [
+      463.7,
+      204,
+      685.3,
+      223
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "    env:",
+     "visible_text": "    env:",
+     "state": "full",
+     "bbox": [
+      463.7,
+      228,
+      502.3,
+      247
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "      PYTHONHASHSEED: \"0\"",
+     "visible_text": "      PYTHONHASHSEED: \"0\"",
+     "state": "full",
+     "bbox": [
+      483,
+      252,
+      666,
+      271
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "      COVERAGE_MIN: 87.5",
+     "visible_text": "      COVERAGE_MIN: 87.5",
+     "state": "full",
+     "bbox": [
+      483,
+      276,
+      656.4,
+      295
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "    run: |",
+     "visible_text": "    run: |",
+     "state": "full",
+     "bbox": [
+      463.7,
+      300,
+      521.5,
+      319
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "      pip install -r requirements.txt",
+     "visible_text": "      pip install -r requirements.txt",
+     "state": "full",
+     "bbox": [
+      483,
+      324,
+      781.6,
+      343
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "      pytest -q --maxfail=1",
+     "visible_text": "      pytest -q --maxfail=1",
+     "state": "full",
+     "bbox": [
+      483,
+      348,
+      685.3,
+      367
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "  - name: deploy",
+     "visible_text": "  - name: deploy",
+     "state": "full",
+     "bbox": [
+      444.5,
+      372,
+      579.3,
+      391
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "    when: branch == \"main\"",
+     "visible_text": "    when: branch == \"main\"",
+     "state": "full",
+     "bbox": [
+      463.7,
+      396,
+      675.7,
+      415
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "    needs: [lint, test]",
+     "visible_text": "    needs: [lint, test]",
+     "state": "full",
+     "bbox": [
+      463.7,
+      420,
+      646.8,
+      439
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "    retries: 3",
+     "visible_text": "    retries: 3",
+     "state": "full",
+     "bbox": [
+      463.7,
+      444,
+      560.1,
+      463
+     ]
+    }
+   ],
+   "text": "version: 2\nstages:\n  - name: lint\n    image: node:22-alpine\n    run: npm run lint -- --max-warnings=0\n  - name: test\n    image: python:3.12-slim\n    env:\n      PYTHONHASHSEED: \"0\"\n      COVERAGE_MIN: 87.5\n    run: |\n      pip install -r requirements.txt\n      pytest -q --maxfail=1\n  - name: deploy\n    when: branch == \"main\"\n    needs: [lint, test]\n    retries: 3",
+   "strict_text": "version: 2\nstages:\n  - name: lint\n    image: node:22-alpine\n    run: npm run lint -- --max-warnings=0\n  - name: test\n    image: python:3.12-slim\n    env:\n      PYTHONHASHSEED: \"0\"\n      COVERAGE_MIN: 87.5\n    run: |\n      pip install -r requirements.txt\n      pytest -q --maxfail=1\n  - name: deploy\n    when: branch == \"main\"\n    needs: [lint, test]\n    retries: 3",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "pipeline.yaml",
+   "billing.py",
+   "cache.rs"
+  ],
+  "active_tabs": [
+   "pipeline.yaml"
+  ],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [],
+  "file_path": "config/pipeline.yaml",
+  "start_line": 1
+ },
+ "mutation": null,
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 6 of the code exactly (without the line number).",
+   "answer": "- name: test",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 1 of the code exactly (without the line number).",
+   "answer": "version: 2",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "pipeline.yaml",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

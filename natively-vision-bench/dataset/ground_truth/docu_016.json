@@ -1,0 +1,109 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "docu_016",
+ "scenario": "documents",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_docu_016",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "docu_016.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "21e2444d087b7262964e5b7db54ecbbf0bae2bd52a1b2442810d766d8f9da9f6",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "document",
+ "screen_subtypes": [
+  "multicolumn"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Docs",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "document_body",
+   "bbox": [
+    140,
+    262,
+    2420,
+    1562
+   ],
+   "text": "1. A token\nA token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.\nBackpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out.\n2. Write-ahead logging\nWrite-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.\nIdempotency keys let clients retry a request safely. The server stores the first response for each key and returns it again for duplicates instead of repeating the side effect.",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Onboarding: storage basics",
+  "Updated 7 Nov 2026 · 3 min read",
+  "1. A token",
+  "A token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.",
+  "Backpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out.",
+  "2. Write-ahead logging",
+  "Write-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.",
+  "Idempotency keys let clients retry a request safely. The server stores the first response for each key and returns it again for duplicates instead of repeating the side effect."
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "document": {
+   "title": "Onboarding: storage basics",
+   "paragraphs": [
+    "A token bucket refills at a fixed rate up to a maximum capacity. Each request removes one token; when the bucket is empty the request is rejected or delayed, which smooths bursts while allowing short spikes.",
+    "Backpressure lets a slow consumer signal an upstream producer to reduce its rate. Without it, queues grow without bound and latency rises until memory runs out.",
+    "Write-ahead logging records every change before it is applied to the data files. After a crash the database replays the log from the last checkpoint, so committed transactions survive and partial ones are rolled back.",
+    "Idempotency keys let clients retry a request safely. The server stores the first response for each key and returns it again for duplicates instead of repeating the side effect."
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "doc_title",
+   "type": "field",
+   "question": "What is the document title?",
+   "answer": "Onboarding: storage basics",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "first_sentence",
+   "type": "exact_reading",
+   "question": "Quote the first sentence of paragraph 2 of the body text.",
+   "answer": "Backpressure lets a slow consumer signal an upstream producer to reduce its rate.",
+   "answer_type": "prose",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

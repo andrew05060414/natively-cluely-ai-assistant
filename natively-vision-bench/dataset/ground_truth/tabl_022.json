@@ -1,0 +1,217 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "tabl_022",
+ "scenario": "tables",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_tabl_022",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "tabl_022.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "a01ed5b9eb8b2f0c08445f177effdbf909af63b86abef5505c992c8f5730fc75",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "dashboard",
+ "screen_subtypes": [
+  "kpi_cards",
+  "bar_chart",
+  "table"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Analytics",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "kpi_cards",
+   "bbox": [
+    100,
+    166,
+    2780,
+    350
+   ],
+   "text": "Active users\n58,122\nError rate\n1.84%\np95 latency\n458 ms\nMRR\n$183.1k",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "chart",
+   "bbox": [
+    0,
+    390,
+    2880,
+    1142
+   ],
+   "text": "■ signups (thousands)\n43\nMon\n86\nTue\n44\nWed\n85\nThu\n22\nFri\n89\nSat\n30\nSun",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r3",
+   "type": "table",
+   "bbox": [
+    0,
+    1174,
+    2880,
+    1426
+   ],
+   "text": "SKU\nItem\nOn hand\nReserved\nReorder at\nStatus\nA-1042\nDesk lamp\n317\n41\n41\nOK\nA-1043\nUSB-C cable\n295\n22\n175\nOK\nB-2210\nDock\n426\n13\n58\nOK",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Growth dashboard · last 7 days",
+  "Active users",
+  "58,122",
+  "Error rate",
+  "1.84%",
+  "p95 latency",
+  "458 ms",
+  "MRR",
+  "$183.1k",
+  "■ signups (thousands)",
+  "43",
+  "Mon",
+  "86",
+  "Tue",
+  "44",
+  "Wed",
+  "85",
+  "Thu",
+  "22",
+  "Fri",
+  "89",
+  "Sat",
+  "30",
+  "Sun",
+  "SKU",
+  "Item",
+  "On hand",
+  "Reserved",
+  "Reorder at",
+  "Status",
+  "A-1042",
+  "Desk lamp",
+  "317",
+  "41",
+  "41",
+  "OK",
+  "A-1043",
+  "USB-C cable",
+  "295",
+  "22",
+  "175",
+  "OK",
+  "B-2210",
+  "Dock",
+  "426",
+  "13",
+  "58",
+  "OK"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "title": "Inventory snapshot",
+   "cells": [
+    [
+     "SKU",
+     "Item",
+     "On hand",
+     "Reserved",
+     "Reorder at",
+     "Status"
+    ],
+    [
+     "A-1042",
+     "Desk lamp",
+     "317",
+     "41",
+     "41",
+     "OK"
+    ],
+    [
+     "A-1043",
+     "USB-C cable",
+     "295",
+     "22",
+     "175",
+     "OK"
+    ],
+    [
+     "B-2210",
+     "Dock",
+     "426",
+     "13",
+     "58",
+     "OK"
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "bar",
+   "type": "chart",
+   "question": "What value is labelled on the Sun bar?",
+   "answer": "30",
+   "answer_type": "number",
+   "dropped_reason": null
+  },
+  {
+   "qid": "kpi",
+   "type": "field",
+   "question": "What is the Error rate KPI value?",
+   "answer": "1.84%",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "cell",
+   "type": "table",
+   "question": "In the table, what is the value in row 'A-1043' under column 'Item'? Answer 'blank' if the cell is empty.",
+   "answer": "USB-C cable",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

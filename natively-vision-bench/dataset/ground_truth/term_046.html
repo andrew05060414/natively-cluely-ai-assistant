@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; }
+.code .crow { display: flex; white-space: pre; align-items: baseline; min-height: 1.5em; }
+.code .gt-gutter { display: inline-block; min-width: 3.2em; padding-right: 1.2em; text-align: right; flex: none; user-select: none; }
+.code .gt-code { white-space: pre; flex: none; }
+.code .squiggle { text-decoration: underline wavy #f14c4c; text-decoration-skip-ink: none; text-underline-offset: 3px; }
+.code .diag-msg { margin-left: 2.5em; font-style: italic; opacity: .85; color: #f14c4c; white-space: pre; flex: none; }
+.cursor::after { content: ''; display: inline-block; width: 2px; height: 1.1em; background: currentColor; vertical-align: text-bottom; }
+
+body { background:#ffffff; color:#1f2328; font-family:-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+
+.win { position:absolute; inset:24px; border-radius:10px; overflow:hidden; background:#ffffff; box-shadow:0 10px 40px rgba(0,0,0,.4); border:1px solid #d0d7de; }
+.bar { height:30px; background:#eaeef2; display:flex; align-items:center; justify-content:center; font-size:13px; color:#59636e; }
+.panes { display:flex; height:calc(100% - 30px); }
+.tp { flex:1; padding:10px 12px; font-family:'Courier New', Courier, monospace; font-size:15px; line-height:1.45; overflow:hidden; white-space:pre; border-right:1px solid #d0d7de; }
+.tp .gt { white-space:pre; }
+.err { color:#cf222e; } .ok { color:#1a7f37; } .wrn { color:#9a6700; }
+</style></head><body><div style="position:absolute;inset:0;background:linear-gradient(135deg,#3a4a6b,#6b4a5a)"></div><div class="win"><div class="bar"><span class="gt " data-kind="ui_label" style="">zsh — 213×60</span></div><div class="panes"><div class="gt-region tp" data-rid="r1" data-rtype="terminal" data-order="0" style=""><div class="gt term-line err" data-kind="terminal">2026-11-21T05:54:41.386Z ERROR [http] POST /v1/orders 500 1203ms err=&quot;deadline exceeded&quot;</div><div class="gt term-line " data-kind="terminal">2026-11-19T05:54:46.253Z DEBUG [cache] hit ratio=0.961 keys=520</div><div class="gt term-line " data-kind="terminal">2026-11-16T05:54:51.337Z DEBUG [cache] hit ratio=0.373 keys=677</div><div class="gt term-line err" data-kind="terminal">2026-11-15T05:54:58.033Z ERROR [worker] job j-7222 failed: timeout after 60s</div><div class="gt term-line " data-kind="terminal">dev@buildbox ~/ledger % make</div><div class="gt term-line " data-kind="terminal">[ 50%] Building C object CMakeFiles/lexer.dir/src/parser/lexer.c.o</div><div class="gt term-line err" data-kind="terminal">/src/parser/lexer.c:24:13: error: use of undeclared identifier &#x27;TOK_STR&#x27;</div><div class="gt term-line " data-kind="terminal">   24 |     t.kind = TOK_STR;</div><div class="gt term-line " data-kind="terminal">      |              ^</div><div class="gt term-line wrn" data-kind="terminal">/src/parser/lexer.c:31:30: warning: comparison of integers of different signs: &#x27;int&#x27; and &#x27;size_t&#x27; [-Wsign-compare]</div><div class="gt term-line " data-kind="terminal">   31 |     for (int i = 0; i &lt; strlen(t.start); i++) {</div><div class="gt term-line " data-kind="terminal">      |                     ~ ^ ~~~~~~~~~~~~~~~</div><div class="gt term-line wrn" data-kind="terminal">1 warning and 1 error generated.</div><div class="gt term-line err" data-kind="terminal">make[2]: *** [CMakeFiles/lexer.dir/build.make:76: lexer.o] Error 1</div></div></div></div></body></html>

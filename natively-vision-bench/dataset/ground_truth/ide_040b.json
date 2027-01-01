@@ -1,0 +1,440 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_040b",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_040",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_040b.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "bb595126a72ca653a066fb1119fa543f1b302dcec2b7e472662fb646d542a1a2",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "dracula",
+  "mono_font": "ptmono",
+  "code_px": 16,
+  "ui_font": null,
+  "skin": null,
+  "application": "Visual Studio Code",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    96,
+    0,
+    584,
+    1800
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    584,
+    116,
+    2880,
+    1356
+   ],
+   "text": "{\n  \"name\": \"ledger-sync\",\nType 'string | undefined' is not assignable to type 'string'.\n  \"version\": \"0.14.2\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"vite --port 5174\",\n    \"build\": \"tsc -b && vite build\",\n    \"test\": \"vitest run --coverage\"\n  },\n  \"dependencies\": {\n    \"zod\": \"^3.23.8\",\n    \"date-fns\": \"~3.6.0\"\n  },\n  \"engines\": { \"node\": \">=20.11\" }\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "json"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    584,
+    1356,
+    2880,
+    1752
+   ],
+   "text": "PROBLEMS\npackage.json:2  Type 'string | undefined' is not assignable to type 'string'.",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    584,
+    0,
+    2880,
+    72
+   ],
+   "text": "session.ts\nbilling.py\npackage.json",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    584,
+    1752,
+    2880,
+    1800
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nJSON",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "package.json",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "{",
+  "  \"name\": \"ledger-sync\",",
+  "Type 'string | undefined' is not assignable to type 'string'.",
+  "  \"version\": \"0.14.2\",",
+  "  \"private\": true,",
+  "  \"scripts\": {",
+  "    \"dev\": \"vite --port 5174\",",
+  "    \"build\": \"tsc -b && vite build\",",
+  "    \"test\": \"vitest run --coverage\"",
+  "  },",
+  "  \"dependencies\": {",
+  "    \"zod\": \"^3.23.8\",",
+  "    \"date-fns\": \"~3.6.0\"",
+  "  },",
+  "  \"engines\": { \"node\": \">=20.11\" }",
+  "}",
+  "PROBLEMS",
+  "package.json:2  Type 'string | undefined' is not assignable to type 'string'.",
+  "session.ts",
+  "billing.py",
+  "package.json",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "JSON"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "json",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "{",
+     "visible_text": "{",
+     "state": "full",
+     "bbox": [
+      686.4,
+      122,
+      705.6,
+      158
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "  \"name\": \"ledger-sync\",",
+     "visible_text": "  \"name\": \"ledger-sync\",",
+     "state": "full",
+     "bbox": [
+      724.8,
+      170,
+      1147.3,
+      206
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "  \"version\": \"0.14.2\",",
+     "visible_text": "  \"version\": \"0.14.2\",",
+     "state": "full",
+     "bbox": [
+      724.8,
+      218,
+      1108.9,
+      254
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "  \"private\": true,",
+     "visible_text": "  \"private\": true,",
+     "state": "full",
+     "bbox": [
+      724.8,
+      266,
+      1032.1,
+      302
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "  \"scripts\": {",
+     "visible_text": "  \"scripts\": {",
+     "state": "full",
+     "bbox": [
+      724.8,
+      314,
+      955.3,
+      350
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "    \"dev\": \"vite --port 5174\",",
+     "visible_text": "    \"dev\": \"vite --port 5174\",",
+     "state": "full",
+     "bbox": [
+      763.2,
+      362,
+      1262.5,
+      398
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "    \"build\": \"tsc -b && vite build\",",
+     "visible_text": "    \"build\": \"tsc -b && vite build\",",
+     "state": "full",
+     "bbox": [
+      763.2,
+      410,
+      1377.7,
+      446
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "    \"test\": \"vitest run --coverage\"",
+     "visible_text": "    \"test\": \"vitest run --coverage\"",
+     "state": "full",
+     "bbox": [
+      763.2,
+      458,
+      1358.4,
+      494
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "  },",
+     "visible_text": "  },",
+     "state": "full",
+     "bbox": [
+      724.8,
+      506,
+      763.2,
+      542
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "  \"dependencies\": {",
+     "visible_text": "  \"dependencies\": {",
+     "state": "full",
+     "bbox": [
+      724.8,
+      554,
+      1051.3,
+      590
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "    \"zod\": \"^3.23.8\",",
+     "visible_text": "    \"zod\": \"^3.23.8\",",
+     "state": "full",
+     "bbox": [
+      763.2,
+      602,
+      1089.7,
+      638
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "    \"date-fns\": \"~3.6.0\"",
+     "visible_text": "    \"date-fns\": \"~3.6.0\"",
+     "state": "full",
+     "bbox": [
+      763.2,
+      650,
+      1147.3,
+      686
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "  },",
+     "visible_text": "  },",
+     "state": "full",
+     "bbox": [
+      724.8,
+      698,
+      763.2,
+      734
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "  \"engines\": { \"node\": \">=20.11\" }",
+     "visible_text": "  \"engines\": { \"node\": \">=20.11\" }",
+     "state": "full",
+     "bbox": [
+      724.8,
+      746,
+      1339.3,
+      782
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      686.4,
+      794,
+      705.6,
+      830
+     ]
+    }
+   ],
+   "text": "{\n  \"name\": \"ledger-sync\",\n  \"version\": \"0.14.2\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"vite --port 5174\",\n    \"build\": \"tsc -b && vite build\",\n    \"test\": \"vitest run --coverage\"\n  },\n  \"dependencies\": {\n    \"zod\": \"^3.23.8\",\n    \"date-fns\": \"~3.6.0\"\n  },\n  \"engines\": { \"node\": \">=20.11\" }\n}",
+   "strict_text": "{\n  \"name\": \"ledger-sync\",\n  \"version\": \"0.14.2\",\n  \"private\": true,\n  \"scripts\": {\n    \"dev\": \"vite --port 5174\",\n    \"build\": \"tsc -b && vite build\",\n    \"test\": \"vitest run --coverage\"\n  },\n  \"dependencies\": {\n    \"zod\": \"^3.23.8\",\n    \"date-fns\": \"~3.6.0\"\n  },\n  \"engines\": { \"node\": \">=20.11\" }\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "session.ts",
+   "billing.py",
+   "package.json"
+  ],
+  "active_tabs": [
+   "package.json"
+  ],
+  "buttons": [],
+  "errors": [
+   "Type 'string | undefined' is not assignable to type 'string'."
+  ],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [
+   {
+    "line": 2,
+    "message": "Type 'string | undefined' is not assignable to type 'string'.",
+    "file": "package.json"
+   }
+  ],
+  "file_path": "package.json",
+  "start_line": 1
+ },
+ "mutation": {
+  "kind": "digit",
+  "line": 6,
+  "from": "5173",
+  "to": "5174",
+  "offset": 108
+ },
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 5 of the code exactly (without the line number).",
+   "answer": "\"scripts\": {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 3 of the code exactly (without the line number).",
+   "answer": "\"version\": \"0.14.2\",",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "package.json",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diag",
+   "type": "diagnosis",
+   "question": "What diagnostic message is shown, and on which line? Answer as 'line N: message'.",
+   "answer": "line 2: Type 'string | undefined' is not assignable to type 'string'.",
+   "answer_type": "diag",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

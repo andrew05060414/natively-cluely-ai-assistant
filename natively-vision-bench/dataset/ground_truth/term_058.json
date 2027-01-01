@@ -1,0 +1,110 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_058",
+ "scenario": "terminal",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_term_058",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_058.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "c9232a32b5fdff9cf2b39e4e118c7f98c213e698c5ac243237beab855a09b2b8",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": null,
+  "mono_font": "ptmono",
+  "code_px": 15,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    50,
+    110,
+    2830,
+    1750
+   ],
+   "text": "dev@buildbox ~/ledger % make\n[ 50%] Building C object CMakeFiles/lexer.dir/src/parser/lexer.c.o\n/src/parser/lexer.c:24:13: error: use of undeclared identifier 'TOK_STR'\n   24 |     t.kind = TOK_STR;\n      |              ^\n/src/parser/lexer.c:31:30: warning: comparison of integers of different signs: 'int' and 'size_t' [-Wsign-compare]\n   31 |     for (int i = 0; i < strlen(t.start); i++) {\n      |                     ~ ^ ~~~~~~~~~~~~~~~\n1 warning and 1 error generated.\nmake[2]: *** [CMakeFiles/lexer.dir/build.make:76: lexer.o] Error 1",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 160×50",
+  "dev@buildbox ~/ledger % make",
+  "[ 50%] Building C object CMakeFiles/lexer.dir/src/parser/lexer.c.o",
+  "/src/parser/lexer.c:24:13: error: use of undeclared identifier 'TOK_STR'",
+  "   24 |     t.kind = TOK_STR;",
+  "      |              ^",
+  "/src/parser/lexer.c:31:30: warning: comparison of integers of different signs: 'int' and 'size_t' [-Wsign-compare]",
+  "   31 |     for (int i = 0; i < strlen(t.start); i++) {",
+  "      |                     ~ ^ ~~~~~~~~~~~~~~~",
+  "1 warning and 1 error generated.",
+  "make[2]: *** [CMakeFiles/lexer.dir/build.make:76: lexer.o] Error 1"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "cmake"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_cmake",
+   "type": "diagnosis",
+   "question": "What error does the compiler report and on which line?",
+   "answer": "use of undeclared identifier 'TOK_STR' on line 24",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "use",
+    "of",
+    "undeclared",
+    "identifier",
+    "'TOK_STR'",
+    "on",
+    "line",
+    "24"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

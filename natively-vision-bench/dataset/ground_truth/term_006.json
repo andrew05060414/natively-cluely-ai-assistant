@@ -1,0 +1,105 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_006",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_006",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_006.png",
+  "width": 2940,
+  "height": 1912,
+  "sha256": "07daa98499d1a1aa791529b07fdb07588a7c74b42cdd2491e0a66f93a89476c4",
+  "viewport": "air13-1470x956@2",
+  "dpr": 2
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": "andale",
+  "code_px": 11,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    2,
+    62,
+    2938,
+    1910
+   ],
+   "text": "➜  ring git:(main) ✗ npx jest src/__tests__/session.test.ts\n FAIL  src/__tests__/session.test.ts\n  ● touchSession › rejects expired sessions\n    expect(received).toBe(expected) // Object.is equality\n    Expected: 401\n    Received: 200\n      41 |     const res = await call(app, { lastSeen: Date.now() - 16 * 60 * 1000 });\n    > 42 |     expect(res.status).toBe(401);\n         |                        ^\nTests:       1 failed, 11 passed, 12 total\nTime:        1.87 s",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 163×53",
+  "➜  ring git:(main) ✗ npx jest src/__tests__/session.test.ts",
+  " FAIL  src/__tests__/session.test.ts",
+  "  ● touchSession › rejects expired sessions",
+  "    expect(received).toBe(expected) // Object.is equality",
+  "    Expected: 401",
+  "    Received: 200",
+  "      41 |     const res = await call(app, { lastSeen: Date.now() - 16 * 60 * 1000 });",
+  "    > 42 |     expect(res.status).toBe(401);",
+  "         |                        ^",
+  "Tests:       1 failed, 11 passed, 12 total",
+  "Time:        1.87 s"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "jest"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_jest",
+   "type": "diagnosis",
+   "question": "What status code was expected and what was received?",
+   "answer": "Expected 401, received 200",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "Expected",
+    "401",
+    "received",
+    "200"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

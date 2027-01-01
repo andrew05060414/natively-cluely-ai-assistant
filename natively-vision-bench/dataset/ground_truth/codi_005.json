@@ -1,0 +1,372 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_005",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_005",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_005.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "2eccd799b20e6f29d8d5516ed4015f0359d13495c756ca23f9168aaf6e6a610b",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "solarized",
+  "mono_font": "sfmono",
+  "code_px": 18,
+  "ui_font": "helvetica",
+  "skin": "stacked",
+  "application": "HackPrep",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    1280,
+    327
+   ],
+   "text": "708. Second Distinct Peak\nEasy\nReturn the second largest distinct value in scores. If fewer than two distinct values exist, return -1.\nExample 1:\nInput: scores = [4,9,9,2]\nOutput: 4\nExample 2:\nInput: scores = [7,7]\nOutput: -1\nExample 3:\nInput: scores = [0,3,1]\nOutput: 1\nConstraints:\n1 <= scores.length <= 10^5\n0 <= scores[i] <= 10^9",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    0,
+    365,
+    1280,
+    608
+   ],
+   "text": "func secondPeak(scores []int) int {\n    first, second := -1, -1\n    for _, v := range scores {\n        if v > first {\n            first, second = v, first\n        } else if v < first && v > second {\n            second = v\n        }\n",
+   "reading_order": 1,
+   "clipped": true,
+   "lang": "go"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    0,
+    608,
+    1280,
+    720
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\nCase 5\nscores =\n[4,9,9,2]\nExpected Output\n4\nRuntime Error\nIndexError: list index out of range",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "HackPrep",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "Go",
+  "Auto",
+  "708. Second Distinct Peak",
+  "Easy",
+  "Return the second largest distinct value in scores. If fewer than two distinct values exist, return -1.",
+  "Example 1:",
+  "Input: scores = [4,9,9,2]",
+  "Output: 4",
+  "Example 2:",
+  "Input: scores = [7,7]",
+  "Output: -1",
+  "Example 3:",
+  "Input: scores = [0,3,1]",
+  "Output: 1",
+  "Constraints:",
+  "1 <= scores.length <= 10^5",
+  "0 <= scores[i] <= 10^9",
+  "func secondPeak(scores []int) int {",
+  "    first, second := -1, -1",
+  "    for _, v := range scores {",
+  "        if v > first {",
+  "            first, second = v, first",
+  "        } else if v < first && v > second {",
+  "            second = v",
+  "        }",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "Case 5",
+  "scores =",
+  "[4,9,9,2]",
+  "Expected Output",
+  "4",
+  "Runtime Error",
+  "IndexError: list index out of range"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "go",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "func secondPeak(scores []int) int {",
+     "visible_text": "func secondPeak(scores []int) int {",
+     "state": "full",
+     "bbox": [
+      57.6,
+      374,
+      437,
+      395
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    first, second := -1, -1",
+     "visible_text": "    first, second := -1, -1",
+     "state": "full",
+     "bbox": [
+      100.9,
+      401,
+      350.3,
+      422
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    for _, v := range scores {",
+     "visible_text": "    for _, v := range scores {",
+     "state": "full",
+     "bbox": [
+      101,
+      428,
+      382.8,
+      449
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        if v > first {",
+     "visible_text": "        if v > first {",
+     "state": "full",
+     "bbox": [
+      144.3,
+      455,
+      296,
+      476
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "            first, second = v, first",
+     "visible_text": "            first, second = v, first",
+     "state": "full",
+     "bbox": [
+      187.6,
+      482,
+      447.8,
+      503
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        } else if v < first && v > second {",
+     "visible_text": "        } else if v < first && v > second {",
+     "state": "full",
+     "bbox": [
+      144.3,
+      509,
+      523.7,
+      530
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "            second = v",
+     "visible_text": "            second = v",
+     "state": "full",
+     "bbox": [
+      187.6,
+      536,
+      296,
+      557
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      144.3,
+      563,
+      155.1,
+      584
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "    }",
+     "visible_text": "",
+     "state": "partial",
+     "bbox": [
+      101,
+      590,
+      111.8,
+      611
+     ]
+    }
+   ],
+   "text": "func secondPeak(scores []int) int {\n    first, second := -1, -1\n    for _, v := range scores {\n        if v > first {\n            first, second = v, first\n        } else if v < first && v > second {\n            second = v\n        }\n    }",
+   "strict_text": "func secondPeak(scores []int) int {\n    first, second := -1, -1\n    for _, v := range scores {\n        if v > first {\n            first, second = v, first\n        } else if v < first && v > second {\n            second = v\n        }",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "incomplete": true,
+   "n_hidden_lines_after": 2,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [
+    9
+   ],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "708. Second Distinct Peak",
+  "difficulty": "Easy",
+  "statement": "Return the second largest distinct value in scores. If fewer than two distinct values exist, return -1.",
+  "constraints": [
+   "1 <= scores.length <= 10^5",
+   "0 <= scores[i] <= 10^9"
+  ],
+  "examples": [
+   {
+    "input": "scores = [4,9,9,2]",
+    "output": "4"
+   },
+   {
+    "input": "scores = [7,7]",
+    "output": "-1"
+   },
+   {
+    "input": "scores = [0,3,1]",
+    "output": "1"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "scores = [4,9,9,2]",
+   "expected_output": "4",
+   "actual_output": null,
+   "status": "runtime_error",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4",
+   "Case 5"
+  ],
+  "active_tabs": [
+   "Case 1"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "runtime_error",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 7 of the code exactly (without the line number).",
+   "answer": "second = v",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 6 of the code exactly (without the line number).",
+   "answer": "} else if v < first && v > second {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "4",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Runtime Error",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Go",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

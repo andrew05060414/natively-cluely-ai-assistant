@@ -1,0 +1,105 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "docu_037",
+ "scenario": "documents",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_docu_037",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "docu_037.png",
+  "width": 1080,
+  "height": 1920,
+  "sha256": "374c5d68f9a9df47e852b90b443acc5987715b8d62e41b04da8ea7567dab061e",
+  "viewport": "tall-portrait",
+  "dpr": 1
+ },
+ "screen_type": "slide",
+ "screen_subtypes": [
+  "slide"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Slides",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "slide",
+   "bbox": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "text": "Designing the ingest tier\n• Two-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes.\n• Idempotency keys let clients retry a request safely.\n• Write-ahead logging records every change before it is applied to the data files.\nPlatform Eng · 23/7",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Designing the ingest tier",
+  "• Two-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes.",
+  "• Idempotency keys let clients retry a request safely.",
+  "• Write-ahead logging records every change before it is applied to the data files.",
+  "Platform Eng · 23/7"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "document": {
+   "title": "Designing the ingest tier",
+   "bullets": [
+    "Two-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes.",
+    "Idempotency keys let clients retry a request safely.",
+    "Write-ahead logging records every change before it is applied to the data files."
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "slide_title",
+   "type": "field",
+   "question": "What is the slide title?",
+   "answer": "Designing the ingest tier",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "bullets",
+   "type": "count",
+   "question": "How many bullet points are on the slide?",
+   "answer": "3",
+   "answer_type": "number",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

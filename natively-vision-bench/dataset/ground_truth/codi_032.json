@@ -1,0 +1,352 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_032",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_032",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_032.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "b28c85ddd003ed32479d6d26a9e139e33c1d439b731c803d2692dfb7644ea6b2",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": "dracula",
+  "mono_font": "courier",
+  "code_px": 14,
+  "ui_font": "helvetica",
+  "skin": "splitpane",
+  "application": "CodeTrail",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    88,
+    1074,
+    1600
+   ],
+   "text": "989. Balance Point Index\nEasy\nReturn the smallest index p such that the sum of elements strictly left of p equals the sum of elements strictly right of p. If no such index exists, return -1.\nExample 1:\nInput: weights = [1,7,3,6,5,6]\nOutput: 3\nExample 2:\nInput: weights = [1,2,3]\nOutput: -1\nExample 3:\nInput: weights = [2,1,-1]\nOutput: 0\nConstraints:\n1 <= weights.length <= 10^4\n-1000 <= weights[i] <= 1000",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    1074,
+    164,
+    2560,
+    1026
+   ],
+   "text": "def balance_point(weights):\n    total, left = sum(weights), 0\n    for i, w in enumerate(weights):\n        if left == total - left - w:\n            return i\n        left += w\n    return -1",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "python"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    1074,
+    1026,
+    2560,
+    1600
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\nCase 5\nCase 6\nweights =\n[1,7,3,6,5,6]\nExpected Output\n3",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "CodeTrail",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "Python3",
+  "Auto",
+  "989. Balance Point Index",
+  "Easy",
+  "Return the smallest index p such that the sum of elements strictly left of p equals the sum of elements strictly right of p. If no such index exists, return -1.",
+  "Example 1:",
+  "Input: weights = [1,7,3,6,5,6]",
+  "Output: 3",
+  "Example 2:",
+  "Input: weights = [1,2,3]",
+  "Output: -1",
+  "Example 3:",
+  "Input: weights = [2,1,-1]",
+  "Output: 0",
+  "Constraints:",
+  "1 <= weights.length <= 10^4",
+  "-1000 <= weights[i] <= 1000",
+  "def balance_point(weights):",
+  "    total, left = sum(weights), 0",
+  "    for i, w in enumerate(weights):",
+  "        if left == total - left - w:",
+  "            return i",
+  "        left += w",
+  "    return -1",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "Case 5",
+  "Case 6",
+  "weights =",
+  "[1,7,3,6,5,6]",
+  "Expected Output",
+  "3"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "python",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "def balance_point(weights):",
+     "visible_text": "def balance_point(weights):",
+     "state": "full",
+     "bbox": [
+      1163.6,
+      180,
+      1617.3,
+      212
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    total, left = sum(weights), 0",
+     "visible_text": "    total, left = sum(weights), 0",
+     "state": "full",
+     "bbox": [
+      1230.8,
+      222,
+      1718.3,
+      254
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    for i, w in enumerate(weights):",
+     "visible_text": "    for i, w in enumerate(weights):",
+     "state": "full",
+     "bbox": [
+      1230.8,
+      264,
+      1751.9,
+      296
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        if left == total - left - w:",
+     "visible_text": "        if left == total - left - w:",
+     "state": "full",
+     "bbox": [
+      1298,
+      306,
+      1768.7,
+      338
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "            return i",
+     "visible_text": "            return i",
+     "state": "full",
+     "bbox": [
+      1365.3,
+      348,
+      1499.7,
+      380
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        left += w",
+     "visible_text": "        left += w",
+     "state": "full",
+     "bbox": [
+      1298,
+      390,
+      1449.3,
+      422
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "    return -1",
+     "visible_text": "    return -1",
+     "state": "full",
+     "bbox": [
+      1230.8,
+      432,
+      1382.1,
+      464
+     ]
+    }
+   ],
+   "text": "def balance_point(weights):\n    total, left = sum(weights), 0\n    for i, w in enumerate(weights):\n        if left == total - left - w:\n            return i\n        left += w\n    return -1",
+   "strict_text": "def balance_point(weights):\n    total, left = sum(weights), 0\n    for i, w in enumerate(weights):\n        if left == total - left - w:\n            return i\n        left += w\n    return -1",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "989. Balance Point Index",
+  "difficulty": "Easy",
+  "statement": "Return the smallest index p such that the sum of elements strictly left of p equals the sum of elements strictly right of p. If no such index exists, return -1.",
+  "constraints": [
+   "1 <= weights.length <= 10^4",
+   "-1000 <= weights[i] <= 1000"
+  ],
+  "examples": [
+   {
+    "input": "weights = [1,7,3,6,5,6]",
+    "output": "3"
+   },
+   {
+    "input": "weights = [1,2,3]",
+    "output": "-1"
+   },
+   {
+    "input": "weights = [2,1,-1]",
+    "output": "0"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "weights = [1,7,3,6,5,6]",
+   "expected_output": "3",
+   "actual_output": null,
+   "status": "unknown",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4",
+   "Case 5",
+   "Case 6"
+  ],
+  "active_tabs": [
+   "Case 1"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "unknown",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 6 of the code exactly (without the line number).",
+   "answer": "left += w",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 3 of the code exactly (without the line number).",
+   "answer": "for i, w in enumerate(weights):",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "3",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "not run",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Python3",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "predict",
+   "type": "predict_output",
+   "question": "Using exactly the code shown (including any bugs), what does balance_point([2,1,-1]) return?",
+   "answer": "0",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

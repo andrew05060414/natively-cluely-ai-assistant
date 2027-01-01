@@ -1,0 +1,419 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_021",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_021",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_021.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "ec16eeb03b3b3fcae35dcaca86a56bd32b548789f9ee58580750a8ae653947a3",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": "dracula",
+  "mono_font": "ptmono",
+  "code_px": 15,
+  "ui_font": "system",
+  "skin": "stacked",
+  "application": "HackPrep",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    1920,
+    479
+   ],
+   "text": "2470. Pair Sum Under Limit\nMedium\nGiven an integer array nums and an integer limit, return the number of index pairs (i, j) with i < j such that nums[i] + nums[j] < limit.\nExample 1:\nInput: nums = [1,5,3,2], limit = 6\nOutput: 3\nExample 2:\nInput: nums = [-1,0,2,3], limit = 2\nOutput: 2\nExample 3:\nInput: nums = [4,4,4], limit = 8\nOutput: 0\nConstraints:\n2 <= nums.length <= 10^5\n-10^9 <= nums[i], limit <= 10^9",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    0,
+    517,
+    1920,
+    889
+   ],
+   "text": "def count_pairs(nums: list[int], limit: int) -> int:\n    a = sorted(nums)\n    i, j = 0, len(a) - 1\n    count = 0\n    while i < j:\n        if a[i] + a[j] < limit:\n            count += j - i\n            i += 1\n        else:\n            j -= 1\n    return count",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "python"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    0,
+    889,
+    1920,
+    1080
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\nCase 5\nnums =\n[4,4,4]\nlimit =\n8\nExpected Output\n0\nWrong Answer\nOutput\n-1",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "HackPrep",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "Python3",
+  "Auto",
+  "2470. Pair Sum Under Limit",
+  "Medium",
+  "Given an integer array nums and an integer limit, return the number of index pairs (i, j) with i < j such that nums[i] + nums[j] < limit.",
+  "Example 1:",
+  "Input: nums = [1,5,3,2], limit = 6",
+  "Output: 3",
+  "Example 2:",
+  "Input: nums = [-1,0,2,3], limit = 2",
+  "Output: 2",
+  "Example 3:",
+  "Input: nums = [4,4,4], limit = 8",
+  "Output: 0",
+  "Constraints:",
+  "2 <= nums.length <= 10^5",
+  "-10^9 <= nums[i], limit <= 10^9",
+  "def count_pairs(nums: list[int], limit: int) -> int:",
+  "    a = sorted(nums)",
+  "    i, j = 0, len(a) - 1",
+  "    count = 0",
+  "    while i < j:",
+  "        if a[i] + a[j] < limit:",
+  "            count += j - i",
+  "            i += 1",
+  "        else:",
+  "            j -= 1",
+  "    return count",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "Case 5",
+  "nums =",
+  "[4,4,4]",
+  "limit =",
+  "8",
+  "Expected Output",
+  "0",
+  "Wrong Answer",
+  "Output",
+  "-1"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "python",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "def count_pairs(nums: list[int], limit: int) -> int:",
+     "visible_text": "def count_pairs(nums: list[int], limit: int) -> int:",
+     "state": "full",
+     "bbox": [
+      48,
+      525,
+      516,
+      542
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    a = sorted(nums)",
+     "visible_text": "    a = sorted(nums)",
+     "state": "full",
+     "bbox": [
+      84,
+      547.5,
+      228,
+      564.5
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    i, j = 0, len(a) - 1",
+     "visible_text": "    i, j = 0, len(a) - 1",
+     "state": "full",
+     "bbox": [
+      84,
+      570,
+      264,
+      587
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    count = 0",
+     "visible_text": "    count = 0",
+     "state": "full",
+     "bbox": [
+      84,
+      592.5,
+      165,
+      609.5
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    while i < j:",
+     "visible_text": "    while i < j:",
+     "state": "full",
+     "bbox": [
+      84,
+      615,
+      192,
+      632
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        if a[i] + a[j] < limit:",
+     "visible_text": "        if a[i] + a[j] < limit:",
+     "state": "full",
+     "bbox": [
+      120,
+      637.5,
+      327,
+      654.5
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "            count += j - i",
+     "visible_text": "            count += j - i",
+     "state": "full",
+     "bbox": [
+      156,
+      660,
+      282,
+      677
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "            i += 1",
+     "visible_text": "            i += 1",
+     "state": "full",
+     "bbox": [
+      156,
+      682.5,
+      210,
+      699.5
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "        else:",
+     "visible_text": "        else:",
+     "state": "full",
+     "bbox": [
+      120,
+      705,
+      165,
+      722
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "            j -= 1",
+     "visible_text": "            j -= 1",
+     "state": "full",
+     "bbox": [
+      156,
+      727.5,
+      210,
+      744.5
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "    return count",
+     "visible_text": "    return count",
+     "state": "full",
+     "bbox": [
+      84,
+      750,
+      192,
+      767
+     ]
+    }
+   ],
+   "text": "def count_pairs(nums: list[int], limit: int) -> int:\n    a = sorted(nums)\n    i, j = 0, len(a) - 1\n    count = 0\n    while i < j:\n        if a[i] + a[j] < limit:\n            count += j - i\n            i += 1\n        else:\n            j -= 1\n    return count",
+   "strict_text": "def count_pairs(nums: list[int], limit: int) -> int:\n    a = sorted(nums)\n    i, j = 0, len(a) - 1\n    count = 0\n    while i < j:\n        if a[i] + a[j] < limit:\n            count += j - i\n            i += 1\n        else:\n            j -= 1\n    return count",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "2470. Pair Sum Under Limit",
+  "difficulty": "Medium",
+  "statement": "Given an integer array nums and an integer limit, return the number of index pairs (i, j) with i < j such that nums[i] + nums[j] < limit.",
+  "constraints": [
+   "2 <= nums.length <= 10^5",
+   "-10^9 <= nums[i], limit <= 10^9"
+  ],
+  "examples": [
+   {
+    "input": "nums = [1,5,3,2], limit = 6",
+    "output": "3"
+   },
+   {
+    "input": "nums = [-1,0,2,3], limit = 2",
+    "output": "2"
+   },
+   {
+    "input": "nums = [4,4,4], limit = 8",
+    "output": "0"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "nums = [4,4,4], limit = 8",
+   "expected_output": "0",
+   "actual_output": "-1",
+   "status": "wrong_answer",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4",
+   "Case 5"
+  ],
+  "active_tabs": [
+   "Case 3"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "wrong_answer",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 1 of the code exactly (without the line number).",
+   "answer": "def count_pairs(nums: list[int], limit: int) -> int:",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 5 of the code exactly (without the line number).",
+   "answer": "while i < j:",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "0",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Wrong Answer",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "actual",
+   "type": "expected_vs_actual",
+   "question": "What actual output did the code produce for the selected case?",
+   "answer": "-1",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Python3",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "predict",
+   "type": "predict_output",
+   "question": "Using exactly the code shown (including any bugs), what does count_pairs([4,4,4], 8) return?",
+   "answer": "0",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

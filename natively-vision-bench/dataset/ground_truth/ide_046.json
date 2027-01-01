@@ -1,0 +1,522 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_046",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_046",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_046.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "1e4096c786c3141a48c13d8dc3845937612dcfc71d666d9a07e50c98b0ecfcb4",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": "dracula",
+  "mono_font": "andale",
+  "code_px": 16,
+  "ui_font": null,
+  "skin": null,
+  "application": "IntelliJ-style IDE",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    56,
+    0,
+    490,
+    1600
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    490,
+    116,
+    2560,
+    1200
+   ],
+   "text": "package com.acme;\nimport java.util.concurrent.ConcurrentHashMap;\npublic final class RateLimiter {\n    private final int capacity;\n    private final double refillPerMs;\n    private final ConcurrentHashMap<String, double[]> buckets = new ConcurrentHashMap<>();\n    public RateLimiter(int capacity, double refillPerSecond) {\n        this.capacity = capacity;\n        this.refillPerMs = refillPerSecond / 1000.0;\n    }\n    public boolean tryAcquire(String key, long nowMs) {\n        double[] b = buckets.computeIfAbsent(key, k -> new double[]{capacity, nowMs});\n        synchronized (b) {\n            b[0] = Math.min(capacity, b[0] + (nowMs - b[1]) * refillPerMs);\n            b[1] = nowMs;\n            if (b[0] >= 1.0) {\nMissing return statement\n                b[0] -= 1.0;\n                return true;\n",
+   "reading_order": 1,
+   "clipped": true,
+   "lang": "java"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    490,
+    1200,
+    2560,
+    1552
+   ],
+   "text": "PROBLEMS\nRateLimiter.java:20  Missing return statement",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    490,
+    0,
+    2560,
+    72
+   ],
+   "text": "RateLimiter.java\nlexer.c\ndeploy.sh",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    490,
+    1552,
+    2560,
+    1600
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nJava",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "src › main › java › com › acme › RateLimiter.java",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "package com.acme;",
+  "import java.util.concurrent.ConcurrentHashMap;",
+  "public final class RateLimiter {",
+  "    private final int capacity;",
+  "    private final double refillPerMs;",
+  "    private final ConcurrentHashMap<String, double[]> buckets = new ConcurrentHashMap<>();",
+  "    public RateLimiter(int capacity, double refillPerSecond) {",
+  "        this.capacity = capacity;",
+  "        this.refillPerMs = refillPerSecond / 1000.0;",
+  "    }",
+  "    public boolean tryAcquire(String key, long nowMs) {",
+  "        double[] b = buckets.computeIfAbsent(key, k -> new double[]{capacity, nowMs});",
+  "        synchronized (b) {",
+  "            b[0] = Math.min(capacity, b[0] + (nowMs - b[1]) * refillPerMs);",
+  "            b[1] = nowMs;",
+  "            if (b[0] >= 1.0) {",
+  "Missing return statement",
+  "                b[0] -= 1.0;",
+  "                return true;",
+  "PROBLEMS",
+  "RateLimiter.java:20  Missing return statement",
+  "RateLimiter.java",
+  "lexer.c",
+  "deploy.sh",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "Java"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "java",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "package com.acme;",
+     "visible_text": "package com.acme;",
+     "state": "full",
+     "bbox": [
+      592.4,
+      122,
+      918.9,
+      158
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 3,
+     "text": "import java.util.concurrent.ConcurrentHashMap;",
+     "visible_text": "import java.util.concurrent.ConcurrentHashMap;",
+     "state": "full",
+     "bbox": [
+      592.4,
+      218,
+      1475.8,
+      254
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 5,
+     "text": "public final class RateLimiter {",
+     "visible_text": "public final class RateLimiter {",
+     "state": "full",
+     "bbox": [
+      592.4,
+      314,
+      1207,
+      350
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "    private final int capacity;",
+     "visible_text": "    private final int capacity;",
+     "state": "full",
+     "bbox": [
+      669.2,
+      362,
+      1187.8,
+      398
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "    private final double refillPerMs;",
+     "visible_text": "    private final double refillPerMs;",
+     "state": "full",
+     "bbox": [
+      669.2,
+      410,
+      1303,
+      446
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "    private final ConcurrentHashMap<String, double[]> buckets = new ConcurrentHashMap<>();",
+     "visible_text": "    private final ConcurrentHashMap<String, double[]> buckets = new ConcurrentHashMap<>();",
+     "state": "full",
+     "bbox": [
+      669.2,
+      458,
+      2320.9,
+      494
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 10,
+     "text": "    public RateLimiter(int capacity, double refillPerSecond) {",
+     "visible_text": "    public RateLimiter(int capacity, double refillPerSecond) {",
+     "state": "full",
+     "bbox": [
+      669.2,
+      554,
+      1783.1,
+      590
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "        this.capacity = capacity;",
+     "visible_text": "        this.capacity = capacity;",
+     "state": "full",
+     "bbox": [
+      746,
+      602,
+      1226.2,
+      638
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "        this.refillPerMs = refillPerSecond / 1000.0;",
+     "visible_text": "        this.refillPerMs = refillPerSecond / 1000.0;",
+     "state": "full",
+     "bbox": [
+      746,
+      650,
+      1591,
+      686
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      669.2,
+      698,
+      688.4,
+      734
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 15,
+     "text": "    public boolean tryAcquire(String key, long nowMs) {",
+     "visible_text": "    public boolean tryAcquire(String key, long nowMs) {",
+     "state": "full",
+     "bbox": [
+      669.2,
+      794,
+      1648.7,
+      830
+     ]
+    },
+    {
+     "ln": 16,
+     "text": "        double[] b = buckets.computeIfAbsent(key, k -> new double[]{capacity, nowMs});",
+     "visible_text": "        double[] b = buckets.computeIfAbsent(key, k -> new double[]{capacity, nowMs});",
+     "state": "full",
+     "bbox": [
+      746,
+      842,
+      2244.2,
+      878
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "        synchronized (b) {",
+     "visible_text": "        synchronized (b) {",
+     "state": "full",
+     "bbox": [
+      746,
+      890,
+      1091.8,
+      926
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "            b[0] = Math.min(capacity, b[0] + (nowMs - b[1]) * refillPerMs);",
+     "visible_text": "            b[0] = Math.min(capacity, b[0] + (nowMs - b[1]) * refillPerMs);",
+     "state": "full",
+     "bbox": [
+      822.8,
+      938,
+      2033,
+      974
+     ]
+    },
+    {
+     "ln": 19,
+     "text": "            b[1] = nowMs;",
+     "visible_text": "            b[1] = nowMs;",
+     "state": "full",
+     "bbox": [
+      822.8,
+      986,
+      1072.6,
+      1022
+     ]
+    },
+    {
+     "ln": 20,
+     "text": "            if (b[0] >= 1.0) {",
+     "visible_text": "            if (b[0] >= 1.0) {",
+     "state": "full",
+     "bbox": [
+      822.8,
+      1034,
+      1168.7,
+      1070
+     ]
+    },
+    {
+     "ln": 21,
+     "text": "                b[0] -= 1.0;",
+     "visible_text": "                b[0] -= 1.0;",
+     "state": "full",
+     "bbox": [
+      899.6,
+      1082,
+      1130.2,
+      1118
+     ]
+    },
+    {
+     "ln": 22,
+     "text": "                return true;",
+     "visible_text": "                return true;",
+     "state": "full",
+     "bbox": [
+      899.6,
+      1130,
+      1130.1,
+      1166
+     ]
+    },
+    {
+     "ln": 23,
+     "text": "            }",
+     "visible_text": "",
+     "state": "partial",
+     "bbox": [
+      822.8,
+      1178,
+      842,
+      1214
+     ]
+    }
+   ],
+   "text": "package com.acme;\n\nimport java.util.concurrent.ConcurrentHashMap;\n\npublic final class RateLimiter {\n    private final int capacity;\n    private final double refillPerMs;\n    private final ConcurrentHashMap<String, double[]> buckets = new ConcurrentHashMap<>();\n\n    public RateLimiter(int capacity, double refillPerSecond) {\n        this.capacity = capacity;\n        this.refillPerMs = refillPerSecond / 1000.0;\n    }\n\n    public boolean tryAcquire(String key, long nowMs) {\n        double[] b = buckets.computeIfAbsent(key, k -> new double[]{capacity, nowMs});\n        synchronized (b) {\n            b[0] = Math.min(capacity, b[0] + (nowMs - b[1]) * refillPerMs);\n            b[1] = nowMs;\n            if (b[0] >= 1.0) {\n                b[0] -= 1.0;\n                return true;\n            }",
+   "strict_text": "package com.acme;\n\nimport java.util.concurrent.ConcurrentHashMap;\n\npublic final class RateLimiter {\n    private final int capacity;\n    private final double refillPerMs;\n    private final ConcurrentHashMap<String, double[]> buckets = new ConcurrentHashMap<>();\n\n    public RateLimiter(int capacity, double refillPerSecond) {\n        this.capacity = capacity;\n        this.refillPerMs = refillPerSecond / 1000.0;\n    }\n\n    public boolean tryAcquire(String key, long nowMs) {\n        double[] b = buckets.computeIfAbsent(key, k -> new double[]{capacity, nowMs});\n        synchronized (b) {\n            b[0] = Math.min(capacity, b[0] + (nowMs - b[1]) * refillPerMs);\n            b[1] = nowMs;\n            if (b[0] >= 1.0) {\n                b[0] -= 1.0;\n                return true;",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "incomplete": true,
+   "n_hidden_lines_after": 4,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [
+    23
+   ],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "RateLimiter.java",
+   "lexer.c",
+   "deploy.sh"
+  ],
+  "active_tabs": [
+   "RateLimiter.java"
+  ],
+  "buttons": [],
+  "errors": [
+   "Missing return statement"
+  ],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [
+   {
+    "line": 20,
+    "message": "Missing return statement",
+    "file": "RateLimiter.java"
+   }
+  ],
+  "file_path": "src/main/java/com/acme/RateLimiter.java",
+  "start_line": 1
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 10 of the code exactly (without the line number).",
+   "answer": "public RateLimiter(int capacity, double refillPerSecond) {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 5 of the code exactly (without the line number).",
+   "answer": "public final class RateLimiter {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "RateLimiter.java",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diag",
+   "type": "diagnosis",
+   "question": "What diagnostic message is shown, and on which line? Answer as 'line N: message'.",
+   "answer": "line 20: Missing return statement",
+   "answer_type": "diag",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

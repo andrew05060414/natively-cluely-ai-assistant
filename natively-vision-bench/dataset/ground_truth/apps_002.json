@@ -1,0 +1,122 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "apps_002",
+ "scenario": "apps",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_apps_002",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "apps_002.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "d31b5e898906837d85f03cfc861b57401716e80804af850c3916ea2c663b4728",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "meeting",
+ "screen_subtypes": [
+  "meeting",
+  "captions"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Video meeting",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "video_grid",
+   "bbox": [
+    20,
+    20,
+    1260,
+    630
+   ],
+   "text": "Marco D.\nAna K.\nInterviewer\n",
+   "reading_order": 0,
+   "clipped": true,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "captions",
+   "bbox": null,
+   "text": "Interviewer: What happens when one conversation gets very hot?",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r3",
+   "type": "controls",
+   "bbox": [
+    0,
+    686,
+    1280,
+    704
+   ],
+   "text": "Mute\nStop video\nShare\nLeave",
+   "reading_order": 2,
+   "clipped": true,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Marco D.",
+  "Ana K.",
+  "Interviewer",
+  "Interviewer: What happens when one conversation gets very hot?",
+  "Mute",
+  "Stop video",
+  "Share",
+  "Leave"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [
+   "Mute",
+   "Stop video",
+   "Share",
+   "Leave"
+  ],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "app_extra": {}
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "caption",
+   "type": "exact_reading",
+   "question": "What does the live caption say? Quote it.",
+   "answer": "Interviewer: What happens when one conversation gets very hot?",
+   "answer_type": "prose",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

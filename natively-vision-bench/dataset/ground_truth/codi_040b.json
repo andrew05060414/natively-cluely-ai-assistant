@@ -1,0 +1,326 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_040b",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_040",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_040b.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "fd72b25f436fcf9a23777266dc38b07bf286b4a95ceb0dcdcd44ec14757a9205",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "xcode",
+  "mono_font": "courier",
+  "code_px": 14,
+  "ui_font": "avenir",
+  "skin": "splitpane",
+  "application": "CodeTrail",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    806,
+    1080
+   ],
+   "text": "1054. Bitmask Toggles\nMedium\nStart with mask = 0. For each operation x in ops, toggle bit x of mask (0-indexed). After all operations, return the number of set bits in mask XOR seed.\nExample 1:\nInput: ops = [0,1,1,3], seed = 5\nOutput: 2\nExample 2:\nInput: ops = [2,2], seed = 0\nOutput: 0\nConstraints:\n1 <= ops.length <= 10^5\n0 <= ops[i] < 31\n0 <= seed < 2^31",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    806,
+    82,
+    1920,
+    687
+   ],
+   "text": "def toggles(ops, seed):\n    mask = 1\n    for x in ops:\n        mask ^= 1 << x\n    return bin(mask ^ seed).count(\"1\")",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "python"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    806,
+    687,
+    1920,
+    1080
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\nCase 5\nCase 6\nops =\n[0,1,1,3]\nseed =\n5\nExpected Output\n2",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "CodeTrail",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Python3",
+  "Auto",
+  "Run",
+  "Submit",
+  "1054. Bitmask Toggles",
+  "Medium",
+  "Start with mask = 0. For each operation x in ops, toggle bit x of mask (0-indexed). After all operations, return the number of set bits in mask XOR seed.",
+  "Example 1:",
+  "Input: ops = [0,1,1,3], seed = 5",
+  "Output: 2",
+  "Example 2:",
+  "Input: ops = [2,2], seed = 0",
+  "Output: 0",
+  "Constraints:",
+  "1 <= ops.length <= 10^5",
+  "0 <= ops[i] < 31",
+  "0 <= seed < 2^31",
+  "def toggles(ops, seed):",
+  "    mask = 1",
+  "    for x in ops:",
+  "        mask ^= 1 << x",
+  "    return bin(mask ^ seed).count(\"1\")",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "Case 5",
+  "Case 6",
+  "ops =",
+  "[0,1,1,3]",
+  "seed =",
+  "5",
+  "Expected Output",
+  "2"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "python",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "def toggles(ops, seed):",
+     "visible_text": "def toggles(ops, seed):",
+     "state": "full",
+     "bbox": [
+      850.8,
+      90,
+      1044.1,
+      106
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    mask = 1",
+     "visible_text": "    mask = 1",
+     "state": "full",
+     "bbox": [
+      884.4,
+      111,
+      951.6,
+      127
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    for x in ops:",
+     "visible_text": "    for x in ops:",
+     "state": "full",
+     "bbox": [
+      884.4,
+      132,
+      993.7,
+      148
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        mask ^= 1 << x",
+     "visible_text": "        mask ^= 1 << x",
+     "state": "full",
+     "bbox": [
+      918,
+      153,
+      1035.7,
+      169
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    return bin(mask ^ seed).count(\"1\")",
+     "visible_text": "    return bin(mask ^ seed).count(\"1\")",
+     "state": "full",
+     "bbox": [
+      884.4,
+      174,
+      1170.2,
+      190
+     ]
+    }
+   ],
+   "text": "def toggles(ops, seed):\n    mask = 1\n    for x in ops:\n        mask ^= 1 << x\n    return bin(mask ^ seed).count(\"1\")",
+   "strict_text": "def toggles(ops, seed):\n    mask = 1\n    for x in ops:\n        mask ^= 1 << x\n    return bin(mask ^ seed).count(\"1\")",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "1054. Bitmask Toggles",
+  "difficulty": "Medium",
+  "statement": "Start with mask = 0. For each operation x in ops, toggle bit x of mask (0-indexed). After all operations, return the number of set bits in mask XOR seed.",
+  "constraints": [
+   "1 <= ops.length <= 10^5",
+   "0 <= ops[i] < 31",
+   "0 <= seed < 2^31"
+  ],
+  "examples": [
+   {
+    "input": "ops = [0,1,1,3], seed = 5",
+    "output": "2"
+   },
+   {
+    "input": "ops = [2,2], seed = 0",
+    "output": "0"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "ops = [0,1,1,3], seed = 5",
+   "expected_output": "2",
+   "actual_output": null,
+   "status": "unknown",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4",
+   "Case 5",
+   "Case 6"
+  ],
+  "active_tabs": [
+   "Case 1"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "unknown",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": {
+  "kind": "digit",
+  "line": 2,
+  "from": "0",
+  "to": "1",
+  "offset": 35
+ },
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 5 of the code exactly (without the line number).",
+   "answer": "return bin(mask ^ seed).count(\"1\")",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 4 of the code exactly (without the line number).",
+   "answer": "mask ^= 1 << x",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "2",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "not run",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Python3",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "predict",
+   "type": "predict_output",
+   "question": "Using exactly the code shown (including any bugs), what does toggles([2,2], 0) return?",
+   "answer": "1",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

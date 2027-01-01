@@ -1,0 +1,212 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "tabl_026",
+ "scenario": "tables",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_tabl_026",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "tabl_026.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "d6ab91bb49c7a4f1bb28a0329ed7d8fe1dc037cdf31ecb43a6f4efff89ebd0ba",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "dashboard",
+ "screen_subtypes": [
+  "kpi_cards",
+  "bar_chart",
+  "table"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Analytics",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "kpi_cards",
+   "bbox": [
+    100,
+    166,
+    2460,
+    350
+   ],
+   "text": "Active users\n33,938\nError rate\n3.52%\np95 latency\n413 ms\nMRR\n$212.1k",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "chart",
+   "bbox": [
+    0,
+    390,
+    2560,
+    1078
+   ],
+   "text": "■ signups (thousands)\n12\nMon\n89\nTue\n20\nWed\n31\nThu\n12\nFri\n41\nSat\n79\nSun",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r3",
+   "type": "table",
+   "bbox": [
+    0,
+    1110,
+    2560,
+    1378
+   ],
+   "text": "Day\nPlanned\nRemaining\nAdded\nDone\nNote\nDay 1\n80\n77\n0\n9\nDay 2\n72\n77\n1\n4\nDay 3\n64\n62\n5\n6",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Growth dashboard · last 7 days",
+  "Active users",
+  "33,938",
+  "Error rate",
+  "3.52%",
+  "p95 latency",
+  "413 ms",
+  "MRR",
+  "$212.1k",
+  "■ signups (thousands)",
+  "12",
+  "Mon",
+  "89",
+  "Tue",
+  "20",
+  "Wed",
+  "31",
+  "Thu",
+  "12",
+  "Fri",
+  "41",
+  "Sat",
+  "79",
+  "Sun",
+  "Day",
+  "Planned",
+  "Remaining",
+  "Added",
+  "Done",
+  "Note",
+  "Day 1",
+  "80",
+  "77",
+  "0",
+  "9",
+  "Day 2",
+  "72",
+  "77",
+  "1",
+  "4",
+  "Day 3",
+  "64",
+  "62",
+  "5",
+  "6"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "title": "Sprint burndown",
+   "cells": [
+    [
+     "Day",
+     "Planned",
+     "Remaining",
+     "Added",
+     "Done",
+     "Note"
+    ],
+    [
+     "Day 1",
+     "80",
+     "77",
+     "0",
+     "9",
+     ""
+    ],
+    [
+     "Day 2",
+     "72",
+     "77",
+     "1",
+     "4",
+     ""
+    ],
+    [
+     "Day 3",
+     "64",
+     "62",
+     "5",
+     "6",
+     ""
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "bar",
+   "type": "chart",
+   "question": "What value is labelled on the Thu bar?",
+   "answer": "31",
+   "answer_type": "number",
+   "dropped_reason": null
+  },
+  {
+   "qid": "kpi",
+   "type": "field",
+   "question": "What is the Error rate KPI value?",
+   "answer": "3.52%",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "cell",
+   "type": "table",
+   "question": "In the table, what is the value in row 'Day 3' under column 'Done'? Answer 'blank' if the cell is empty.",
+   "answer": "6",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

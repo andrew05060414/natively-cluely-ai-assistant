@@ -1,0 +1,107 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_005",
+ "scenario": "math",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_math_005",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_005.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "833892732df6707734c4be04171dab5a4152b7c48305d0098807813ac21378d5",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "math",
+ "screen_subtypes": [
+  "equations"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "equations",
+   "bbox": [
+    0,
+    30,
+    1920,
+    269
+   ],
+   "text": "Lecture 7: analysis\n(1)  eiπ + 1 = 0\n(2)  ∑i=1n i = n(n+1)2\n(3)  O(n log n) < O(n2) < O(2n)\n(4)  P(A|B) = P(B|A) P(A)P(B)",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Lecture 7: analysis",
+  "(1)  eiπ + 1 = 0",
+  "(2)  ∑i=1n i = n(n+1)2",
+  "(3)  O(n log n) < O(n2) < O(2n)",
+  "(4)  P(A|B) = P(B|A) P(A)P(B)"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [
+  {
+   "index": 1,
+   "linear": "e^{iπ} + 1 = 0"
+  },
+  {
+   "index": 2,
+   "linear": "sum_{i=1}^{n} i = n(n+1)/2"
+  },
+  {
+   "index": 3,
+   "linear": "O(n log n) < O(n^2) < O(2^n)"
+  },
+  {
+   "index": 4,
+   "linear": "P(A|B) = P(B|A) P(A) / P(B)"
+  }
+ ],
+ "extra": {
+  "math_extra": {}
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "eq",
+   "type": "exact_reading",
+   "question": "Write equation (4) in plain text.",
+   "answer": "P(A|B) = P(B|A) P(A) / P(B)",
+   "answer_type": "math",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

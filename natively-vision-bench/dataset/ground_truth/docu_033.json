@@ -1,0 +1,109 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "docu_033",
+ "scenario": "documents",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_docu_033",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "docu_033.png",
+  "width": 2940,
+  "height": 1912,
+  "sha256": "0dae5d2997caa650446caa1f4a23f2eaf9c741b0d7aef2455be0b4a5a0b3e240",
+  "viewport": "air13-1470x956@2",
+  "dpr": 2
+ },
+ "screen_type": "slide",
+ "screen_subtypes": [
+  "slide"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Slides",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "slide",
+   "bbox": [
+    0,
+    0,
+    2940,
+    1912
+   ],
+   "text": "Interview prep: graphs\n• Two-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes.\n• Write-ahead logging records every change before it is applied to the data files.\n• Consistent hashing assigns each key to the first node clockwise on a ring of hash values.\n• A token bucket refills at a fixed rate up to a maximum capacity.\n• Backpressure lets a slow consumer signal an upstream producer to reduce its rate.\nPlatform Eng · 28/5",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Interview prep: graphs",
+  "• Two-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes.",
+  "• Write-ahead logging records every change before it is applied to the data files.",
+  "• Consistent hashing assigns each key to the first node clockwise on a ring of hash values.",
+  "• A token bucket refills at a fixed rate up to a maximum capacity.",
+  "• Backpressure lets a slow consumer signal an upstream producer to reduce its rate.",
+  "Platform Eng · 28/5"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "document": {
+   "title": "Interview prep: graphs",
+   "bullets": [
+    "Two-phase commit has a coordinator ask every participant to prepare, then commit only if all vote yes.",
+    "Write-ahead logging records every change before it is applied to the data files.",
+    "Consistent hashing assigns each key to the first node clockwise on a ring of hash values.",
+    "A token bucket refills at a fixed rate up to a maximum capacity.",
+    "Backpressure lets a slow consumer signal an upstream producer to reduce its rate."
+   ]
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "slide_title",
+   "type": "field",
+   "question": "What is the slide title?",
+   "answer": "Interview prep: graphs",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "bullets",
+   "type": "count",
+   "question": "How many bullet points are on the slide?",
+   "answer": "5",
+   "answer_type": "number",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

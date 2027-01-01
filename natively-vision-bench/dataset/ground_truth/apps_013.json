@@ -1,0 +1,326 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "apps_013",
+ "scenario": "apps",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_apps_013",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "apps_013.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "de74933f53f47c9251630688edb1db790c987952c99beccc9ff1fe30700a0676",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "multi_window",
+ "screen_subtypes": [
+  "code_editor",
+  "chat",
+  "occlusion"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Desktop",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "code_editor",
+   "bbox": [
+    41,
+    79,
+    1152,
+    748
+   ],
+   "text": "-- weekly active accounts by plan\nSELECT\n    a.plan,\n    COUNT(DISTINCT e.account_id) AS active_accounts,\n    ROUND(AVG(e.duration_ms) / 1000.0, 2) AS avg_seconds\nFROM events e\nJOIN accounts a ON a.id = e.account_id\nWHERE e.created_at >= NOW() - INTERVAL '7 days'\n  AND e.kind <> 'heartbeat'\n  AND a.status IN ('active', 'trialing')\nGROUP BY a.plan\nHAVING COUNT(*) > 10\nORDER BY active_accounts DESC\nLIMIT 20;",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": "sql"
+  },
+  {
+   "id": "r2",
+   "type": "chat",
+   "bbox": [
+    865,
+    303,
+    1727,
+    610
+   ],
+   "text": "Team chat\nPriya\ndid the deploy to staging finish?\nMarco\nyes, 14:02 — tag 9c1e7a2\nPriya\nseeing 401s on /session after 15 min idle, expected?\nMarco\nthat's MAX_IDLE_MS = 15 * 60 * 1000, so yes",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "db/queries/report.sql",
+  "-- weekly active accounts by plan",
+  "SELECT",
+  "    a.plan,",
+  "    COUNT(DISTINCT e.account_id) AS active_accounts,",
+  "    ROUND(AVG(e.duration_ms) / 1000.0, 2) AS avg_seconds",
+  "FROM events e",
+  "JOIN accounts a ON a.id = e.account_id",
+  "WHERE e.created_at >= NOW() - INTERVAL '7 days'",
+  "  AND e.kind <> 'heartbeat'",
+  "  AND a.status IN ('active', 'trialing')",
+  "GROUP BY a.plan",
+  "HAVING COUNT(*) > 10",
+  "ORDER BY active_accounts DESC",
+  "LIMIT 20;",
+  "Team chat",
+  "Priya",
+  "did the deploy to staging finish?",
+  "Marco",
+  "yes, 14:02 — tag 9c1e7a2",
+  "Priya",
+  "seeing 401s on /session after 15 min idle, expected?",
+  "Marco",
+  "that's MAX_IDLE_MS = 15 * 60 * 1000, so yes"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r1",
+   "language": "sql",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "-- weekly active accounts by plan",
+     "visible_text": "-- weekly active accounts by plan",
+     "state": "full",
+     "bbox": [
+      82.6,
+      81,
+      340.9,
+      96
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "SELECT",
+     "visible_text": "SELECT",
+     "state": "full",
+     "bbox": [
+      82.6,
+      100.5,
+      129.6,
+      115.5
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    a.plan,",
+     "visible_text": "    a.plan,",
+     "state": "full",
+     "bbox": [
+      113.9,
+      120,
+      168.7,
+      135
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    COUNT(DISTINCT e.account_id) AS active_accounts,",
+     "visible_text": "    COUNT(DISTINCT e.account_id) AS active_accounts,",
+     "state": "full",
+     "bbox": [
+      113.9,
+      139.5,
+      489.6,
+      154.5
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    ROUND(AVG(e.duration_ms) / 1000.0, 2) AS avg_seconds",
+     "visible_text": "    ROUND(AVG(e.duration_ms) / 1000.0, 2) AS avg_seconds",
+     "state": "full",
+     "bbox": [
+      113.9,
+      159,
+      520.9,
+      174
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "FROM events e",
+     "visible_text": "FROM events e",
+     "state": "full",
+     "bbox": [
+      82.6,
+      178.5,
+      184.4,
+      193.5
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "JOIN accounts a ON a.id = e.account_id",
+     "visible_text": "JOIN accounts a ON a.id = e.account_id",
+     "state": "full",
+     "bbox": [
+      82.6,
+      198,
+      380,
+      213
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "WHERE e.created_at >= NOW() - INTERVAL '7 days'",
+     "visible_text": "WHERE e.created_at >= NOW() - INTERVAL '7 days'",
+     "state": "full",
+     "bbox": [
+      82.6,
+      217.5,
+      450.5,
+      232.5
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "  AND e.kind <> 'heartbeat'",
+     "visible_text": "  AND e.kind <> 'heartbeat'",
+     "state": "full",
+     "bbox": [
+      98.3,
+      237,
+      293.9,
+      252
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "  AND a.status IN ('active', 'trialing')",
+     "visible_text": "  AND a.status IN ('active', 'trialing')",
+     "state": "full",
+     "bbox": [
+      98.3,
+      256.5,
+      395.7,
+      271.5
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "GROUP BY a.plan",
+     "visible_text": "GROUP BY a.plan",
+     "state": "full",
+     "bbox": [
+      82.6,
+      276,
+      200,
+      291
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "HAVING COUNT(*) > 10",
+     "visible_text": "HAVING COUNT(*) > 10",
+     "state": "full",
+     "bbox": [
+      82.6,
+      295.5,
+      239.2,
+      310.5
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "ORDER BY active_accounts DESC",
+     "visible_text": "ORDER BY active_accounts DESC",
+     "state": "full",
+     "bbox": [
+      82.6,
+      315,
+      309.6,
+      330
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "LIMIT 20;",
+     "visible_text": "LIMIT 20;",
+     "state": "full",
+     "bbox": [
+      82.6,
+      334.5,
+      153,
+      349.5
+     ]
+    }
+   ],
+   "text": "-- weekly active accounts by plan\nSELECT\n    a.plan,\n    COUNT(DISTINCT e.account_id) AS active_accounts,\n    ROUND(AVG(e.duration_ms) / 1000.0, 2) AS avg_seconds\nFROM events e\nJOIN accounts a ON a.id = e.account_id\nWHERE e.created_at >= NOW() - INTERVAL '7 days'\n  AND e.kind <> 'heartbeat'\n  AND a.status IN ('active', 'trialing')\nGROUP BY a.plan\nHAVING COUNT(*) > 10\nORDER BY active_accounts DESC\nLIMIT 20;",
+   "strict_text": "-- weekly active accounts by plan\nSELECT\n    a.plan,\n    COUNT(DISTINCT e.account_id) AS active_accounts,\n    ROUND(AVG(e.duration_ms) / 1000.0, 2) AS avg_seconds\nFROM events e\nJOIN accounts a ON a.id = e.account_id\nWHERE e.created_at >= NOW() - INTERVAL '7 days'\n  AND e.kind <> 'heartbeat'\n  AND a.status IN ('active', 'trialing')\nGROUP BY a.plan\nHAVING COUNT(*) > 10\nORDER BY active_accounts DESC\nLIMIT 20;",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "app_extra": {
+   "code_source": "-- weekly active accounts by plan\nSELECT\n    a.plan,\n    COUNT(DISTINCT e.account_id) AS active_accounts,\n    ROUND(AVG(e.duration_ms) / 1000.0, 2) AS avg_seconds\nFROM events e\nJOIN accounts a ON a.id = e.account_id\nWHERE e.created_at >= NOW() - INTERVAL '7 days'\n  AND e.kind <> 'heartbeat'\n  AND a.status IN ('active', 'trialing')\nGROUP BY a.plan\nHAVING COUNT(*) > 10\nORDER BY active_accounts DESC\nLIMIT 20;",
+   "language": "sql"
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "occluded",
+   "type": "field",
+   "question": "Which window is in front: the code editor or the team chat?",
+   "answer": "team chat",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

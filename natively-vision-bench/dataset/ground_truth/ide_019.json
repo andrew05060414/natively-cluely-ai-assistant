@@ -1,0 +1,420 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_019",
+ "scenario": "ide",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_ide_019",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_019.png",
+  "width": 2560,
+  "height": 1080,
+  "sha256": "a7851abbd2982aaf6c19138ff029694f8182cac3acdc791ff920f544b959440e",
+  "viewport": "ultrawide",
+  "dpr": 1
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "darkplus",
+  "mono_font": "sfmono",
+  "code_px": 13,
+  "ui_font": null,
+  "skin": null,
+  "application": "Visual Studio Code",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    48,
+    0,
+    483,
+    1080
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    483,
+    58,
+    2560,
+    819
+   ],
+   "text": "PROCEDURE SchedulePrinter(jobs, slots)\nType 'string | undefined' is not assignable to type 'string'.\n    SORT jobs BY deadline ASCENDING\n    taken <- EMPTY SET\n    FOR EACH job IN jobs DO\n        t <- MIN(job.deadline, slots)\n        WHILE t >= 1 AND t IN taken DO\n            t <- t - 1\n        END WHILE\n        IF t >= 1 THEN\n            ADD t TO taken\n            OUTPUT job.id, t\n        END IF\n    END FOR\nEND PROCEDURE",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "pseudocode"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    483,
+    819,
+    2560,
+    1056
+   ],
+   "text": "PROBLEMS\npseudocode.txt:1  Type 'string | undefined' is not assignable to type 'string'.",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    483,
+    0,
+    2560,
+    36
+   ],
+   "text": "billing.py\nreport.sql\npseudocode.txt",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    483,
+    1056,
+    2560,
+    1080
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nPlain Text",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "docs › pseudocode.txt",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "PROCEDURE SchedulePrinter(jobs, slots)",
+  "Type 'string | undefined' is not assignable to type 'string'.",
+  "    SORT jobs BY deadline ASCENDING",
+  "    taken <- EMPTY SET",
+  "    FOR EACH job IN jobs DO",
+  "        t <- MIN(job.deadline, slots)",
+  "        WHILE t >= 1 AND t IN taken DO",
+  "            t <- t - 1",
+  "        END WHILE",
+  "        IF t >= 1 THEN",
+  "            ADD t TO taken",
+  "            OUTPUT job.id, t",
+  "        END IF",
+  "    END FOR",
+  "END PROCEDURE",
+  "PROBLEMS",
+  "pseudocode.txt:1  Type 'string | undefined' is not assignable to type 'string'.",
+  "billing.py",
+  "report.sql",
+  "pseudocode.txt",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "Plain Text"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "pseudocode",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "PROCEDURE SchedulePrinter(jobs, slots)",
+     "visible_text": "PROCEDURE SchedulePrinter(jobs, slots)",
+     "state": "full",
+     "bbox": [
+      524.6,
+      60,
+      822,
+      75
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    SORT jobs BY deadline ASCENDING",
+     "visible_text": "    SORT jobs BY deadline ASCENDING",
+     "state": "full",
+     "bbox": [
+      555.9,
+      79.5,
+      798.5,
+      94.5
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    taken <- EMPTY SET",
+     "visible_text": "    taken <- EMPTY SET",
+     "state": "full",
+     "bbox": [
+      555.9,
+      99,
+      696.8,
+      114
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    FOR EACH job IN jobs DO",
+     "visible_text": "    FOR EACH job IN jobs DO",
+     "state": "full",
+     "bbox": [
+      555.9,
+      118.5,
+      735.9,
+      133.5
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        t <- MIN(job.deadline, slots)",
+     "visible_text": "        t <- MIN(job.deadline, slots)",
+     "state": "full",
+     "bbox": [
+      587.2,
+      138,
+      814.2,
+      153
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "        WHILE t >= 1 AND t IN taken DO",
+     "visible_text": "        WHILE t >= 1 AND t IN taken DO",
+     "state": "full",
+     "bbox": [
+      587.2,
+      157.5,
+      822,
+      172.5
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "            t <- t - 1",
+     "visible_text": "            t <- t - 1",
+     "state": "full",
+     "bbox": [
+      618.5,
+      177,
+      696.8,
+      192
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "        END WHILE",
+     "visible_text": "        END WHILE",
+     "state": "full",
+     "bbox": [
+      587.2,
+      196.5,
+      657.7,
+      211.5
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "        IF t >= 1 THEN",
+     "visible_text": "        IF t >= 1 THEN",
+     "state": "full",
+     "bbox": [
+      587.2,
+      216,
+      696.8,
+      231
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "            ADD t TO taken",
+     "visible_text": "            ADD t TO taken",
+     "state": "full",
+     "bbox": [
+      618.5,
+      235.5,
+      728.1,
+      250.5
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "            OUTPUT job.id, t",
+     "visible_text": "            OUTPUT job.id, t",
+     "state": "full",
+     "bbox": [
+      618.5,
+      255,
+      743.8,
+      270
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "        END IF",
+     "visible_text": "        END IF",
+     "state": "full",
+     "bbox": [
+      587.2,
+      274.5,
+      634.2,
+      289.5
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "    END FOR",
+     "visible_text": "    END FOR",
+     "state": "full",
+     "bbox": [
+      555.9,
+      294,
+      610.7,
+      309
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "END PROCEDURE",
+     "visible_text": "END PROCEDURE",
+     "state": "full",
+     "bbox": [
+      524.6,
+      313.5,
+      626.3,
+      328.5
+     ]
+    }
+   ],
+   "text": "PROCEDURE SchedulePrinter(jobs, slots)\n    SORT jobs BY deadline ASCENDING\n    taken <- EMPTY SET\n    FOR EACH job IN jobs DO\n        t <- MIN(job.deadline, slots)\n        WHILE t >= 1 AND t IN taken DO\n            t <- t - 1\n        END WHILE\n        IF t >= 1 THEN\n            ADD t TO taken\n            OUTPUT job.id, t\n        END IF\n    END FOR\nEND PROCEDURE",
+   "strict_text": "PROCEDURE SchedulePrinter(jobs, slots)\n    SORT jobs BY deadline ASCENDING\n    taken <- EMPTY SET\n    FOR EACH job IN jobs DO\n        t <- MIN(job.deadline, slots)\n        WHILE t >= 1 AND t IN taken DO\n            t <- t - 1\n        END WHILE\n        IF t >= 1 THEN\n            ADD t TO taken\n            OUTPUT job.id, t\n        END IF\n    END FOR\nEND PROCEDURE",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "billing.py",
+   "report.sql",
+   "pseudocode.txt"
+  ],
+  "active_tabs": [
+   "pseudocode.txt"
+  ],
+  "buttons": [],
+  "errors": [
+   "Type 'string | undefined' is not assignable to type 'string'."
+  ],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [
+   {
+    "line": 1,
+    "message": "Type 'string | undefined' is not assignable to type 'string'.",
+    "file": "pseudocode.txt"
+   }
+  ],
+  "file_path": "docs/pseudocode.txt",
+  "start_line": 1
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 4 of the code exactly (without the line number).",
+   "answer": "FOR EACH job IN jobs DO",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 7 of the code exactly (without the line number).",
+   "answer": "t <- t - 1",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "pseudocode.txt",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "diag",
+   "type": "diagnosis",
+   "question": "What diagnostic message is shown, and on which line? Answer as 'line N: message'.",
+   "answer": "line 1: Type 'string | undefined' is not assignable to type 'string'.",
+   "answer_type": "diag",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

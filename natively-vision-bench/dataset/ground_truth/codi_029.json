@@ -1,0 +1,385 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_029",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_029",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_029.png",
+  "width": 2560,
+  "height": 1440,
+  "sha256": "bd606d3add16b1f0be499389b88e88b62278b7498ed42a86d7dff722b06fcc86",
+  "viewport": "1440p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "solarized",
+  "mono_font": "ptmono",
+  "code_px": 14,
+  "ui_font": "system",
+  "skin": "stacked",
+  "application": "HackPrep",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    2560,
+    630
+   ],
+   "text": "685. Lantern Steps\nMedium\nA path has n stones and lighting stone i costs cost[i]. From any lit stone you may jump 1 or 2 stones forward. You start before stone 0 and must step past the last stone. Return the minimum total lighting cost.\nExample 1:\nInput: cost = [10,15,20]\nOutput: 15\nExample 2:\nInput: cost = [1,100,1,1,1,100,1,1,100,1]\nOutput: 6\nConstraints:\n2 <= cost.length <= 1000\n0 <= cost[i] <= 999",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    0,
+    668,
+    2560,
+    1170
+   ],
+   "text": "export function lanternCost(cost: number[]): number {\n  let a = 0;\n  let b = 0;\n  for (let i = 2; i <= cost.length; i++) {\n    const next = Math.min(b + cost[i - 1], a + cost[i - 2]);\n    a = b;\n    b = next;\n  }\n  return b;\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "typescript"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    0,
+    1170,
+    2560,
+    1440
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\ncost =\n[10,15,20]\nExpected Output\n15\nWrong Answer\nOutput\n17",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "HackPrep",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "TypeScript",
+  "Auto",
+  "685. Lantern Steps",
+  "Medium",
+  "A path has n stones and lighting stone i costs cost[i]. From any lit stone you may jump 1 or 2 stones forward. You start before stone 0 and must step past the last stone. Return the minimum total lighting cost.",
+  "Example 1:",
+  "Input: cost = [10,15,20]",
+  "Output: 15",
+  "Example 2:",
+  "Input: cost = [1,100,1,1,1,100,1,1,100,1]",
+  "Output: 6",
+  "Constraints:",
+  "2 <= cost.length <= 1000",
+  "0 <= cost[i] <= 999",
+  "export function lanternCost(cost: number[]): number {",
+  "  let a = 0;",
+  "  let b = 0;",
+  "  for (let i = 2; i <= cost.length; i++) {",
+  "    const next = Math.min(b + cost[i - 1], a + cost[i - 2]);",
+  "    a = b;",
+  "    b = next;",
+  "  }",
+  "  return b;",
+  "}",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "cost =",
+  "[10,15,20]",
+  "Expected Output",
+  "15",
+  "Wrong Answer",
+  "Output",
+  "17"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "typescript",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "export function lanternCost(cost: number[]): number {",
+     "visible_text": "export function lanternCost(cost: number[]): number {",
+     "state": "full",
+     "bbox": [
+      44.8,
+      677,
+      490.1,
+      692
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "  let a = 0;",
+     "visible_text": "  let a = 0;",
+     "state": "full",
+     "bbox": [
+      61.6,
+      698,
+      145.6,
+      713
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "  let b = 0;",
+     "visible_text": "  let b = 0;",
+     "state": "full",
+     "bbox": [
+      61.6,
+      719,
+      145.6,
+      734
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "  for (let i = 2; i <= cost.length; i++) {",
+     "visible_text": "  for (let i = 2; i <= cost.length; i++) {",
+     "state": "full",
+     "bbox": [
+      61.6,
+      740,
+      397.7,
+      755
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    const next = Math.min(b + cost[i - 1], a + cost[i - 2]);",
+     "visible_text": "    const next = Math.min(b + cost[i - 1], a + cost[i - 2]);",
+     "state": "full",
+     "bbox": [
+      78.4,
+      761,
+      549,
+      776
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "    a = b;",
+     "visible_text": "    a = b;",
+     "state": "full",
+     "bbox": [
+      78.4,
+      782,
+      128.8,
+      797
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "    b = next;",
+     "visible_text": "    b = next;",
+     "state": "full",
+     "bbox": [
+      78.4,
+      803,
+      154,
+      818
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "  }",
+     "visible_text": "  }",
+     "state": "full",
+     "bbox": [
+      61.6,
+      824,
+      70,
+      839
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "  return b;",
+     "visible_text": "  return b;",
+     "state": "full",
+     "bbox": [
+      61.6,
+      845,
+      137.2,
+      860
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      44.8,
+      866,
+      53.2,
+      881
+     ]
+    }
+   ],
+   "text": "export function lanternCost(cost: number[]): number {\n  let a = 0;\n  let b = 0;\n  for (let i = 2; i <= cost.length; i++) {\n    const next = Math.min(b + cost[i - 1], a + cost[i - 2]);\n    a = b;\n    b = next;\n  }\n  return b;\n}",
+   "strict_text": "export function lanternCost(cost: number[]): number {\n  let a = 0;\n  let b = 0;\n  for (let i = 2; i <= cost.length; i++) {\n    const next = Math.min(b + cost[i - 1], a + cost[i - 2]);\n    a = b;\n    b = next;\n  }\n  return b;\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "685. Lantern Steps",
+  "difficulty": "Medium",
+  "statement": "A path has n stones and lighting stone i costs cost[i]. From any lit stone you may jump 1 or 2 stones forward. You start before stone 0 and must step past the last stone. Return the minimum total lighting cost.",
+  "constraints": [
+   "2 <= cost.length <= 1000",
+   "0 <= cost[i] <= 999"
+  ],
+  "examples": [
+   {
+    "input": "cost = [10,15,20]",
+    "output": "15"
+   },
+   {
+    "input": "cost = [1,100,1,1,1,100,1,1,100,1]",
+    "output": "6"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "cost = [10,15,20]",
+   "expected_output": "15",
+   "actual_output": "17",
+   "status": "wrong_answer",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4"
+  ],
+  "active_tabs": [
+   "Case 1"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "wrong_answer",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 2 of the code exactly (without the line number).",
+   "answer": "let a = 0;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 1 of the code exactly (without the line number).",
+   "answer": "export function lanternCost(cost: number[]): number {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "15",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Wrong Answer",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "actual",
+   "type": "expected_vs_actual",
+   "question": "What actual output did the code produce for the selected case?",
+   "answer": "17",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "TypeScript",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

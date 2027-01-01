@@ -1,0 +1,26 @@
+# Prices used by the cost model and the cloud budget guard. Sources checked 2026-11-22.
+# All economics in reports are ESTIMATES from these inputs, not measured bills.
+gemini38flash:
+  verified: true
+  checked: 2026-11-22
+  sources:
+    - https://ai.google.dev/gemini-api/docs/pricing
+    - https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/
+    - https://ai.google.dev/gemini-api/docs/generate-content/media-resolution
+  # introductory Developer-API rate until 2026-12-31 (standard rate from 2027-01-01 below)
+  input_per_mtok: 0.75
+  output_per_mtok: 3.75          # includes thinking tokens
+  standard_from_2027:
+    input_per_mtok: 1.50
+    output_per_mtok: 7.50
+  image_tokens_by_media_resolution: {low: 280, medium: 560, high: 1120, ultra_high: 2240}
+# text-only reasoner after local perception (placeholder default = same Flash model, text only)
+reasoner_text:
+  model: gemini-3.8-flash (text only)
+  input_per_mtok: 0.75
+  output_per_mtok: 3.75
+usage_assumptions:          # editable; reported as assumptions, never as measurements
+  screenshots_per_dau_per_day: 20
+  answer_output_tokens: 350
+  reasoner_prompt_overhead_tokens: 600
+  extraction_output_tokens_cloud: 1200   # measured mean replaces this once a cloud run exists

@@ -1,0 +1,130 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_032",
+ "scenario": "math",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_math_032",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_032.png",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "48616d0e5931c685a0ca501fa5ec804c7bb3c9f58078c62885b5e0432aa4db57",
+  "viewport": "1080p",
+  "dpr": 1
+ },
+ "screen_type": "math",
+ "screen_subtypes": [
+  "tree"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "tree_diagram",
+   "bbox": null,
+   "text": "57\n29\n94\n6\n30\n72\n96",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "57",
+  "29",
+  "94",
+  "6",
+  "30",
+  "72",
+  "96"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "math_extra": {
+   "tree": {
+    "preorder_bfs": [
+     57,
+     29,
+     94,
+     6,
+     30,
+     72,
+     96
+    ],
+    "edges": [
+     [
+      57,
+      29
+     ],
+     [
+      57,
+      94
+     ],
+     [
+      29,
+      6
+     ],
+     [
+      29,
+      30
+     ],
+     [
+      94,
+      72
+     ],
+     [
+      94,
+      96
+     ]
+    ]
+   }
+  }
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "root",
+   "type": "graph_relationship",
+   "question": "What value is at the root of the tree, and what are its two children (left, right)?",
+   "answer": "57; 29, 94",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "57",
+    "29",
+    "94"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

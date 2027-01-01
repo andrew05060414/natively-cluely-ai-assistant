@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; }
+.code .crow { display: flex; white-space: pre; align-items: baseline; min-height: 1.5em; }
+.code .gt-gutter { display: inline-block; min-width: 3.2em; padding-right: 1.2em; text-align: right; flex: none; user-select: none; }
+.code .gt-code { white-space: pre; flex: none; }
+.code .squiggle { text-decoration: underline wavy #f14c4c; text-decoration-skip-ink: none; text-underline-offset: 3px; }
+.code .diag-msg { margin-left: 2.5em; font-style: italic; opacity: .85; color: #f14c4c; white-space: pre; flex: none; }
+.cursor::after { content: ''; display: inline-block; width: 2px; height: 1.1em; background: currentColor; vertical-align: text-bottom; }
+
+body { background:#ffffff; color:#1f2328; font-family:'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.dt { font-size:32px; font-weight:750; margin:40px 70px 6px; } .by { margin:0 70px 22px; color:#59636e; font-size:14px; } .body { columns:2; column-gap:44px; margin:0 70px; } .p { font-size:15px; line-height:1.6; margin-bottom:14px; } .h2 { font-size:20px; font-weight:700; margin:6px 0 8px; }</style></head><body><div class="gt dt" data-kind="title" data-field="title" style="">Notes on distributed systems</div><div class="gt by" data-kind="byline" style="">Updated 5 Nov 2026 · 8 min read</div><div class="gt-region body" data-rid="r1" data-rtype="document_body" data-order="0" style="height:806px;overflow:hidden"><div class="gt h2" data-kind="heading" style="">1. Read replicas</div><div class="gt p" data-kind="paragraph" style="">Read replicas scale read traffic but introduce replication lag. Reads that must observe the user&#x27;s own writes should be routed to the primary or pinned to a replica that has caught up.</div><div class="gt p" data-kind="paragraph" style="">Idempotency keys let clients retry a request safely. The server stores the first response for each key and returns it again for duplicates instead of repeating the side effect.</div><div class="gt h2" data-kind="heading" style="">2. Consistent hashing</div><div class="gt p" data-kind="paragraph" style="">Consistent hashing assigns each key to the first node clockwise on a ring of hash values. When a node joins, only the keys between it and its predecessor move, which keeps rebalancing cheap compared with modulo hashing.</div></div></body></html>

@@ -1,0 +1,165 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "syst_045",
+ "scenario": "system_design",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_syst_045",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "syst_045.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "b68555daa9a44fa2a3c5aaed014f91967b02148922aa106dbf3c7b26b5745f00",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "diagram",
+ "screen_subtypes": [
+  "sequence_diagram"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Diagram editor",
+  "hand_drawn": false
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "diagram",
+   "bbox": [
+    0,
+    0,
+    1280,
+    720
+   ],
+   "text": "Service\nCache\nDatabase\n1. GET user:42\n2. miss\n3. SELECT * FROM users WHERE id=42\n4. row\n5. SET user:42 ttl=300",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Service",
+  "Cache",
+  "Database",
+  "1. GET user:42",
+  "2. miss",
+  "3. SELECT * FROM users WHERE id=42",
+  "4. row",
+  "5. SET user:42 ttl=300"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [
+  {
+   "kind": "sequence",
+   "nodes": [
+    {
+     "label": "Service",
+     "shape": "lifeline"
+    },
+    {
+     "label": "Cache",
+     "shape": "lifeline"
+    },
+    {
+     "label": "Database",
+     "shape": "lifeline"
+    }
+   ],
+   "edges": [
+    {
+     "from": "Service",
+     "to": "Cache",
+     "label": "1. GET user:42",
+     "order": 1
+    },
+    {
+     "from": "Cache",
+     "to": "Service",
+     "label": "2. miss",
+     "order": 2
+    },
+    {
+     "from": "Service",
+     "to": "Database",
+     "label": "3. SELECT * FROM users WHERE id=42",
+     "order": 3
+    },
+    {
+     "from": "Database",
+     "to": "Service",
+     "label": "4. row",
+     "order": 4
+    },
+    {
+     "from": "Service",
+     "to": "Cache",
+     "label": "5. SET user:42 ttl=300",
+     "order": 5
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "edge_dir",
+   "type": "graph_relationship",
+   "question": "In the diagram, is there an arrow pointing from 'Service' to 'Cache'? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_dir2",
+   "type": "graph_relationship",
+   "question": "Is there an arrow pointing from 'Service' to 'Cache'? Answer yes or no.",
+   "answer": "yes",
+   "answer_type": "yesno",
+   "dropped_reason": null
+  },
+  {
+   "qid": "out_edges",
+   "type": "graph_relationship",
+   "question": "List every node that 'Database' has an outgoing arrow to.",
+   "answer": "Service",
+   "answer_type": "set",
+   "dropped_reason": null
+  },
+  {
+   "qid": "edge_label",
+   "type": "graph_relationship",
+   "question": "What is the label on the arrow from 'Database' to 'Service'?",
+   "answer": "4. row",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

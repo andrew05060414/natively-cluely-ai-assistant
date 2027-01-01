@@ -1,0 +1,442 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_048",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_048",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_048.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "d9a566eeb5c21365e91c734045ef7d450c30e5c722d279fca9da04de1576b44a",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "monokai",
+  "mono_font": "ptmono",
+  "code_px": 11,
+  "ui_font": "avenir",
+  "skin": "splitpane",
+  "application": "CodeTrail",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    537,
+    720
+   ],
+   "text": "1323. Merge Booking Windows\nMedium\nEach booking is a pair [start, end] with start <= end. Merge every set of overlapping or touching bookings and return the merged windows sorted by start.\nExample 1:\nInput: bookings = [[1,3],[2,6],[8,10]]\nOutput: [[1,6],[8,10]]\nExample 2:\nInput: bookings = [[5,7],[1,5]]\nOutput: [[1,7]]\nExample 3:\nInput: bookings = [[4,4]]\nOutput: [[4,4]]\nConstraints:\n1 <= bookings.length <= 10^4\n0 <= start <= end <= 10^6",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    537,
+    82,
+    1280,
+    464
+   ],
+   "text": "func mergeWindows(bookings [][]int) [][]int {\n    sort.Slice(bookings, func(a, b int) bool { return bookings[a][0] < bookings[b][0] })\n    out := [][]int{}\n    for _, b := range bookings {\n        if n := len(out); n > 0 && b[0] <= out[n-1][1] {\n            if b[1] > out[n-1][1] {\n                out[n-1][1] = b[1]\n            }\n        } else {\n            out = append(out, []int{b[0], b[1]})\n        }\n    }\n    return out\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "go"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    537,
+    464,
+    1280,
+    720
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\nCase 5\nCase 6\nbookings =\n[[1,3],[2,6],[8,10]]\nExpected Output\n[[1,6],[8,10]]",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "CodeTrail",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Go",
+  "Auto",
+  "Run",
+  "Submit",
+  "1323. Merge Booking Windows",
+  "Medium",
+  "Each booking is a pair [start, end] with start <= end. Merge every set of overlapping or touching bookings and return the merged windows sorted by start.",
+  "Example 1:",
+  "Input: bookings = [[1,3],[2,6],[8,10]]",
+  "Output: [[1,6],[8,10]]",
+  "Example 2:",
+  "Input: bookings = [[5,7],[1,5]]",
+  "Output: [[1,7]]",
+  "Example 3:",
+  "Input: bookings = [[4,4]]",
+  "Output: [[4,4]]",
+  "Constraints:",
+  "1 <= bookings.length <= 10^4",
+  "0 <= start <= end <= 10^6",
+  "func mergeWindows(bookings [][]int) [][]int {",
+  "    sort.Slice(bookings, func(a, b int) bool { return bookings[a][0] < bookings[b][0] })",
+  "    out := [][]int{}",
+  "    for _, b := range bookings {",
+  "        if n := len(out); n > 0 && b[0] <= out[n-1][1] {",
+  "            if b[1] > out[n-1][1] {",
+  "                out[n-1][1] = b[1]",
+  "            }",
+  "        } else {",
+  "            out = append(out, []int{b[0], b[1]})",
+  "        }",
+  "    }",
+  "    return out",
+  "}",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "Case 5",
+  "Case 6",
+  "bookings =",
+  "[[1,3],[2,6],[8,10]]",
+  "Expected Output",
+  "[[1,6],[8,10]]"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "go",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "func mergeWindows(bookings [][]int) [][]int {",
+     "visible_text": "func mergeWindows(bookings [][]int) [][]int {",
+     "state": "full",
+     "bbox": [
+      572.2,
+      89,
+      869.4,
+      102
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    sort.Slice(bookings, func(a, b int) bool { return bookings[a][0] < bookings[b][0] })",
+     "visible_text": "    sort.Slice(bookings, func(a, b int) bool { return bookings[a][0] < bookings[b][0] })",
+     "state": "full",
+     "bbox": [
+      598.6,
+      105.5,
+      1153.3,
+      118.5
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "    out := [][]int{}",
+     "visible_text": "    out := [][]int{}",
+     "state": "full",
+     "bbox": [
+      598.6,
+      122,
+      704.3,
+      135
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    for _, b := range bookings {",
+     "visible_text": "    for _, b := range bookings {",
+     "state": "full",
+     "bbox": [
+      598.6,
+      138.5,
+      783.5,
+      151.5
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "        if n := len(out); n > 0 && b[0] <= out[n-1][1] {",
+     "visible_text": "        if n := len(out); n > 0 && b[0] <= out[n-1][1] {",
+     "state": "full",
+     "bbox": [
+      625,
+      155,
+      942.1,
+      168
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "            if b[1] > out[n-1][1] {",
+     "visible_text": "            if b[1] > out[n-1][1] {",
+     "state": "full",
+     "bbox": [
+      651.4,
+      171.5,
+      803.3,
+      184.5
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "                out[n-1][1] = b[1]",
+     "visible_text": "                out[n-1][1] = b[1]",
+     "state": "full",
+     "bbox": [
+      677.8,
+      188,
+      796.7,
+      201
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "            }",
+     "visible_text": "            }",
+     "state": "full",
+     "bbox": [
+      651.4,
+      204.5,
+      658,
+      217.5
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "        } else {",
+     "visible_text": "        } else {",
+     "state": "full",
+     "bbox": [
+      625,
+      221,
+      677.8,
+      234
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "            out = append(out, []int{b[0], b[1]})",
+     "visible_text": "            out = append(out, []int{b[0], b[1]})",
+     "state": "full",
+     "bbox": [
+      651.4,
+      237.5,
+      889.2,
+      250.5
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      625,
+      254,
+      631.6,
+      267
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      598.6,
+      270.5,
+      605.2,
+      283.5
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "    return out",
+     "visible_text": "    return out",
+     "state": "full",
+     "bbox": [
+      598.6,
+      287,
+      664.6,
+      300
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      572.2,
+      303.5,
+      578.8,
+      316.5
+     ]
+    }
+   ],
+   "text": "func mergeWindows(bookings [][]int) [][]int {\n    sort.Slice(bookings, func(a, b int) bool { return bookings[a][0] < bookings[b][0] })\n    out := [][]int{}\n    for _, b := range bookings {\n        if n := len(out); n > 0 && b[0] <= out[n-1][1] {\n            if b[1] > out[n-1][1] {\n                out[n-1][1] = b[1]\n            }\n        } else {\n            out = append(out, []int{b[0], b[1]})\n        }\n    }\n    return out\n}",
+   "strict_text": "func mergeWindows(bookings [][]int) [][]int {\n    sort.Slice(bookings, func(a, b int) bool { return bookings[a][0] < bookings[b][0] })\n    out := [][]int{}\n    for _, b := range bookings {\n        if n := len(out); n > 0 && b[0] <= out[n-1][1] {\n            if b[1] > out[n-1][1] {\n                out[n-1][1] = b[1]\n            }\n        } else {\n            out = append(out, []int{b[0], b[1]})\n        }\n    }\n    return out\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "1323. Merge Booking Windows",
+  "difficulty": "Medium",
+  "statement": "Each booking is a pair [start, end] with start <= end. Merge every set of overlapping or touching bookings and return the merged windows sorted by start.",
+  "constraints": [
+   "1 <= bookings.length <= 10^4",
+   "0 <= start <= end <= 10^6"
+  ],
+  "examples": [
+   {
+    "input": "bookings = [[1,3],[2,6],[8,10]]",
+    "output": "[[1,6],[8,10]]"
+   },
+   {
+    "input": "bookings = [[5,7],[1,5]]",
+    "output": "[[1,7]]"
+   },
+   {
+    "input": "bookings = [[4,4]]",
+    "output": "[[4,4]]"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "bookings = [[1,3],[2,6],[8,10]]",
+   "expected_output": "[[1,6],[8,10]]",
+   "actual_output": null,
+   "status": "unknown",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4",
+   "Case 5",
+   "Case 6"
+  ],
+  "active_tabs": [
+   "Case 1"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "unknown",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 6 of the code exactly (without the line number).",
+   "answer": "if b[1] > out[n-1][1] {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 4 of the code exactly (without the line number).",
+   "answer": "for _, b := range bookings {",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "[[1,6],[8,10]]",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "not run",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Go",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

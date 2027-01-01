@@ -1,0 +1,107 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "math_023",
+ "scenario": "math",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_math_023",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "math_023.png",
+  "width": 2560,
+  "height": 1080,
+  "sha256": "ab67ab8f190f5d47fb6d388f24ca4ea29582b9d4d810aaf67daa5b3e91dc289c",
+  "viewport": "ultrawide",
+  "dpr": 1
+ },
+ "screen_type": "math",
+ "screen_subtypes": [
+  "equations"
+ ],
+ "render": {
+  "theme": "dark",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Notes",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "equations",
+   "bbox": [
+    0,
+    30,
+    2560,
+    344
+   ],
+   "text": "Formula sheet\n(1)  f′(x) = limh→0 f(x+h) − f(x)h\n(2)  log2(1024) = 10\n(3)  x = −b ± √(b2 − 4ac)2a\n(4)  P(A|B) = P(B|A) P(A)P(B)",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Formula sheet",
+  "(1)  f′(x) = limh→0 f(x+h) − f(x)h",
+  "(2)  log2(1024) = 10",
+  "(3)  x = −b ± √(b2 − 4ac)2a",
+  "(4)  P(A|B) = P(B|A) P(A)P(B)"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [
+  {
+   "index": 1,
+   "linear": "f'(x) = lim_{h→0} (f(x+h) - f(x)) / h"
+  },
+  {
+   "index": 2,
+   "linear": "log_2(1024) = 10"
+  },
+  {
+   "index": 3,
+   "linear": "x = (-b ± sqrt(b^2 - 4ac)) / (2a)"
+  },
+  {
+   "index": 4,
+   "linear": "P(A|B) = P(B|A) P(A) / P(B)"
+  }
+ ],
+ "extra": {
+  "math_extra": {}
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "eq",
+   "type": "exact_reading",
+   "question": "Write equation (2) in plain text.",
+   "answer": "log_2(1024) = 10",
+   "answer_type": "math",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

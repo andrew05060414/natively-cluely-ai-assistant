@@ -1,0 +1,218 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "tabl_010",
+ "scenario": "tables",
+ "split": "dev",
+ "sets": [
+  "smoke",
+  "screening"
+ ],
+ "group": "g_tabl_010",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "tabl_010.png",
+  "width": 2560,
+  "height": 1440,
+  "sha256": "ea5eaa1fca3fe145a3052011b6c27a943ca9eb19896a02d767472bb6eb8ce361",
+  "viewport": "1440p",
+  "dpr": 1
+ },
+ "screen_type": "dashboard",
+ "screen_subtypes": [
+  "kpi_cards",
+  "bar_chart",
+  "table"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": null,
+  "code_px": null,
+  "ui_font": null,
+  "skin": null,
+  "application": "Analytics",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "kpi_cards",
+   "bbox": [
+    50,
+    83,
+    2510,
+    175
+   ],
+   "text": "Active users\n55,443\nError rate\n3.66%\np95 latency\n144 ms\nMRR\n$351.6k",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "chart",
+   "bbox": [
+    0,
+    195,
+    2560,
+    744
+   ],
+   "text": "■ signups (thousands)\n65\nMon\n96\nTue\n71\nWed\n21\nThu\n61\nFri\n86\nSat\n27\nSun",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r3",
+   "type": "table",
+   "bbox": [
+    0,
+    760,
+    2560,
+    886
+   ],
+   "text": "SKU\nItem\nOn hand\nReserved\nReorder at\nStatus\nA-1042\nDesk lamp\n268\n30\n160\nOK\nA-1043\nKeycap set\n749\n1\n126\nOK\nB-2210\nDock\n744\n30\n126\nOK",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "Growth dashboard · last 7 days",
+  "Active users",
+  "55,443",
+  "Error rate",
+  "3.66%",
+  "p95 latency",
+  "144 ms",
+  "MRR",
+  "$351.6k",
+  "■ signups (thousands)",
+  "65",
+  "Mon",
+  "96",
+  "Tue",
+  "71",
+  "Wed",
+  "21",
+  "Thu",
+  "61",
+  "Fri",
+  "86",
+  "Sat",
+  "27",
+  "Sun",
+  "SKU",
+  "Item",
+  "On hand",
+  "Reserved",
+  "Reorder at",
+  "Status",
+  "A-1042",
+  "Desk lamp",
+  "268",
+  "30",
+  "160",
+  "OK",
+  "A-1043",
+  "Keycap set",
+  "749",
+  "1",
+  "126",
+  "OK",
+  "B-2210",
+  "Dock",
+  "744",
+  "30",
+  "126",
+  "OK"
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [
+  {
+   "title": "Inventory snapshot",
+   "cells": [
+    [
+     "SKU",
+     "Item",
+     "On hand",
+     "Reserved",
+     "Reorder at",
+     "Status"
+    ],
+    [
+     "A-1042",
+     "Desk lamp",
+     "268",
+     "30",
+     "160",
+     "OK"
+    ],
+    [
+     "A-1043",
+     "Keycap set",
+     "749",
+     "1",
+     "126",
+     "OK"
+    ],
+    [
+     "B-2210",
+     "Dock",
+     "744",
+     "30",
+     "126",
+     "OK"
+    ]
+   ]
+  }
+ ],
+ "equations": [],
+ "extra": {},
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "bar",
+   "type": "chart",
+   "question": "What value is labelled on the Thu bar?",
+   "answer": "21",
+   "answer_type": "number",
+   "dropped_reason": null
+  },
+  {
+   "qid": "kpi",
+   "type": "field",
+   "question": "What is the Error rate KPI value?",
+   "answer": "3.66%",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "cell",
+   "type": "table",
+   "question": "In the table, what is the value in row 'A-1043' under column 'Reserved'? Answer 'blank' if the cell is empty.",
+   "answer": "1",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

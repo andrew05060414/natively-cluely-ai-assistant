@@ -1,0 +1,717 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "ide_064",
+ "scenario": "ide",
+ "split": "dev",
+ "sets": [
+  "screening"
+ ],
+ "group": "g_ide_064",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "ide_064.png",
+  "width": 2880,
+  "height": 1800,
+  "sha256": "f4d38a9338b31f18e29cee961584f8870d4e099a414341c45a71974c1325a248",
+  "viewport": "retina-1440x900@2",
+  "dpr": 2
+ },
+ "screen_type": "ide",
+ "screen_subtypes": [
+  "code_editor",
+  "file_tree",
+  "tabs"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": "solarized",
+  "mono_font": "ptmono",
+  "code_px": 11,
+  "ui_font": null,
+  "skin": null,
+  "application": "Visual Studio Code",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "file_tree",
+   "bbox": [
+    96,
+    0,
+    584,
+    1800
+   ],
+   "text": "EXPLORER\n    Throttle.swift\n    billing.py\n    main.go\n  pipeline.yaml\n    report.sql\n  pseudocode.txt\npackage.json\n  deploy.sh\n    session.ts\n  cache.rs\n          RateLimiter.java\n    lexer.c\n    regex.py",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    584,
+    116,
+    2880,
+    1356
+   ],
+   "text": "package main\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n    \"strings\"\n)\ntype Metric struct {\n    Name  string\n    Value float64\n    Tags  map[string]string\n}\nfunc parseLine(line string) (*Metric, error) {\n    parts := strings.Fields(line)\n    if len(parts) < 2 {\n        return nil, fmt.Errorf(\"short line: %q\", line)\n    }\n    var v float64\n    if _, err := fmt.Sscanf(parts[1], \"%g\", &v); err != nil {\n        return nil, err\n    }\n    m := &Metric{Name: parts[0], Value: v, Tags: map[string]string{}}\n    for _, kv := range parts[2:] {\n        if k, val, ok := strings.Cut(kv, \"=\"); ok {\n            m.Tags[k] = val\n        }\n    }\n    return m, nil\n}\nfunc main() {\n    sc := bufio.NewScanner(os.Stdin)\n    for sc.Scan() {\n        if m, err := parseLine(sc.Text()); err == nil && m.Value >= 0 {\n",
+   "reading_order": 1,
+   "clipped": true,
+   "lang": "go"
+  },
+  {
+   "id": "r3",
+   "type": "problems_panel",
+   "bbox": [
+    584,
+    1356,
+    2880,
+    1752
+   ],
+   "text": "PROBLEMS\nNo problems have been detected in the workspace.",
+   "reading_order": 2,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r0",
+   "type": "tabs",
+   "bbox": [
+    584,
+    0,
+    2880,
+    72
+   ],
+   "text": "billing.py\nmain.go\npackage.json",
+   "reading_order": 3,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r4",
+   "type": "status_bar",
+   "bbox": [
+    584,
+    1752,
+    2880,
+    1800
+   ],
+   "text": "main\nLn 4, Col 9\nUTF-8\nGo",
+   "reading_order": 4,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "cmd › ingest › main.go",
+  "EXPLORER",
+  "    Throttle.swift",
+  "    billing.py",
+  "    main.go",
+  "  pipeline.yaml",
+  "    report.sql",
+  "  pseudocode.txt",
+  "package.json",
+  "  deploy.sh",
+  "    session.ts",
+  "  cache.rs",
+  "          RateLimiter.java",
+  "    lexer.c",
+  "    regex.py",
+  "package main",
+  "import (",
+  "    \"bufio\"",
+  "    \"fmt\"",
+  "    \"os\"",
+  "    \"strings\"",
+  ")",
+  "type Metric struct {",
+  "    Name  string",
+  "    Value float64",
+  "    Tags  map[string]string",
+  "}",
+  "func parseLine(line string) (*Metric, error) {",
+  "    parts := strings.Fields(line)",
+  "    if len(parts) < 2 {",
+  "        return nil, fmt.Errorf(\"short line: %q\", line)",
+  "    }",
+  "    var v float64",
+  "    if _, err := fmt.Sscanf(parts[1], \"%g\", &v); err != nil {",
+  "        return nil, err",
+  "    }",
+  "    m := &Metric{Name: parts[0], Value: v, Tags: map[string]string{}}",
+  "    for _, kv := range parts[2:] {",
+  "        if k, val, ok := strings.Cut(kv, \"=\"); ok {",
+  "            m.Tags[k] = val",
+  "        }",
+  "    }",
+  "    return m, nil",
+  "}",
+  "func main() {",
+  "    sc := bufio.NewScanner(os.Stdin)",
+  "    for sc.Scan() {",
+  "        if m, err := parseLine(sc.Text()); err == nil && m.Value >= 0 {",
+  "PROBLEMS",
+  "No problems have been detected in the workspace.",
+  "billing.py",
+  "main.go",
+  "package.json",
+  "main",
+  "Ln 4, Col 9",
+  "UTF-8",
+  "Go"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "go",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "package main",
+     "visible_text": "package main",
+     "state": "full",
+     "bbox": [
+      654.4,
+      118,
+      812.8,
+      144
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 3,
+     "text": "import (",
+     "visible_text": "import (",
+     "state": "full",
+     "bbox": [
+      654.4,
+      184,
+      760,
+      210
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "    \"bufio\"",
+     "visible_text": "    \"bufio\"",
+     "state": "full",
+     "bbox": [
+      707.2,
+      217,
+      799.6,
+      243
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "    \"fmt\"",
+     "visible_text": "    \"fmt\"",
+     "state": "full",
+     "bbox": [
+      707.2,
+      250,
+      773.2,
+      276
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "    \"os\"",
+     "visible_text": "    \"os\"",
+     "state": "full",
+     "bbox": [
+      707.2,
+      283,
+      760,
+      309
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "    \"strings\"",
+     "visible_text": "    \"strings\"",
+     "state": "full",
+     "bbox": [
+      707.2,
+      316,
+      826,
+      342
+     ]
+    },
+    {
+     "ln": 8,
+     "text": ")",
+     "visible_text": ")",
+     "state": "full",
+     "bbox": [
+      654.4,
+      349,
+      667.6,
+      375
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 10,
+     "text": "type Metric struct {",
+     "visible_text": "type Metric struct {",
+     "state": "full",
+     "bbox": [
+      654.4,
+      415,
+      918.5,
+      441
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "    Name  string",
+     "visible_text": "    Name  string",
+     "state": "full",
+     "bbox": [
+      707.2,
+      448,
+      865.6,
+      474
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "    Value float64",
+     "visible_text": "    Value float64",
+     "state": "full",
+     "bbox": [
+      707.2,
+      481,
+      878.8,
+      507
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "    Tags  map[string]string",
+     "visible_text": "    Tags  map[string]string",
+     "state": "full",
+     "bbox": [
+      707.2,
+      514,
+      1010.9,
+      540
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      654.4,
+      547,
+      667.6,
+      573
+     ]
+    },
+    {
+     "ln": 15,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 16,
+     "text": "func parseLine(line string) (*Metric, error) {",
+     "visible_text": "func parseLine(line string) (*Metric, error) {",
+     "state": "full",
+     "bbox": [
+      654.4,
+      613,
+      1261.8,
+      639
+     ]
+    },
+    {
+     "ln": 17,
+     "text": "    parts := strings.Fields(line)",
+     "visible_text": "    parts := strings.Fields(line)",
+     "state": "full",
+     "bbox": [
+      707.2,
+      646,
+      1090.1,
+      672
+     ]
+    },
+    {
+     "ln": 18,
+     "text": "    if len(parts) < 2 {",
+     "visible_text": "    if len(parts) < 2 {",
+     "state": "full",
+     "bbox": [
+      707.2,
+      679,
+      958.2,
+      705
+     ]
+    },
+    {
+     "ln": 19,
+     "text": "        return nil, fmt.Errorf(\"short line: %q\", line)",
+     "visible_text": "        return nil, fmt.Errorf(\"short line: %q\", line)",
+     "state": "full",
+     "bbox": [
+      760,
+      712,
+      1367.4,
+      738
+     ]
+    },
+    {
+     "ln": 20,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      707.2,
+      745,
+      720.4,
+      771
+     ]
+    },
+    {
+     "ln": 21,
+     "text": "    var v float64",
+     "visible_text": "    var v float64",
+     "state": "full",
+     "bbox": [
+      707.2,
+      778,
+      878.8,
+      804
+     ]
+    },
+    {
+     "ln": 22,
+     "text": "    if _, err := fmt.Sscanf(parts[1], \"%g\", &v); err != nil {",
+     "visible_text": "    if _, err := fmt.Sscanf(parts[1], \"%g\", &v); err != nil {",
+     "state": "full",
+     "bbox": [
+      707.2,
+      811,
+      1460,
+      837
+     ]
+    },
+    {
+     "ln": 23,
+     "text": "        return nil, err",
+     "visible_text": "        return nil, err",
+     "state": "full",
+     "bbox": [
+      760,
+      844,
+      958.1,
+      870
+     ]
+    },
+    {
+     "ln": 24,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      707.2,
+      877,
+      720.4,
+      903
+     ]
+    },
+    {
+     "ln": 25,
+     "text": "    m := &Metric{Name: parts[0], Value: v, Tags: map[string]string{}}",
+     "visible_text": "    m := &Metric{Name: parts[0], Value: v, Tags: map[string]string{}}",
+     "state": "full",
+     "bbox": [
+      707.2,
+      910,
+      1565.7,
+      936
+     ]
+    },
+    {
+     "ln": 26,
+     "text": "    for _, kv := range parts[2:] {",
+     "visible_text": "    for _, kv := range parts[2:] {",
+     "state": "full",
+     "bbox": [
+      707.2,
+      943,
+      1103.4,
+      969
+     ]
+    },
+    {
+     "ln": 27,
+     "text": "        if k, val, ok := strings.Cut(kv, \"=\"); ok {",
+     "visible_text": "        if k, val, ok := strings.Cut(kv, \"=\"); ok {",
+     "state": "full",
+     "bbox": [
+      760,
+      976,
+      1327.9,
+      1002
+     ]
+    },
+    {
+     "ln": 28,
+     "text": "            m.Tags[k] = val",
+     "visible_text": "            m.Tags[k] = val",
+     "state": "full",
+     "bbox": [
+      812.8,
+      1009,
+      1010.9,
+      1035
+     ]
+    },
+    {
+     "ln": 29,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      760,
+      1042,
+      773.2,
+      1068
+     ]
+    },
+    {
+     "ln": 30,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      707.2,
+      1075,
+      720.4,
+      1101
+     ]
+    },
+    {
+     "ln": 31,
+     "text": "    return m, nil",
+     "visible_text": "    return m, nil",
+     "state": "full",
+     "bbox": [
+      707.2,
+      1108,
+      878.9,
+      1134
+     ]
+    },
+    {
+     "ln": 32,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      654.4,
+      1141,
+      667.6,
+      1167
+     ]
+    },
+    {
+     "ln": 33,
+     "text": "",
+     "visible_text": "",
+     "state": "full",
+     "bbox": null
+    },
+    {
+     "ln": 34,
+     "text": "func main() {",
+     "visible_text": "func main() {",
+     "state": "full",
+     "bbox": [
+      654.4,
+      1207,
+      826.1,
+      1233
+     ]
+    },
+    {
+     "ln": 35,
+     "text": "    sc := bufio.NewScanner(os.Stdin)",
+     "visible_text": "    sc := bufio.NewScanner(os.Stdin)",
+     "state": "full",
+     "bbox": [
+      707.2,
+      1240,
+      1129.7,
+      1266
+     ]
+    },
+    {
+     "ln": 36,
+     "text": "    for sc.Scan() {",
+     "visible_text": "    for sc.Scan() {",
+     "state": "full",
+     "bbox": [
+      707.2,
+      1273,
+      905.3,
+      1299
+     ]
+    },
+    {
+     "ln": 37,
+     "text": "        if m, err := parseLine(sc.Text()); err == nil && m.Value >= 0 {",
+     "visible_text": "        if m, err := parseLine(sc.Text()); err == nil && m.Value >= 0 {",
+     "state": "full",
+     "bbox": [
+      760,
+      1306,
+      1592,
+      1332
+     ]
+    },
+    {
+     "ln": 38,
+     "text": "            fmt.Printf(\"%s=%.3f\\n\", m.Name, m.Value)",
+     "visible_text": "",
+     "state": "partial",
+     "bbox": [
+      812.8,
+      1339,
+      1341,
+      1365
+     ]
+    }
+   ],
+   "text": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n    \"strings\"\n)\n\ntype Metric struct {\n    Name  string\n    Value float64\n    Tags  map[string]string\n}\n\nfunc parseLine(line string) (*Metric, error) {\n    parts := strings.Fields(line)\n    if len(parts) < 2 {\n        return nil, fmt.Errorf(\"short line: %q\", line)\n    }\n    var v float64\n    if _, err := fmt.Sscanf(parts[1], \"%g\", &v); err != nil {\n        return nil, err\n    }\n    m := &Metric{Name: parts[0], Value: v, Tags: map[string]string{}}\n    for _, kv := range parts[2:] {\n        if k, val, ok := strings.Cut(kv, \"=\"); ok {\n            m.Tags[k] = val\n        }\n    }\n    return m, nil\n}\n\nfunc main() {\n    sc := bufio.NewScanner(os.Stdin)\n    for sc.Scan() {\n        if m, err := parseLine(sc.Text()); err == nil && m.Value >= 0 {\n            fmt.Printf(\"%s=%.3f\\n\", m.Name, m.Value)",
+   "strict_text": "package main\n\nimport (\n    \"bufio\"\n    \"fmt\"\n    \"os\"\n    \"strings\"\n)\n\ntype Metric struct {\n    Name  string\n    Value float64\n    Tags  map[string]string\n}\n\nfunc parseLine(line string) (*Metric, error) {\n    parts := strings.Fields(line)\n    if len(parts) < 2 {\n        return nil, fmt.Errorf(\"short line: %q\", line)\n    }\n    var v float64\n    if _, err := fmt.Sscanf(parts[1], \"%g\", &v); err != nil {\n        return nil, err\n    }\n    m := &Metric{Name: parts[0], Value: v, Tags: map[string]string{}}\n    for _, kv := range parts[2:] {\n        if k, val, ok := strings.Cut(kv, \"=\"); ok {\n            m.Tags[k] = val\n        }\n    }\n    return m, nil\n}\n\nfunc main() {\n    sc := bufio.NewScanner(os.Stdin)\n    for sc.Scan() {\n        if m, err := parseLine(sc.Text()); err == nil && m.Value >= 0 {",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ],
+   "incomplete": true,
+   "n_hidden_lines_after": 3,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [
+    38
+   ],
+   "contains_injection": false
+  }
+ ],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [
+   "billing.py",
+   "main.go",
+   "package.json"
+  ],
+  "active_tabs": [
+   "main.go"
+  ],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "diagnostics": [],
+  "file_path": "cmd/ingest/main.go",
+  "start_line": 1
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 12 of the code exactly (without the line number).",
+   "answer": "Value float64",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 1 of the code exactly (without the line number).",
+   "answer": "package main",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "active_tab",
+   "type": "field",
+   "question": "Which file tab is active in the editor?",
+   "answer": "main.go",
+   "answer_type": "exact",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

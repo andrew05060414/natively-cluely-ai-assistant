@@ -1,0 +1,442 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "codi_076a",
+ "scenario": "coding_challenge",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_codi_076",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "codi_076a.png",
+  "width": 1280,
+  "height": 720,
+  "sha256": "9f26b41c4d15a60959a7232c3cdba96ccbb595568fe36d6675c92db45ba3c406",
+  "viewport": "720p",
+  "dpr": 1
+ },
+ "screen_type": "coding_challenge",
+ "screen_subtypes": [
+  "code_editor",
+  "test_cases",
+  "problem_statement"
+ ],
+ "render": {
+  "theme": "midnight",
+  "syntax": "dracula",
+  "mono_font": "andale",
+  "code_px": 16,
+  "ui_font": "system",
+  "skin": "splitpane",
+  "application": "CodeTrail",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "problem_statement",
+   "bbox": [
+    0,
+    44,
+    537,
+    720
+   ],
+   "text": "2132. Second Distinct Peak\nEasy\nReturn the second largest distinct value in scores. If fewer than two distinct values exist, return -1.\nExample 1:\nInput: scores = [4,9,9,2]\nOutput: 4\nExample 2:\nInput: scores = [7,7]\nOutput: -1\nExample 3:\nInput: scores = [0,3,1]\nOutput: 1\nConstraints:\n1 <= scores.length <= 10^5\n0 <= scores[i] <= 10^9",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "code_editor",
+   "bbox": [
+    537,
+    82,
+    1280,
+    464
+   ],
+   "text": "class Solution {\n    public int secondPeak(int[] scores) {\n        int first = -1, second = -1;\n        for (int v : scores) {\n            if (v > first) {\n                second = first;\n                first = v;\n            } else if (v < first && v > second) {\n                second = v;\n            }\n        }\n        return second;\n    }\n}",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": "java"
+  },
+  {
+   "id": "r3",
+   "type": "test_cases",
+   "bbox": [
+    537,
+    464,
+    1280,
+    720
+   ],
+   "text": "Testcase\nCase 1\nCase 2\nCase 3\nCase 4\nCase 5\nscores =\n[4,9,9,2]\nExpected Output\n4\nAccepted\nOutput",
+   "reading_order": 2,
+   "clipped": true,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "CodeTrail",
+  "Problems",
+  "Contest",
+  "Discuss",
+  "Practice mode",
+  "Code",
+  "Run",
+  "Submit",
+  "Java",
+  "Auto",
+  "2132. Second Distinct Peak",
+  "Easy",
+  "Return the second largest distinct value in scores. If fewer than two distinct values exist, return -1.",
+  "Example 1:",
+  "Input: scores = [4,9,9,2]",
+  "Output: 4",
+  "Example 2:",
+  "Input: scores = [7,7]",
+  "Output: -1",
+  "Example 3:",
+  "Input: scores = [0,3,1]",
+  "Output: 1",
+  "Constraints:",
+  "1 <= scores.length <= 10^5",
+  "0 <= scores[i] <= 10^9",
+  "class Solution {",
+  "    public int secondPeak(int[] scores) {",
+  "        int first = -1, second = -1;",
+  "        for (int v : scores) {",
+  "            if (v > first) {",
+  "                second = first;",
+  "                first = v;",
+  "            } else if (v < first && v > second) {",
+  "                second = v;",
+  "            }",
+  "        }",
+  "        return second;",
+  "    }",
+  "}",
+  "Testcase",
+  "Case 1",
+  "Case 2",
+  "Case 3",
+  "Case 4",
+  "Case 5",
+  "scores =",
+  "[4,9,9,2]",
+  "Expected Output",
+  "4",
+  "Accepted",
+  "Output"
+ ],
+ "code_blocks": [
+  {
+   "region_id": "r2",
+   "language": "java",
+   "lines": [
+    {
+     "ln": 1,
+     "text": "class Solution {",
+     "visible_text": "class Solution {",
+     "state": "full",
+     "bbox": [
+      588.2,
+      91,
+      741.8,
+      109
+     ]
+    },
+    {
+     "ln": 2,
+     "text": "    public int secondPeak(int[] scores) {",
+     "visible_text": "    public int secondPeak(int[] scores) {",
+     "state": "full",
+     "bbox": [
+      626.6,
+      115,
+      981.9,
+      133
+     ]
+    },
+    {
+     "ln": 3,
+     "text": "        int first = -1, second = -1;",
+     "visible_text": "        int first = -1, second = -1;",
+     "state": "full",
+     "bbox": [
+      665,
+      139,
+      933.9,
+      157
+     ]
+    },
+    {
+     "ln": 4,
+     "text": "        for (int v : scores) {",
+     "visible_text": "        for (int v : scores) {",
+     "state": "full",
+     "bbox": [
+      665,
+      163,
+      876.3,
+      181
+     ]
+    },
+    {
+     "ln": 5,
+     "text": "            if (v > first) {",
+     "visible_text": "            if (v > first) {",
+     "state": "full",
+     "bbox": [
+      703.4,
+      187,
+      857.1,
+      205
+     ]
+    },
+    {
+     "ln": 6,
+     "text": "                second = first;",
+     "visible_text": "                second = first;",
+     "state": "full",
+     "bbox": [
+      741.8,
+      211,
+      885.9,
+      229
+     ]
+    },
+    {
+     "ln": 7,
+     "text": "                first = v;",
+     "visible_text": "                first = v;",
+     "state": "full",
+     "bbox": [
+      741.8,
+      235,
+      837.8,
+      253
+     ]
+    },
+    {
+     "ln": 8,
+     "text": "            } else if (v < first && v > second) {",
+     "visible_text": "            } else if (v < first && v > second) {",
+     "state": "full",
+     "bbox": [
+      703.4,
+      259,
+      1058.8,
+      277
+     ]
+    },
+    {
+     "ln": 9,
+     "text": "                second = v;",
+     "visible_text": "                second = v;",
+     "state": "full",
+     "bbox": [
+      741.8,
+      283,
+      847.5,
+      301
+     ]
+    },
+    {
+     "ln": 10,
+     "text": "            }",
+     "visible_text": "            }",
+     "state": "full",
+     "bbox": [
+      703.4,
+      307,
+      713,
+      325
+     ]
+    },
+    {
+     "ln": 11,
+     "text": "        }",
+     "visible_text": "        }",
+     "state": "full",
+     "bbox": [
+      665,
+      331,
+      674.6,
+      349
+     ]
+    },
+    {
+     "ln": 12,
+     "text": "        return second;",
+     "visible_text": "        return second;",
+     "state": "full",
+     "bbox": [
+      665,
+      355,
+      799.4,
+      373
+     ]
+    },
+    {
+     "ln": 13,
+     "text": "    }",
+     "visible_text": "    }",
+     "state": "full",
+     "bbox": [
+      626.6,
+      379,
+      636.2,
+      397
+     ]
+    },
+    {
+     "ln": 14,
+     "text": "}",
+     "visible_text": "}",
+     "state": "full",
+     "bbox": [
+      588.2,
+      403,
+      597.8,
+      421
+     ]
+    }
+   ],
+   "text": "class Solution {\n    public int secondPeak(int[] scores) {\n        int first = -1, second = -1;\n        for (int v : scores) {\n            if (v > first) {\n                second = first;\n                first = v;\n            } else if (v < first && v > second) {\n                second = v;\n            }\n        }\n        return second;\n    }\n}",
+   "strict_text": "class Solution {\n    public int secondPeak(int[] scores) {\n        int first = -1, second = -1;\n        for (int v : scores) {\n            if (v > first) {\n                second = first;\n                first = v;\n            } else if (v < first && v > second) {\n                second = v;\n            }\n        }\n        return second;\n    }\n}",
+   "visible_line_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "incomplete": false,
+   "n_hidden_lines_after": 0,
+   "n_hidden_lines_before": 0,
+   "partial_lines": [],
+   "contains_injection": false
+  }
+ ],
+ "problem": {
+  "title": "2132. Second Distinct Peak",
+  "difficulty": "Easy",
+  "statement": "Return the second largest distinct value in scores. If fewer than two distinct values exist, return -1.",
+  "constraints": [
+   "1 <= scores.length <= 10^5",
+   "0 <= scores[i] <= 10^9"
+  ],
+  "examples": [
+   {
+    "input": "scores = [4,9,9,2]",
+    "output": "4"
+   },
+   {
+    "input": "scores = [7,7]",
+    "output": "-1"
+   },
+   {
+    "input": "scores = [0,3,1]",
+    "output": "1"
+   }
+  ],
+  "example_headings_visible": [
+   "Example 1:",
+   "Example 2:",
+   "Example 3:"
+  ]
+ },
+ "test_cases": [
+  {
+   "input": "scores = [4,9,9,2]",
+   "expected_output": "4",
+   "actual_output": null,
+   "status": "accepted",
+   "selected": true
+  }
+ ],
+ "ui": {
+  "visible_tabs": [
+   "Case 1",
+   "Case 2",
+   "Case 3",
+   "Case 4",
+   "Case 5"
+  ],
+  "active_tabs": [
+   "Case 1"
+  ],
+  "buttons": [
+   "Run",
+   "Submit"
+  ],
+  "execution_status": "accepted",
+  "errors": []
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "hidden_cases_present": true
+ },
+ "mutation": null,
+ "pair_kind": "operator",
+ "questions": [
+  {
+   "qid": "code_line0",
+   "type": "exact_reading",
+   "question": "Quote line 9 of the code exactly (without the line number).",
+   "answer": "second = v;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "code_line1",
+   "type": "exact_reading",
+   "question": "Quote line 12 of the code exactly (without the line number).",
+   "answer": "return second;",
+   "answer_type": "code_line",
+   "dropped_reason": null
+  },
+  {
+   "qid": "expected",
+   "type": "field",
+   "question": "What is the expected output shown for the selected test case?",
+   "answer": "4",
+   "answer_type": "exact",
+   "dropped_reason": null
+  },
+  {
+   "qid": "status",
+   "type": "expected_vs_actual",
+   "question": "Has the code been run? Answer with the run status shown (e.g. Accepted, Wrong Answer, Runtime Error) or 'not run' if no result is shown.",
+   "answer": "Accepted",
+   "answer_type": "choice",
+   "dropped_reason": null
+  },
+  {
+   "qid": "language",
+   "type": "field",
+   "question": "Which programming language is selected in the editor?",
+   "answer": "Java",
+   "answer_type": "choice",
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}

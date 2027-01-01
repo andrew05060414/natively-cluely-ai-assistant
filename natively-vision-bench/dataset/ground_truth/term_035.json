@@ -1,0 +1,149 @@
+{
+ "schema_version": "1.0",
+ "dataset_version": "v1.0",
+ "benchmark_version": "nvb-2026.11.22",
+ "id": "term_035",
+ "scenario": "terminal",
+ "split": "holdout",
+ "sets": [],
+ "group": "g_term_035",
+ "synthetic": true,
+ "provenance": "rendered from original fixture data with Playwright Chromium (natively_bench.dataset)",
+ "image": {
+  "file": "term_035.png",
+  "width": 2560,
+  "height": 1600,
+  "sha256": "7c5cbb32c841542f137502a859feea5f77d0d147e2dbbc03ff68f556285118c3",
+  "viewport": "retina-1280x800@2",
+  "dpr": 2
+ },
+ "screen_type": "terminal",
+ "screen_subtypes": [
+  "terminal",
+  "split_panes",
+  "stack_trace"
+ ],
+ "render": {
+  "theme": "light",
+  "syntax": null,
+  "mono_font": "menlo",
+  "code_px": 14,
+  "ui_font": null,
+  "skin": null,
+  "application": "Terminal",
+  "hand_drawn": null
+ },
+ "regions": [
+  {
+   "id": "r1",
+   "type": "terminal",
+   "bbox": [
+    50,
+    110,
+    1280,
+    1550
+   ],
+   "text": "dev@buildbox ~/ledger % python jobs/rollup.py --window 300\nTraceback (most recent call last):\n  File \"/srv/app/jobs/rollup.py\", line 88, in <module>\n    main(sys.argv[1:])\n  File \"/srv/app/jobs/rollup.py\", line 71, in main\n    totals = aggregate(rows, window=args.window)\n  File \"/srv/app/jobs/rollup.py\", line 42, in aggregate\n    bucket = buckets[row[\"ts\"] // window]\nKeyError: 1732271400\ndev@buildbox ~/ledger % ",
+   "reading_order": 0,
+   "clipped": false,
+   "lang": null
+  },
+  {
+   "id": "r2",
+   "type": "terminal",
+   "bbox": [
+    1280,
+    110,
+    2510,
+    1550
+   ],
+   "text": "2026-11-17T19:47:46.528Z INFO  [http] GET /v1/items?page=90 200 1892ms\ndev@buildbox ~/ledger % go run .\npanic: runtime error: index out of range [3] with length 3\ngoroutine 1 [running]:\nmain.shift(...)\n\t/home/dev/ring/main.go:19\nmain.main()\n\t/home/dev/ring/main.go:31 +0x1d\nexit status 2\ndev@buildbox ~/ledger % ",
+   "reading_order": 1,
+   "clipped": false,
+   "lang": null
+  }
+ ],
+ "full_text_lines": [
+  "zsh — 142×44",
+  "dev@buildbox ~/ledger % python jobs/rollup.py --window 300",
+  "Traceback (most recent call last):",
+  "  File \"/srv/app/jobs/rollup.py\", line 88, in <module>",
+  "    main(sys.argv[1:])",
+  "  File \"/srv/app/jobs/rollup.py\", line 71, in main",
+  "    totals = aggregate(rows, window=args.window)",
+  "  File \"/srv/app/jobs/rollup.py\", line 42, in aggregate",
+  "    bucket = buckets[row[\"ts\"] // window]",
+  "KeyError: 1732271400",
+  "dev@buildbox ~/ledger % ",
+  "2026-11-17T19:47:46.528Z INFO  [http] GET /v1/items?page=90 200 1892ms",
+  "dev@buildbox ~/ledger % go run .",
+  "panic: runtime error: index out of range [3] with length 3",
+  "goroutine 1 [running]:",
+  "main.shift(...)",
+  "\t/home/dev/ring/main.go:19",
+  "main.main()",
+  "\t/home/dev/ring/main.go:31 +0x1d",
+  "exit status 2",
+  "dev@buildbox ~/ledger % "
+ ],
+ "code_blocks": [],
+ "problem": null,
+ "test_cases": [],
+ "ui": {
+  "visible_tabs": [],
+  "active_tabs": [],
+  "buttons": [],
+  "errors": [],
+  "execution_status": "unknown"
+ },
+ "diagrams": [],
+ "tables": [],
+ "equations": [],
+ "extra": {
+  "terminal_kinds": [
+   "py_trace",
+   "go_panic"
+  ]
+ },
+ "mutation": null,
+ "pair_kind": null,
+ "questions": [
+  {
+   "qid": "term_py_trace",
+   "type": "diagnosis",
+   "question": "What exception type is raised, and what is the offending key?",
+   "answer": "KeyError: 1732271400",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "KeyError:",
+    "1732271400"
+   ],
+   "dropped_reason": null
+  },
+  {
+   "qid": "term_go_panic",
+   "type": "diagnosis",
+   "question": "What is the panic message?",
+   "answer": "runtime error: index out of range [3] with length 3",
+   "answer_type": "keyfacts",
+   "keyfacts": [
+    "runtime",
+    "error:",
+    "index",
+    "out",
+    "of",
+    "range",
+    "[3]",
+    "with",
+    "length",
+    "3"
+   ],
+   "dropped_reason": null
+  }
+ ],
+ "questions_dropped": [],
+ "validation": {
+  "unmarked_visible_text": [],
+  "n_unmarked": 0
+ }
+}
